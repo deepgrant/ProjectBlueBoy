@@ -4,6 +4,8 @@
 
 This repository documents the integration of the **Cascadia Motion / Rinehart Motion Systems PM100** AC motor inverter into the BlueBoy EV powertrain project.
 
+The [PM100DX document library](references/README.md) lists offline manufacturer manuals, firmware release notes, CAN databases, and harness drawings with their sources and revisions.
+
 The primary reference is **[PM100_Reference_Guide.md](PM100_Reference_Guide.md)**, covering:
 
 | Topic | Section |
@@ -25,13 +27,15 @@ The primary reference is **[PM100_Reference_Guide.md](PM100_Reference_Guide.md)*
 | Regenerative braking energy path | [§11 Regenerative Braking](PM100_Reference_Guide.md#11-regenerative-braking) |
 | EEPROM configuration parameters | [§12 Key Configuration Parameters](PM100_Reference_Guide.md#12-key-configuration-parameters) |
 | Terminology and abbreviations | [§13 Glossary](PM100_Reference_Guide.md#13-glossary) |
-| Source documents and firmware version notes | [§14 References](PM100_Reference_Guide.md#14-references) |\n| CAN dominant/recessive bit explanation | [Appendix A.1](PM100_Reference_Guide.md#a1-dominant-and-recessive-bits) |\n| Editing this document on Windows (Git + VS Code) | [Appendix B](PM100_Reference_Guide.md#appendix-b--editing-this-document-on-windows) |
+| Source documents and firmware version notes | [§14 References](PM100_Reference_Guide.md#14-references) |
+| CAN dominant/recessive bit explanation | [Appendix A.1](PM100_Reference_Guide.md#a1-dominant-and-recessive-bits) |
+| Editing this document on Windows (Git + VS Code) | [Appendix B](PM100_Reference_Guide.md#appendix-b--editing-this-document-on-windows) |
 
 ## Where to start
 
 - **New to the system?** Start with [§1 System Architecture Overview](PM100_Reference_Guide.md#1-system-architecture-overview).
 - **Wiring the J1 connector?** See [§3 J1 Connector](PM100_Reference_Guide.md#3-j1-connector--35-pin-ampseal) and [§6 RS-232 Serial Interface](PM100_Reference_Guide.md#6-rs-232-serial-interface).
 - **Flashing firmware?** See [§9 C2Prog Firmware Flashing](PM100_Reference_Guide.md#9-c2prog-firmware-flashing).
-- **Running diagnostics?** See [§8 RMS GUI Software](PM100_Reference_Guide.md#8-rms-gui-software).
+- **Connecting the laptop?** Start with [§8.1 Connecting on Windows](PM100_Reference_Guide.md#81-connecting-on-windows).
 
 Official Cascadia Motion documentation and software downloads: `https://www.cascadiamotion.com/documentation`
