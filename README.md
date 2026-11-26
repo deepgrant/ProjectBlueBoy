@@ -39,3 +39,26 @@ The primary reference is **[PM100_Reference_Guide.md](PM100_Reference_Guide.md)*
 - **Connecting the laptop?** Start with [§8.1 Connecting on Windows](PM100_Reference_Guide.md#81-connecting-on-windows).
 
 Official Cascadia Motion documentation and software downloads: `https://www.cascadiamotion.com/documentation`
+
+## Printable guide releases
+
+The [latest release](https://github.com/deepgrant/ProjectBlueBoy/releases/latest) contains the printable guide. To publish a new edition, tag the commit containing the guide, its drawings, and the release workflow. For example, publish version 1.1 from that commit using the following commands.
+
+~~~bash
+git tag -a rel-1.1 -m "PM100 Reference Guide v1.1"
+git push origin refs/tags/rel-1.1
+~~~
+
+Pushing a numeric `rel-MAJOR.MINOR` or `rel-MAJOR.MINOR.PATCH` tag such as `rel-1.1` or `rel-1.2.3` builds the guide from that revision and attaches `PM100_Reference_Guide.pdf` to its GitHub Release. The workflow first rebuilds the original v1.0 source and checks every rendered page against the published edition. It then builds the tagged revision twice and requires identical files. Updated content can change pagination.
+
+To build locally on macOS with the system Arial and Courier New fonts, use Python 3.12, Node 24, and Homebrew.
+
+~~~bash
+brew install librsvg
+python3.12 -m venv tools/guide-pdf/.venv
+tools/guide-pdf/.venv/bin/python -m pip install -r tools/guide-pdf/requirements.txt
+npm ci --prefix tools/guide-pdf --ignore-scripts
+tools/guide-pdf/.venv/bin/python tools/guide-pdf/render.py
+~~~
+
+The local build writes `output/pdf/PM100_Reference_Guide.pdf`. The [release workflow](.github/workflows/release-guide.yml) pins the Python and Node versions. GitHub updates its macOS image and Homebrew updates the native graphics libraries. If those changes affect the v1.0 page images, the layout check reports the affected pages before publishing.

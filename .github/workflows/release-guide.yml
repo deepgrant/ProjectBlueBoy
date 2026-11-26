@@ -1,0 +1,58 @@
+name: Release PM100 reference guide
+
+on:
+  push:
+    tags:
+      - 'rel-[0-9]+.[0-9]+'
+      - 'rel-[0-9]+.[0-9]+.[0-9]+'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: guide-release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: ${{ !github.event.deleted }}
+    runs-on: macos-26
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24.22.3'
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12.14'
+
+      - name: Install rendering dependencies
+        run: |
+          brew install librsvg
+          rsvg-convert --version
+          python -m pip install --requirement tools/guide-pdf/requirements.txt
+          npm ci --prefix tools/guide-pdf --ignore-scripts --no-audit --no-fund
+
+      - name: Check the print layout against the v1.0 release
+        run: |
+          git worktree add --detach "$RUNNER_TEMP/v1-source" 24fdf040de0121412e5c7f8bd4fb040a6a7ca3a4
+          python tools/guide-pdf/render.py --source "$RUNNER_TEMP/v1-source" --output "$RUNNER_TEMP/v1.pdf"
+          python tools/guide-pdf/check_layout.py "$RUNNER_TEMP/v1.pdf"
+
+      - name: Build the tagged guide twice and compare the PDFs
+        run: |
+          python tools/guide-pdf/render.py
+          python tools/guide-pdf/render.py --output "$RUNNER_TEMP/repeat.pdf"
+          cmp output/pdf/PM100_Reference_Guide.pdf "$RUNNER_TEMP/repeat.pdf"
+
+      - name: Publish PDF to the tag's GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash tools/guide-pdf/publish.sh
