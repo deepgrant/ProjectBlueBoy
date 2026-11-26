@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="559" viewBox="0 0 900 559" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Relay Drivers</title><desc id="desc">The high-side switch precedes the load and supplies positive voltage. For low-side outputs the load is fed from positive and the internal switch completes its return.</desc>
+<rect width="900" height="559" fill="white"/>
+<rect x="32" y="25" width="4" height="13" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="37" text-anchor="start" font-size="12" font-weight="700" fill="#415965">BLUEBOY  /  PM100DX</text>
+<text x="868" y="37" text-anchor="end" font-size="12" font-weight="700" fill="#415965">§4.4 · RELAY OUTPUTS</text>
+<text x="32" y="83" text-anchor="start" font-size="34" font-weight="700" fill="#142e3c">High-side and low-side drivers</text>
+<text x="33" y="114" text-anchor="start" font-size="17" font-weight="400" fill="#415965">Follow the series circuit from BATT+ to the 12 V return. Switch symbols show the outputs off.</text>
+<path d="M32 133 L868 133" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="166" text-anchor="start" font-size="13" font-weight="700" fill="#415965">HIGH SIDE · SOURCES CURRENT</text>
+<rect x="171" y="179" width="214" height="66" rx="4" fill="#eff4f5" stroke="#a8bac2" stroke-width="1"/>
+<text x="278" y="202" text-anchor="middle" font-size="14" font-weight="700" fill="#415965">Internal driver</text>
+<text x="32" y="231" text-anchor="start" font-size="16" font-weight="700" fill="#89501b">BATT+  +12 V</text>
+<path d="M141 225 L254 225" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="258" cy="225" r="4" fill="white" stroke="#142e3c" stroke-width="1.6"/>
+<circle cx="301" cy="225" r="4" fill="white" stroke="#142e3c" stroke-width="1.6"/>
+<path d="M261 223 L295 210" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M305 225 L532 225" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M532 225 L537 225" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M537 225 a 9.125 10 0 0 1 18.25 0 a 9.125 10 0 0 1 18.25 0 a 9.125 10 0 0 1 18.25 0 a 9.125 10 0 0 1 18.25 0" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M610 225 L615 225" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M615 225 L750 225" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="451" y="208" text-anchor="middle" font-size="14" font-weight="700" fill="#75476f">J2-21 or J2-7</text>
+<text x="574" y="257" text-anchor="middle" font-size="15" font-weight="700" fill="#142e3c">Contactor coil</text>
+<text x="763" y="231" text-anchor="start" font-size="16" font-weight="700" fill="#415965">12 V return</text>
+<text x="32" y="305" text-anchor="start" font-size="13" font-weight="700" fill="#415965">LOW SIDE · SINKS CURRENT</text>
+<rect x="504" y="318" width="214" height="66" rx="4" fill="#eff4f5" stroke="#a8bac2" stroke-width="1"/>
+<text x="610" y="341" text-anchor="middle" font-size="14" font-weight="700" fill="#415965">Internal driver</text>
+<text x="32" y="370" text-anchor="start" font-size="16" font-weight="700" fill="#89501b">BATT+  +12 V</text>
+<path d="M141 364 L226 364" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="590" cy="364" r="4" fill="white" stroke="#142e3c" stroke-width="1.6"/>
+<circle cx="633" cy="364" r="4" fill="white" stroke="#142e3c" stroke-width="1.6"/>
+<path d="M593 362 L627 349" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="226" y="348" width="172" height="32" rx="4" fill="white" stroke="#142e3c" stroke-width="1"/>
+<text x="312" y="370" text-anchor="middle" font-size="15" font-weight="700" fill="#142e3c">Indicator + resistor</text>
+<path d="M398 364 L586 364" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="456" y="347" text-anchor="middle" font-size="14" font-weight="700" fill="#75476f">J2-15 or J2-22</text>
+<path d="M637 364 L750 364" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="763" y="370" text-anchor="start" font-size="16" font-weight="700" fill="#415965">12 V return</text>
+<rect x="32" y="430" width="836" height="60" rx="3" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<rect x="32" y="430" width="4" height="60" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="454" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">RLY1 and RLY2 drive the pre-charge and main coils. RLY3 and RLY4 drive the OK and fault indicators.</text>
+<text x="46" y="476" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Continuous rating is 1.5 A for either driver type. Surge ratings are 7 A high side and 3 A low side.</text>
+<path d="M32 514 L868 514" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="539" text-anchor="start" font-size="13" font-weight="400" fill="#415965">PM/RM hardware manual pp. 15 and 56–57. An optional relay can share the RLY3 indicator circuit (§3.1).</text>
+</svg>

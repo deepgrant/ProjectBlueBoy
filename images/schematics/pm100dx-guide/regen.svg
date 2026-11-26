@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="644" viewBox="0 0 900 644" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Regen</title><desc id="desc">Drive transfers energy from the pack through the DC link and bridge to the motor. Regeneration reverses that transfer as the motor generates and the inverter returns energy to the pack.</desc>
+<rect width="900" height="644" fill="white"/>
+<rect x="32" y="25" width="4" height="13" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="37" text-anchor="start" font-size="12" font-weight="700" fill="#415965">BLUEBOY  /  PM100DX</text>
+<text x="868" y="37" text-anchor="end" font-size="12" font-weight="700" fill="#415965">§11 · REGENERATIVE BRAKING</text>
+<text x="32" y="83" text-anchor="start" font-size="34" font-weight="700" fill="#142e3c">Power flow during drive and braking</text>
+<text x="33" y="114" text-anchor="start" font-size="17" font-weight="400" fill="#415965">Arrows show net energy transfer along the same traction connections in each mode.</text>
+<path d="M32 133 L868 133" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="167" text-anchor="start" font-size="13" font-weight="700" fill="#415965">MOTORING</text>
+<rect x="32" y="194" width="172" height="66" rx="4" fill="#eff4f5" stroke="#146879" stroke-width="1"/>
+<text x="118.0" y="221" text-anchor="middle" font-size="18" font-weight="700" fill="#142e3c">HV battery</text>
+<text x="118.0" y="243" text-anchor="middle" font-size="14" font-weight="400" fill="#415965">Energy source</text>
+<rect x="252" y="194" width="170" height="66" rx="4" fill="#eff4f5" stroke="#146879" stroke-width="1"/>
+<text x="337.0" y="221" text-anchor="middle" font-size="18" font-weight="700" fill="#142e3c">DC link</text>
+<text x="337.0" y="243" text-anchor="middle" font-size="14" font-weight="400" fill="#415965">DC bus</text>
+<rect x="473" y="194" width="170" height="66" rx="4" fill="#eff4f5" stroke="#146879" stroke-width="1"/>
+<text x="558.0" y="221" text-anchor="middle" font-size="18" font-weight="700" fill="#142e3c">IGBT bridge</text>
+<text x="558.0" y="243" text-anchor="middle" font-size="14" font-weight="400" fill="#415965">DC to AC</text>
+<rect x="694" y="194" width="174" height="66" rx="4" fill="#eff4f5" stroke="#146879" stroke-width="1"/>
+<text x="781.0" y="221" text-anchor="middle" font-size="18" font-weight="700" fill="#142e3c">Motor</text>
+<text x="781.0" y="243" text-anchor="middle" font-size="14" font-weight="400" fill="#415965">Drives wheels</text>
+<path d="M207 227 L248 227" stroke="#146879" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M248 227 l-8.0 4.2 l0.0 -8.4 Z" stroke="#146879" stroke-width="1" fill="#146879" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M425 227 L469 227" stroke="#146879" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M469 227 l-8.0 4.2 l0.0 -8.4 Z" stroke="#146879" stroke-width="1" fill="#146879" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M646 227 L690 227" stroke="#146879" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M690 227 l-8.0 4.2 l0.0 -8.4 Z" stroke="#146879" stroke-width="1" fill="#146879" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="664" y="287" text-anchor="middle" font-size="13" font-weight="700" fill="#415965">A / B / C</text>
+<text x="32" y="327" text-anchor="start" font-size="13" font-weight="700" fill="#415965">REGENERATION</text>
+<rect x="32" y="354" width="172" height="66" rx="4" fill="#eff4f5" stroke="#3455a0" stroke-width="1"/>
+<text x="118.0" y="381" text-anchor="middle" font-size="18" font-weight="700" fill="#142e3c">HV battery</text>
+<text x="118.0" y="403" text-anchor="middle" font-size="14" font-weight="400" fill="#415965">Accepts charge</text>
+<rect x="252" y="354" width="170" height="66" rx="4" fill="#eff4f5" stroke="#3455a0" stroke-width="1"/>
+<text x="337.0" y="381" text-anchor="middle" font-size="18" font-weight="700" fill="#142e3c">DC link</text>
+<text x="337.0" y="403" text-anchor="middle" font-size="14" font-weight="400" fill="#415965">DC bus</text>
+<rect x="473" y="354" width="170" height="66" rx="4" fill="#eff4f5" stroke="#3455a0" stroke-width="1"/>
+<text x="558.0" y="381" text-anchor="middle" font-size="18" font-weight="700" fill="#142e3c">IGBT bridge</text>
+<text x="558.0" y="403" text-anchor="middle" font-size="14" font-weight="400" fill="#415965">AC to DC</text>
+<rect x="694" y="354" width="174" height="66" rx="4" fill="#eff4f5" stroke="#3455a0" stroke-width="1"/>
+<text x="781.0" y="381" text-anchor="middle" font-size="18" font-weight="700" fill="#142e3c">Motor</text>
+<text x="781.0" y="403" text-anchor="middle" font-size="14" font-weight="400" fill="#415965">Generator</text>
+<path d="M248 387 L207 387" stroke="#3455a0" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M207 387 l8.0 -4.2 l0.0 8.4 Z" stroke="#3455a0" stroke-width="1" fill="#3455a0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M469 387 L425 387" stroke="#3455a0" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M425 387 l8.0 -4.2 l0.0 8.4 Z" stroke="#3455a0" stroke-width="1" fill="#3455a0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M690 387 L646 387" stroke="#3455a0" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M646 387 l8.0 -4.2 l0.0 8.4 Z" stroke="#3455a0" stroke-width="1" fill="#3455a0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="664" y="447" text-anchor="middle" font-size="13" font-weight="700" fill="#415965">A / B / C</text>
+<rect x="32" y="482" width="836" height="60" rx="3" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<rect x="32" y="482" width="4" height="60" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="506" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">The main contactor must connect the pack and the BMS must permit charging. The allowed regen torque</text>
+<text x="46" y="528" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">depends on calibration and battery limits. In forward rotation, negative commanded torque produces braking.</text>
+<text x="32" y="571" text-anchor="start" font-size="15" font-weight="400" fill="#415965">In VSM mode, pedal calibration controls lift-off and brake regen. Regen_Torque_Limit_EEPROM is 0x0111.</text>
+<path d="M32 599 L868 599" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="624" text-anchor="start" font-size="13" font-weight="400" fill="#415965">PM100DX datasheet (DC link) · PM/RM software manual, regen and braking torque limits · CAN Protocol §§2.2 and 2.3.</text>
+</svg>

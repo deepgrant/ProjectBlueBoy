@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="781" viewBox="0 0 900 781" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Digital Inputs</title><desc id="desc">DIN1–4 activate when grounded and use an internal pull-up. DIN5–6 and Gen 3 DIN7–8 activate when switched to battery positive. The table gives the operating thresholds.</desc>
+<rect width="900" height="781" fill="white"/>
+<rect x="32" y="25" width="4" height="13" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="37" text-anchor="start" font-size="12" font-weight="700" fill="#415965">BLUEBOY  /  PM100DX</text>
+<text x="868" y="37" text-anchor="end" font-size="12" font-weight="700" fill="#415965">§5.3 · DIGITAL INPUTS</text>
+<text x="32" y="83" text-anchor="start" font-size="34" font-weight="700" fill="#142e3c">Switch-to-ground and switch-to-battery</text>
+<text x="33" y="114" text-anchor="start" font-size="17" font-weight="400" fill="#415965">Open contacts are shown. Each sketch follows the external switch into the inverter input.</text>
+<path d="M32 133 L868 133" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="168" text-anchor="start" font-size="13" font-weight="700" fill="#415965">SWITCH TO GROUND · DIN1–4</text>
+<rect x="338" y="181" width="530" height="146" rx="4" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="351" y="201" text-anchor="start" font-size="13" font-weight="700" fill="#415965">PM100 INPUT</text>
+<text x="36" y="256" text-anchor="start" font-size="16" font-weight="700" fill="#415965">Digital GND</text>
+<path d="M132 251 L165 251" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="169" cy="251" r="4" fill="white" stroke="#142e3c" stroke-width="1.6"/>
+<circle cx="212" cy="251" r="4" fill="white" stroke="#142e3c" stroke-width="1.6"/>
+<path d="M172 249 L206 236" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M216 251 L503 251" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="338" cy="251" r="4.2" fill="white" stroke="#142e3c" stroke-width="1.6"/>
+<text x="286" y="238" text-anchor="start" font-size="15" font-weight="700" fill="#3455a0">DINx</text>
+<path d="M457 251 L457 234" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M457 209 L457 211.5 L451 214 L463 217.75 L451 221.5 L463 225.25 L451 229 L457 231.5 L457 234" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="457" cy="251" r="3" fill="#142e3c" stroke="none" stroke-width="1.6"/>
+<path d="M457 205 L475 205" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M457 205 L457 209" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="486" y="211" text-anchor="start" font-size="15" font-weight="700" fill="#142e3c">+5 V</text>
+<text x="477" y="237" text-anchor="start" font-size="13" font-weight="400" fill="#415965">2.43 kΩ</text>
+<path d="M503 251 L507.7 251 L512.4 245 L519.45 257 L526.5 245 L533.55 257 L540.6 245 L545.3 251 L550 251" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M550 251 L694 251" stroke="#146879" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M694 251 l-8.0 4.2 l0.0 -8.4 Z" stroke="#146879" stroke-width="1" fill="#146879" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="714" y="257" text-anchor="start" font-size="16" font-weight="700" fill="#142e3c">DSP input</text>
+<text x="528" y="278" text-anchor="middle" font-size="14" font-weight="400" fill="#415965">41.7 kΩ</text>
+<text x="351" y="307" text-anchor="start" font-size="13" font-weight="400" fill="#415965">Internal filtering uses 1,000 pF at the pin and 100 pF after the series resistor.</text>
+<text x="32" y="364" text-anchor="start" font-size="13" font-weight="700" fill="#415965">SWITCH TO BATTERY · DIN5–6 ON GEN 2 / DIN5–8 ON GEN 3</text>
+<rect x="338" y="378" width="530" height="153" rx="4" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="351" y="400" text-anchor="start" font-size="13" font-weight="700" fill="#415965">PM100 INPUT</text>
+<text x="36" y="456" text-anchor="start" font-size="16" font-weight="700" fill="#89501b">BATT+  12 V</text>
+<path d="M137 451 L165 451" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="169" cy="451" r="4" fill="white" stroke="#142e3c" stroke-width="1.6"/>
+<circle cx="212" cy="451" r="4" fill="white" stroke="#142e3c" stroke-width="1.6"/>
+<path d="M172 449 L206 436" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M216 451 L404 451" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="338" cy="451" r="4.2" fill="white" stroke="#142e3c" stroke-width="1.6"/>
+<text x="286" y="438" text-anchor="start" font-size="15" font-weight="700" fill="#3455a0">DINx</text>
+<path d="M404 451 L408.7 451 L413.4 445 L420.45 457 L427.5 445 L434.55 457 L441.6 445 L446.3 451 L451 451" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M451 451 L554 451" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="427" y="435" text-anchor="middle" font-size="14" font-weight="400" fill="#415965">10 kΩ</text>
+<circle cx="506" cy="451" r="3" fill="#142e3c" stroke="none" stroke-width="1.6"/>
+<path d="M506 451 L506 467" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M506 467 L506 469.7 L500 472.4 L512 476.45 L500 480.5 L512 484.55 L500 488.6 L506 491.3 L506 494" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M506 494 L506 502" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M495.0 502 L517.0 502" stroke="#142e3c" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M499.0 507 L513.0 507" stroke="#142e3c" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M503.0 512 L509.0 512" stroke="#142e3c" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="521" y="489" text-anchor="start" font-size="13" font-weight="400" fill="#415965">4.7 kΩ</text>
+<rect x="554" y="431" width="120" height="41" rx="4" fill="white" stroke="#a8bac2" stroke-width="1"/>
+<text x="614" y="457" text-anchor="middle" font-size="15" font-weight="700" fill="#142e3c">Transistor</text>
+<path d="M674 451 L733 451" stroke="#146879" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M733 451 l-8.0 4.2 l0.0 -8.4 Z" stroke="#146879" stroke-width="1" fill="#146879" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="744" y="456" text-anchor="start" font-size="15" font-weight="700" fill="#142e3c">DSP input</text>
+<text x="562" y="415" text-anchor="start" font-size="14" font-weight="400" fill="#415965">Collector pull-up to +3.3 V via 10 kΩ</text>
+<rect x="32" y="552" width="836" height="31" rx="2" fill="#142e3c" stroke="none" stroke-width="1"/>
+<text x="44" y="573" text-anchor="start" font-size="12" font-weight="700" fill="white">INPUT FAMILY</text>
+<text x="242" y="573" text-anchor="start" font-size="12" font-weight="700" fill="white">J1 CAVITIES</text>
+<text x="524" y="573" text-anchor="start" font-size="12" font-weight="700" fill="white">ACTIVE</text>
+<text x="702" y="573" text-anchor="start" font-size="12" font-weight="700" fill="white">INACTIVE</text>
+<rect x="32" y="583" width="836" height="37" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="606.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">Switch to ground</text>
+<text x="242" y="606.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">30, 8, 20, 31</text>
+<text x="524" y="606.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Below 0.9 V</text>
+<text x="702" y="606.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Above 4.2 V</text>
+<text x="44" y="643.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">Switch to battery</text>
+<text x="242" y="643.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">9, 21 (+ 32, 10 on Gen 3)</text>
+<text x="524" y="643.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Above 2.5 V</text>
+<text x="702" y="643.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Below 1.3 V</text>
+<rect x="32" y="674" width="836" height="38" rx="3" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<rect x="32" y="674" width="4" height="38" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="698" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Maximum input voltage is 18 V for both families. Swindon labels the switch return GND.</text>
+<path d="M32 736 L868 736" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="761" text-anchor="start" font-size="13" font-weight="400" fill="#415965">PM/RM hardware manual pp. 13–14, 44 and 53–55. Input networks are simplified for identification.</text>
+</svg>

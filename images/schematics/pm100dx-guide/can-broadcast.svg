@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Can Broadcast</title><desc id="desc">Map of broadcasts 0x0A0 through 0x0B1, with nominal rates, contents and the active-message bit and mask. High-speed and torque-capability messages depend on firmware.</desc>
+<rect width="900" height="900" fill="white"/>
+<rect x="32" y="25" width="4" height="13" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="37" text-anchor="start" font-size="12" font-weight="700" fill="#415965">BLUEBOY  /  PM100DX</text>
+<text x="868" y="37" text-anchor="end" font-size="12" font-weight="700" fill="#415965">APPENDIX C.3 · CAN TELEMETRY</text>
+<text x="32" y="83" text-anchor="start" font-size="34" font-weight="700" fill="#142e3c">Broadcast message map</text>
+<text x="33" y="114" text-anchor="start" font-size="17" font-weight="400" fill="#415965">Default PM base identifier 0x0A0. Rates are nominal unless marked fixed.</text>
+<path d="M32 133 L868 133" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="32" y="163" width="836" height="31" rx="2" fill="#142e3c" stroke="none" stroke-width="1"/>
+<text x="44" y="184" text-anchor="start" font-size="12" font-weight="700" fill="white">CAN ID</text>
+<text x="147" y="184" text-anchor="start" font-size="12" font-weight="700" fill="white">RATE</text>
+<text x="315" y="184" text-anchor="start" font-size="12" font-weight="700" fill="white">BROADCAST CONTENT</text>
+<text x="673" y="184" text-anchor="start" font-size="12" font-weight="700" fill="white">WORD BIT / MASK</text>
+<rect x="32" y="194" width="836" height="31" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="214.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">0x0A0</text>
+<text x="147" y="214.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Slow · 10 Hz</text>
+<text x="315" y="214.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Temperatures 1 · IGBT modules</text>
+<text x="673" y="214.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Lo 0  /  0x0001</text>
+<text x="44" y="245.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">0x0A1</text>
+<text x="147" y="245.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Slow · 10 Hz</text>
+<text x="315" y="245.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Temperatures 2 · control board and RTDs</text>
+<text x="673" y="245.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Lo 1  /  0x0002</text>
+<rect x="32" y="256" width="836" height="31" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="276.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">0x0A2</text>
+<text x="147" y="276.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Slow · 10 Hz</text>
+<text x="315" y="276.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Temperatures 3 · motor and shudder</text>
+<text x="673" y="276.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Lo 2  /  0x0004</text>
+<text x="44" y="307.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">0x0A3</text>
+<text x="147" y="307.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Fast · 100 Hz</text>
+<text x="315" y="307.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Analog input voltages</text>
+<text x="673" y="307.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Lo 3  /  0x0008</text>
+<rect x="32" y="318" width="836" height="31" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="338.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">0x0A4</text>
+<text x="147" y="338.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Fast · 100 Hz</text>
+<text x="315" y="338.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Digital input status</text>
+<text x="673" y="338.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Lo 4  /  0x0010</text>
+<text x="44" y="369.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">0x0A5</text>
+<text x="147" y="369.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Fast · 100 Hz</text>
+<text x="315" y="369.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Motor position and speed</text>
+<text x="673" y="369.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Lo 5  /  0x0020</text>
+<rect x="32" y="380" width="836" height="31" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="400.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">0x0A6</text>
+<text x="147" y="400.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Fast · 100 Hz</text>
+<text x="315" y="400.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Current information</text>
+<text x="673" y="400.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Lo 6  /  0x0040</text>
+<text x="44" y="431.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">0x0A7</text>
+<text x="147" y="431.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Fast · 100 Hz</text>
+<text x="315" y="431.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Voltage information</text>
+<text x="673" y="431.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Lo 7  /  0x0080</text>
+<rect x="32" y="442" width="836" height="31" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="462.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">0x0A8</text>
+<text x="147" y="462.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Fast · 100 Hz</text>
+<text x="315" y="462.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Flux information</text>
+<text x="673" y="462.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Lo 8  /  0x0100</text>
+<text x="44" y="493.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">0x0A9</text>
+<text x="147" y="493.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Slow · 10 Hz</text>
+<text x="315" y="493.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Internal power-rail voltages</text>
+<text x="673" y="493.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Lo 9  /  0x0200</text>
+<rect x="32" y="504" width="836" height="31" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="524.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">0x0AA</text>
+<text x="147" y="524.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Fast · 100 Hz</text>
+<text x="315" y="524.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Internal states</text>
+<text x="673" y="524.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Lo 10  /  0x0400</text>
+<text x="44" y="555.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">0x0AB</text>
+<text x="147" y="555.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Fast · 100 Hz</text>
+<text x="315" y="555.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">POST and run faults</text>
+<text x="673" y="555.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Lo 11  /  0x0800</text>
+<rect x="32" y="566" width="836" height="31" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="586.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">0x0AC</text>
+<text x="147" y="586.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Fast · 100 Hz</text>
+<text x="315" y="586.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Torque and timer information</text>
+<text x="673" y="586.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Lo 12  /  0x1000</text>
+<text x="44" y="617.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">0x0AD</text>
+<text x="147" y="617.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Fast · 100 Hz</text>
+<text x="315" y="617.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Modulation index and flux weakening</text>
+<text x="673" y="617.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Lo 13  /  0x2000</text>
+<rect x="32" y="628" width="836" height="31" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="648.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">0x0AE</text>
+<text x="147" y="648.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Slow · 10 Hz</text>
+<text x="315" y="648.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Firmware information</text>
+<text x="673" y="648.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Lo 14  /  0x4000</text>
+<text x="44" y="679.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">0x0AF</text>
+<text x="147" y="679.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">100 Hz fixed</text>
+<text x="315" y="679.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Diagnostic data</text>
+<text x="673" y="679.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Lo 15  /  0x8000</text>
+<rect x="32" y="690" width="836" height="31" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="710.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">0x0B0</text>
+<text x="147" y="710.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">333 Hz fixed</text>
+<text x="315" y="710.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">High-speed snapshot · firmware 2042+</text>
+<text x="673" y="710.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Hi 0  /  0x0001*</text>
+<text x="44" y="741.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">0x0B1</text>
+<text x="147" y="741.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Fast · 100 Hz</text>
+<text x="315" y="741.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Torque capability · PM/RM release 2050</text>
+<text x="673" y="741.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Hi 1  /  0x0002</text>
+<rect x="32" y="769" width="836" height="60" rx="3" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<rect x="32" y="769" width="4" height="60" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="793" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Low-word bits enable their corresponding broadcasts when set. *High-word bit 0 enables 0x0B0 when clear</text>
+<text x="46" y="815" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">(typical high word 0xFFFE). Fast/slow intervals are configurable from firmware 2025.</text>
+<path d="M32 855 L868 855" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="880" text-anchor="start" font-size="13" font-weight="400" fill="#415965">Cascadia CAN Protocol rev 6.3 pp. 17–18, 21 and 31 · PM/RM release 2050 DBC.</text>
+</svg>

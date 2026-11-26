@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="662" viewBox="0 0 900 662" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Firmware Programming</title><desc id="desc">Save the configuration, select the board and HEX image, power down logic, close J1-7 to J1-22 and repower. Program, then power down, open J1-7, reboot and verify firmware.</desc>
+<rect width="900" height="662" fill="white"/>
+<rect x="32" y="25" width="4" height="13" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="37" text-anchor="start" font-size="12" font-weight="700" fill="#415965">BLUEBOY  /  PM100DX</text>
+<text x="868" y="37" text-anchor="end" font-size="12" font-weight="700" fill="#415965">§9.3 · C2PROG</text>
+<text x="32" y="83" text-anchor="start" font-size="34" font-weight="700" fill="#142e3c">Firmware programming sequence</text>
+<text x="33" y="114" text-anchor="start" font-size="17" font-weight="400" fill="#415965">PM100 serial bootloader • select the image and DSP target for the installed board.</text>
+<path d="M32 133 L868 133" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M56 181 L56 499" stroke="#a8bac2" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="56" cy="183" r="14" fill="#146879" stroke="none" stroke-width="1.6"/>
+<text x="56" y="188" text-anchor="middle" font-size="13" font-weight="700" fill="white">01</text>
+<text x="84" y="181" text-anchor="start" font-size="18" font-weight="700" fill="#142e3c">Prepare the service link</text>
+<text x="84" y="203" text-anchor="start" font-size="15" font-weight="400" fill="#415965">Save the current EEPROM settings. Connect J1-12, J1-35 and J1-22 to the service adapter.</text>
+<circle cx="56" cy="248" r="14" fill="#146879" stroke="none" stroke-width="1.6"/>
+<text x="56" y="253" text-anchor="middle" font-size="13" font-weight="700" fill="white">02</text>
+<text x="84" y="246" text-anchor="start" font-size="18" font-weight="700" fill="#142e3c">Select the target and image</text>
+<text x="84" y="268" text-anchor="start" font-size="15" font-weight="400" fill="#415965">In C2Prog select the COM port, board target, oscillator and matching release .hex file.</text>
+<circle cx="56" cy="313" r="14" fill="#89501b" stroke="none" stroke-width="1.6"/>
+<text x="56" y="318" text-anchor="middle" font-size="13" font-weight="700" fill="white">03</text>
+<text x="84" y="311" text-anchor="start" font-size="18" font-weight="700" fill="#142e3c">Enter the serial bootloader</text>
+<text x="84" y="333" text-anchor="start" font-size="15" font-weight="400" fill="#415965">Switch off 12 V logic power. Connect J1-7 (/PROG_ENA) to J1-22, then restore 12 V.</text>
+<circle cx="56" cy="378" r="14" fill="#146879" stroke="none" stroke-width="1.6"/>
+<text x="56" y="383" text-anchor="middle" font-size="13" font-weight="700" fill="white">04</text>
+<text x="84" y="376" text-anchor="start" font-size="18" font-weight="700" fill="#142e3c">Program the inverter</text>
+<text x="84" y="398" text-anchor="start" font-size="15" font-weight="400" fill="#415965">Click Program. Keep logic power stable while C2Prog writes and verifies the image.</text>
+<circle cx="56" cy="443" r="14" fill="#89501b" stroke="none" stroke-width="1.6"/>
+<text x="56" y="448" text-anchor="middle" font-size="13" font-weight="700" fill="white">05</text>
+<text x="84" y="441" text-anchor="start" font-size="18" font-weight="700" fill="#142e3c">Restore the normal boot wiring</text>
+<text x="84" y="463" text-anchor="start" font-size="15" font-weight="400" fill="#415965">After completion, acknowledge the status, switch logic power off and open the J1-7 jumper.</text>
+<circle cx="56" cy="508" r="14" fill="#146879" stroke="none" stroke-width="1.6"/>
+<text x="56" y="513" text-anchor="middle" font-size="13" font-weight="700" fill="white">06</text>
+<text x="84" y="506" text-anchor="start" font-size="18" font-weight="700" fill="#142e3c">Verify the running version</text>
+<text x="84" y="528" text-anchor="start" font-size="15" font-weight="400" fill="#415965">Restore 12 V and check the firmware version in RMS GUI. Follow the release’s EEPROM instructions.</text>
+<rect x="32" y="556" width="836" height="38" rx="3" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<rect x="32" y="556" width="4" height="38" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="580" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">J1-22 is the serial reference. Keep J1-7 and J1-22 separate from vehicle 12 V ground.</text>
+<path d="M32 617 L868 617" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="642" text-anchor="start" font-size="13" font-weight="400" fill="#415965">PM/RM software manual §§1–2 · PM/RM hardware manual p. 48 · Board target and release groups in §§9.1–9.2 of the guide.</text>
+</svg>

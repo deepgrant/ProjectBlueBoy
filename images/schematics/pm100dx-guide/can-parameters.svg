@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="680" viewBox="0 0 900 680" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Can Parameters</title><desc id="desc">A request carries the parameter address, read/write flag and data. The response echoes the address and reports write success. Unrecognized addresses return address zero.</desc>
+<rect width="900" height="680" fill="white"/>
+<rect x="32" y="25" width="4" height="13" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="37" text-anchor="start" font-size="12" font-weight="700" fill="#415965">BLUEBOY  /  PM100DX</text>
+<text x="868" y="37" text-anchor="end" font-size="12" font-weight="700" fill="#415965">APPENDIX C.6 · PARAMETER ACCESS</text>
+<text x="32" y="83" text-anchor="start" font-size="34" font-weight="700" fill="#142e3c">Parameter request and response</text>
+<text x="33" y="114" text-anchor="start" font-size="17" font-weight="400" fill="#415965">0x0C1 requests a read or write. The PM100 returns the result on 0x0C2.</text>
+<path d="M32 133 L868 133" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="32" y="183" width="200" height="66" rx="4" fill="#eff4f5" stroke="#146879" stroke-width="1"/>
+<text x="132.0" y="210" text-anchor="middle" font-size="18" font-weight="700" fill="#142e3c">Vehicle controller</text>
+<text x="132.0" y="232" text-anchor="middle" font-size="14" font-weight="400" fill="#415965">CAN requester</text>
+<rect x="668" y="183" width="200" height="66" rx="4" fill="#eff4f5" stroke="#146879" stroke-width="1"/>
+<text x="768.0" y="210" text-anchor="middle" font-size="18" font-weight="700" fill="#142e3c">PM100</text>
+<text x="768.0" y="232" text-anchor="middle" font-size="14" font-weight="400" fill="#415965">Parameter access</text>
+<path d="M246 198 L655 198" stroke="#146879" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M655 198 l-8.0 4.2 l0.0 -8.4 Z" stroke="#146879" stroke-width="1" fill="#146879" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M655 238 L246 238" stroke="#3455a0" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M246 238 l8.0 -4.2 l0.0 8.4 Z" stroke="#3455a0" stroke-width="1" fill="#3455a0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="450" y="186" text-anchor="middle" font-size="15" font-weight="700" fill="#146879">0x0C1  ·  request</text>
+<text x="450" y="267" text-anchor="middle" font-size="15" font-weight="700" fill="#3455a0">0x0C2  ·  response</text>
+<rect x="32" y="300" width="836" height="31" rx="2" fill="#142e3c" stroke="none" stroke-width="1"/>
+<text x="44" y="321" text-anchor="start" font-size="12" font-weight="700" fill="white">BYTE POSITIONS</text>
+<text x="187" y="321" text-anchor="start" font-size="12" font-weight="700" fill="white">REQUEST → INVERTER</text>
+<text x="520" y="321" text-anchor="start" font-size="12" font-weight="700" fill="white">RESPONSE → VEHICLE</text>
+<rect x="32" y="331" width="836" height="41" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="356.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">0–1</text>
+<text x="187" y="356.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Unsigned parameter address, low byte first</text>
+<text x="520" y="356.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Address echoed (0x0000 for an unknown address)</text>
+<text x="44" y="397.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">2</text>
+<text x="187" y="397.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">0 = read, 1 = write</text>
+<text x="520" y="397.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">0 = read or write unsuccessful, 1 = written</text>
+<rect x="32" y="413" width="836" height="41" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="438.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">3</text>
+<text x="187" y="438.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Reserved, send 0x00</text>
+<text x="520" y="438.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Reserved</text>
+<text x="44" y="479.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">4–5</text>
+<text x="187" y="479.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Value for write, encoded for the parameter</text>
+<text x="520" y="479.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Read value or echoed write data</text>
+<rect x="32" y="495" width="836" height="41" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="520.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">6–7</text>
+<text x="187" y="520.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Reserved in the §2.3.1 format, send zero</text>
+<text x="520" y="520.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Reserved in the §2.3.1 format</text>
+<rect x="32" y="552" width="836" height="60" rx="3" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<rect x="32" y="552" width="4" height="60" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="576" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Addresses 0–99 are general parameters. Addresses 100–499 access EEPROM parameters. Write EEPROM</text>
+<text x="46" y="598" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">with the motor disabled. The read and write examples below use 16-bit data in bytes 4–5.</text>
+<path d="M32 635 L868 635" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="660" text-anchor="start" font-size="13" font-weight="400" fill="#415965">Cascadia CAN Protocol rev 6.3 §§2.3–2.3.2, pp. 37–38.</text>
+</svg>

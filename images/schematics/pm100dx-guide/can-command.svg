@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="697" viewBox="0 0 900 697" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Can Command</title><desc id="desc">Bytes 0–1 request torque, 2–3 request speed, 4 sets direction, 5 holds control bits, and 6–7 set a torque limit. Send a disable before the first enable.</desc>
+<rect width="900" height="697" fill="white"/>
+<rect x="32" y="25" width="4" height="13" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="37" text-anchor="start" font-size="12" font-weight="700" fill="#415965">BLUEBOY  /  PM100DX</text>
+<text x="868" y="37" text-anchor="end" font-size="12" font-weight="700" fill="#415965">APPENDIX C.5 · CAN COMMANDS</text>
+<text x="32" y="83" text-anchor="start" font-size="34" font-weight="700" fill="#142e3c">0x0C0 drive command</text>
+<text x="33" y="114" text-anchor="start" font-size="17" font-weight="400" fill="#415965">Vehicle controller to PM100 • DLC 8 • two-byte fields are little-endian.</text>
+<path d="M32 133 L868 133" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="81" y="171" text-anchor="middle" font-size="14" font-weight="700" fill="#415965">Byte 0</text>
+<rect x="32" y="182" width="100" height="51" rx="2" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="82" y="215" text-anchor="middle" font-size="20" font-weight="700" fill="white">Torque L</text>
+<text x="186" y="171" text-anchor="middle" font-size="14" font-weight="700" fill="#415965">Byte 1</text>
+<rect x="137" y="182" width="100" height="51" rx="2" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="187" y="215" text-anchor="middle" font-size="20" font-weight="700" fill="white">Torque H</text>
+<text x="291" y="171" text-anchor="middle" font-size="14" font-weight="700" fill="#415965">Byte 2</text>
+<rect x="242" y="182" width="100" height="51" rx="2" fill="#3455a0" stroke="none" stroke-width="1"/>
+<text x="292" y="215" text-anchor="middle" font-size="20" font-weight="700" fill="white">Speed L</text>
+<text x="396" y="171" text-anchor="middle" font-size="14" font-weight="700" fill="#415965">Byte 3</text>
+<rect x="347" y="182" width="100" height="51" rx="2" fill="#3455a0" stroke="none" stroke-width="1"/>
+<text x="397" y="215" text-anchor="middle" font-size="20" font-weight="700" fill="white">Speed H</text>
+<text x="501" y="171" text-anchor="middle" font-size="14" font-weight="700" fill="#415965">Byte 4</text>
+<rect x="452" y="182" width="100" height="51" rx="2" fill="#89501b" stroke="none" stroke-width="1"/>
+<text x="502" y="215" text-anchor="middle" font-size="20" font-weight="700" fill="white">Dir</text>
+<text x="606" y="171" text-anchor="middle" font-size="14" font-weight="700" fill="#415965">Byte 5</text>
+<rect x="557" y="182" width="100" height="51" rx="2" fill="#75476f" stroke="none" stroke-width="1"/>
+<text x="607" y="215" text-anchor="middle" font-size="20" font-weight="700" fill="white">Flags</text>
+<text x="711" y="171" text-anchor="middle" font-size="14" font-weight="700" fill="#415965">Byte 6</text>
+<rect x="662" y="182" width="100" height="51" rx="2" fill="#415965" stroke="none" stroke-width="1"/>
+<text x="712" y="215" text-anchor="middle" font-size="20" font-weight="700" fill="white">Limit L</text>
+<text x="816" y="171" text-anchor="middle" font-size="14" font-weight="700" fill="#415965">Byte 7</text>
+<rect x="767" y="182" width="100" height="51" rx="2" fill="#415965" stroke="none" stroke-width="1"/>
+<text x="817" y="215" text-anchor="middle" font-size="20" font-weight="700" fill="white">Limit H</text>
+<rect x="32" y="259" width="836" height="31" rx="2" fill="#142e3c" stroke="none" stroke-width="1"/>
+<text x="44" y="280" text-anchor="start" font-size="12" font-weight="700" fill="white">BYTES / BIT</text>
+<text x="168" y="280" text-anchor="start" font-size="12" font-weight="700" fill="white">FIELD</text>
+<text x="359" y="280" text-anchor="start" font-size="12" font-weight="700" fill="white">MEANING</text>
+<rect x="32" y="290" width="836" height="37" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="313.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">0–1</text>
+<text x="168" y="313.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Torque command</text>
+<text x="359" y="313.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Signed 16-bit, 0.1 N·m/count. Feedforward torque in speed mode.</text>
+<text x="44" y="350.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">2–3</text>
+<text x="168" y="350.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Speed command</text>
+<text x="359" y="350.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Signed RPM. A nonzero value can limit speed in torque mode (2048+).</text>
+<rect x="32" y="364" width="836" height="37" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="387.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">4</text>
+<text x="168" y="387.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Direction</text>
+<text x="359" y="387.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">0 reverse, 1 forward. Disable before changing direction.</text>
+<text x="44" y="424.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">5.0 / 5.1</text>
+<text x="168" y="424.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Enable / discharge</text>
+<text x="359" y="424.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Bit 0 enables the drive. Bit 1 requests active discharge.</text>
+<rect x="32" y="438" width="836" height="37" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="461.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">5.2</text>
+<text x="168" y="461.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Speed mode override</text>
+<text x="359" y="461.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">1 forces torque mode to speed mode. 0 leaves the configured mode.</text>
+<text x="44" y="498.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">5.4–7</text>
+<text x="168" y="498.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Rolling counter</text>
+<text x="359" y="498.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Gen 5 / CM firmware only, when configured.</text>
+<rect x="32" y="512" width="836" height="37" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="535.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">6–7</text>
+<text x="168" y="535.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Torque limit</text>
+<text x="359" y="535.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">0 uses EEPROM limits. Positive overrides motor and regen limits (1953+).</text>
+<rect x="32" y="566" width="836" height="60" rx="3" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<rect x="32" y="566" width="4" height="60" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="590" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Send Disable before Enable to clear the startup lockout. Broadcast at least every 500 ms (10–50 ms typical).</text>
+<text x="46" y="612" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">The controller processes the message every 3 ms. Use zero in bytes 6–7 on firmware predating 1953.</text>
+<path d="M32 652 L868 652" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="677" text-anchor="start" font-size="13" font-weight="400" fill="#415965">Cascadia CAN Protocol rev 6.3 pp. 32–34 · Positive/negative torque interpretation depends on rotation direction.</text>
+</svg>

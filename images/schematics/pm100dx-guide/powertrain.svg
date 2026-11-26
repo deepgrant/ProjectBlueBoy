@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="725" viewBox="0 0 900 725" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Powertrain</title><desc id="desc">Traction power passes through the fused contactors, DC link and bridge to the three-phase motor. J2 receives logic power and feedback. J1 carries CAN, service and pedal signals.</desc>
+<rect width="900" height="725" fill="white"/>
+<rect x="32" y="25" width="4" height="13" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="37" text-anchor="start" font-size="12" font-weight="700" fill="#415965">BLUEBOY  /  PM100DX</text>
+<text x="868" y="37" text-anchor="end" font-size="12" font-weight="700" fill="#415965">§1 · ARCHITECTURE</text>
+<text x="32" y="83" text-anchor="start" font-size="34" font-weight="700" fill="#142e3c">PM100DX powertrain</text>
+<text x="33" y="114" text-anchor="start" font-size="17" font-weight="400" fill="#415965">Traction power, low-voltage controls and position feedback.</text>
+<path d="M32 133 L868 133" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="165" text-anchor="start" font-size="13" font-weight="700" fill="#415965">TRACTION POWER</text>
+<rect x="32" y="197" width="143" height="66" rx="4" fill="#eff4f5" stroke="#89501b" stroke-width="1"/>
+<text x="103.5" y="224" text-anchor="middle" font-size="18" font-weight="700" fill="#142e3c">HV battery</text>
+<text x="103.5" y="246" text-anchor="middle" font-size="14" font-weight="400" fill="#415965">50–400 V DC</text>
+<rect x="214" y="197" width="157" height="66" rx="4" fill="#eff4f5" stroke="#89501b" stroke-width="1"/>
+<text x="292.5" y="224" text-anchor="middle" font-size="18" font-weight="700" fill="#142e3c">HV switching</text>
+<text x="292.5" y="246" text-anchor="middle" font-size="14" font-weight="400" fill="#415965">Fuse and contactors</text>
+<rect x="415" y="171" width="269" height="118" rx="4" fill="#f3f6f7" stroke="#a8bac2" stroke-width="1"/>
+<text x="430" y="194" text-anchor="start" font-size="13" font-weight="700" fill="#415965">PM100DX INVERTER</text>
+<rect x="430" y="207" width="97" height="66" rx="4" fill="#eff4f5" stroke="#89501b" stroke-width="1"/>
+<text x="478.5" y="234" text-anchor="middle" font-size="18" font-weight="700" fill="#142e3c">DC link</text>
+<text x="478.5" y="256" text-anchor="middle" font-size="14" font-weight="400" fill="#415965">440 µF</text>
+<rect x="563" y="207" width="106" height="66" rx="4" fill="#eff4f5" stroke="#89501b" stroke-width="1"/>
+<text x="616.0" y="234" text-anchor="middle" font-size="18" font-weight="700" fill="#142e3c">Bridge</text>
+<text x="616.0" y="256" text-anchor="middle" font-size="14" font-weight="400" fill="#415965">3-phase IGBT</text>
+<rect x="743" y="197" width="125" height="66" rx="4" fill="#eff4f5" stroke="#89501b" stroke-width="1"/>
+<text x="805.5" y="224" text-anchor="middle" font-size="18" font-weight="700" fill="#142e3c">AC motor</text>
+<text x="805.5" y="246" text-anchor="middle" font-size="14" font-weight="400" fill="#415965">Induction / PM</text>
+<path d="M176 231 L212 231" stroke="#89501b" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M212 231 l-8.0 4.2 l0.0 -8.4 Z" stroke="#89501b" stroke-width="1" fill="#89501b" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M176 231 l8.0 -4.2 l0.0 8.4 Z" stroke="#89501b" stroke-width="1" fill="#89501b" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M372 231 L427 231" stroke="#89501b" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M427 231 l-8.0 4.2 l0.0 -8.4 Z" stroke="#89501b" stroke-width="1" fill="#89501b" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M372 231 l8.0 -4.2 l0.0 8.4 Z" stroke="#89501b" stroke-width="1" fill="#89501b" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M528 231 L560 231" stroke="#89501b" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M560 231 l-8.0 4.2 l0.0 -8.4 Z" stroke="#89501b" stroke-width="1" fill="#89501b" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M528 231 l8.0 -4.2 l0.0 8.4 Z" stroke="#89501b" stroke-width="1" fill="#89501b" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M670 231 L740 231" stroke="#89501b" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M740 231 l-8.0 4.2 l0.0 -8.4 Z" stroke="#89501b" stroke-width="1" fill="#89501b" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M670 231 l8.0 -4.2 l0.0 8.4 Z" stroke="#89501b" stroke-width="1" fill="#89501b" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="714" y="215" text-anchor="middle" font-size="12" font-weight="700" fill="#89501b">A/B/C</text>
+<text x="32" y="326" text-anchor="start" font-size="13" font-weight="700" fill="#415965">CONTROL AND FEEDBACK</text>
+<rect x="492" y="354" width="376" height="210" rx="4" fill="#eff4f5" stroke="#a8bac2" stroke-width="1"/>
+<text x="513" y="380" text-anchor="start" font-size="13" font-weight="700" fill="#415965">INVERTER LOGIC</text>
+<text x="513" y="418" text-anchor="start" font-size="17" font-weight="700" fill="#142e3c">J2 · logic power</text>
+<text x="513" y="455" text-anchor="start" font-size="17" font-weight="700" fill="#142e3c">J1 · CAN A or analog / digital inputs</text>
+<text x="513" y="494" text-anchor="start" font-size="17" font-weight="700" fill="#142e3c">J2 · encoder or resolver inputs</text>
+<text x="513" y="532" text-anchor="start" font-size="17" font-weight="700" fill="#142e3c">J1 · RS-232 service interface</text>
+<text x="32" y="417" text-anchor="start" font-size="16" font-weight="700" fill="#142e3c">12 V battery</text>
+<text x="172" y="417" text-anchor="start" font-size="14" font-weight="400" fill="#415965">BATT+ on J2-8/23, return on J2-6/14</text>
+<path d="M451 412 L489 412" stroke="#146879" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M489 412 l-8.0 4.2 l0.0 -8.4 Z" stroke="#146879" stroke-width="1" fill="#146879" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="455" text-anchor="start" font-size="16" font-weight="700" fill="#142e3c">Vehicle controls</text>
+<text x="172" y="455" text-anchor="start" font-size="14" font-weight="400" fill="#415965">VCU over CAN, or pedals and switches</text>
+<path d="M451 450 L489 450" stroke="#146879" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M489 450 l-8.0 4.2 l0.0 -8.4 Z" stroke="#146879" stroke-width="1" fill="#146879" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="493" text-anchor="start" font-size="16" font-weight="700" fill="#142e3c">Motor position</text>
+<text x="172" y="493" text-anchor="start" font-size="14" font-weight="400" fill="#415965">Encoder A/B or resolver SIN/COS</text>
+<path d="M451 488 L489 488" stroke="#146879" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M489 488 l-8.0 4.2 l0.0 -8.4 Z" stroke="#146879" stroke-width="1" fill="#146879" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="531" text-anchor="start" font-size="16" font-weight="700" fill="#142e3c">Service laptop</text>
+<text x="172" y="531" text-anchor="start" font-size="14" font-weight="400" fill="#415965">Configuration, measurements and faults</text>
+<path d="M451 526 L489 526" stroke="#146879" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M489 526 l-8.0 4.2 l0.0 -8.4 Z" stroke="#146879" stroke-width="1" fill="#146879" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M451 526 l8.0 -4.2 l0.0 8.4 Z" stroke="#146879" stroke-width="1" fill="#146879" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="33" y="598" text-anchor="start" font-size="15" font-weight="400" fill="#415965">The control DSP uses rotor feedback to drive the three-phase bridge. CAN A also returns status to the VCU.</text>
+<rect x="32" y="620" width="836" height="38" rx="3" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<rect x="32" y="620" width="4" height="38" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="644" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Motoring sends energy from pack to motor. Regeneration sends energy back through the same bridge and DC link.</text>
+<path d="M32 680 L868 680" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="705" text-anchor="start" font-size="13" font-weight="400" fill="#415965">PM100 propulsion inverter datasheet (DX column) · PM/RM hardware manual §§3.2 and 3.7.</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="593" viewBox="0 0 900 593" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Can Bus</title><desc id="desc">CAN high and CAN low run continuously along the trunk. Two 120 Ω resistors bridge high to low at opposite ends. Short branches connect the VCU and BMS.</desc>
+<rect width="900" height="593" fill="white"/>
+<rect x="32" y="25" width="4" height="13" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="37" text-anchor="start" font-size="12" font-weight="700" fill="#415965">BLUEBOY  /  PM100DX</text>
+<text x="868" y="37" text-anchor="end" font-size="12" font-weight="700" fill="#415965">§7.1 · CAN PHYSICAL LAYER</text>
+<text x="32" y="83" text-anchor="start" font-size="34" font-weight="700" fill="#142e3c">CAN A bus topology</text>
+<text x="33" y="114" text-anchor="start" font-size="17" font-weight="400" fill="#415965">Example with the PM100 at one physical end of a twisted-pair trunk.</text>
+<path d="M32 133 L868 133" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="70" y="181" width="166" height="66" rx="4" fill="#eff4f5" stroke="#146879" stroke-width="1"/>
+<text x="153.0" y="208" text-anchor="middle" font-size="18" font-weight="700" fill="#142e3c">PM100DX</text>
+<text x="153.0" y="230" text-anchor="middle" font-size="14" font-weight="400" fill="#415965">CAN A</text>
+<path d="M141 247 L141 311" stroke="#146879" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M165 247 V303 Q179 311 165 319 V365" stroke="#3455a0" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="290" y="181" width="166" height="66" rx="4" fill="#eff4f5" stroke="#146879" stroke-width="1"/>
+<text x="373.0" y="208" text-anchor="middle" font-size="18" font-weight="700" fill="#142e3c">Vehicle controller</text>
+<text x="373.0" y="230" text-anchor="middle" font-size="14" font-weight="400" fill="#415965">CAN node</text>
+<path d="M361 247 L361 311" stroke="#146879" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M385 247 V303 Q399 311 385 319 V365" stroke="#3455a0" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="504" y="181" width="166" height="66" rx="4" fill="#eff4f5" stroke="#146879" stroke-width="1"/>
+<text x="587.0" y="208" text-anchor="middle" font-size="18" font-weight="700" fill="#142e3c">BMS</text>
+<text x="587.0" y="230" text-anchor="middle" font-size="14" font-weight="400" fill="#415965">CAN node</text>
+<path d="M575 247 L575 311" stroke="#146879" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M599 247 V303 Q613 311 599 319 V365" stroke="#3455a0" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="683" y="181" width="166" height="66" rx="4" fill="#eff4f5" stroke="#146879" stroke-width="1"/>
+<text x="766.0" y="208" text-anchor="middle" font-size="18" font-weight="700" fill="#142e3c">Monitor</text>
+<text x="766.0" y="230" text-anchor="middle" font-size="14" font-weight="400" fill="#415965">CAN node</text>
+<path d="M754 247 L754 311" stroke="#146879" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M778 247 V303 Q792 311 778 319 V365" stroke="#3455a0" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M85 311 L815 311" stroke="#146879" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M85 365 L815 365" stroke="#3455a0" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="141" cy="311" r="3.6" fill="#146879" stroke="none" stroke-width="1.6"/>
+<circle cx="165" cy="365" r="3.6" fill="#3455a0" stroke="none" stroke-width="1.6"/>
+<circle cx="361" cy="311" r="3.6" fill="#146879" stroke="none" stroke-width="1.6"/>
+<circle cx="385" cy="365" r="3.6" fill="#3455a0" stroke="none" stroke-width="1.6"/>
+<circle cx="575" cy="311" r="3.6" fill="#146879" stroke="none" stroke-width="1.6"/>
+<circle cx="599" cy="365" r="3.6" fill="#3455a0" stroke="none" stroke-width="1.6"/>
+<circle cx="754" cy="311" r="3.6" fill="#146879" stroke="none" stroke-width="1.6"/>
+<circle cx="778" cy="365" r="3.6" fill="#3455a0" stroke="none" stroke-width="1.6"/>
+<path d="M85 311 L85 321" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M85 321 L85 324.5 L79 328 L91 333.25 L79 338.5 L91 343.75 L79 349 L85 352.5 L85 356" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M85 356 L85 365" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="85" cy="311" r="3.4" fill="#146879" stroke="none" stroke-width="1.6"/>
+<circle cx="85" cy="365" r="3.4" fill="#3455a0" stroke="none" stroke-width="1.6"/>
+<path d="M815 311 L815 321" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M815 321 L815 324.5 L809 328 L821 333.25 L809 338.5 L821 343.75 L809 349 L815 352.5 L815 356" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M815 356 L815 365" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="815" cy="311" r="3.4" fill="#146879" stroke="none" stroke-width="1.6"/>
+<circle cx="815" cy="365" r="3.4" fill="#3455a0" stroke="none" stroke-width="1.6"/>
+<text x="92" y="398" text-anchor="middle" font-size="16" font-weight="700" fill="#142e3c">120 Ω</text>
+<text x="809" y="398" text-anchor="middle" font-size="16" font-weight="700" fill="#142e3c">120 Ω</text>
+<text x="415" y="299" text-anchor="start" font-size="15" font-weight="700" fill="#146879">CANA_H · J1-33</text>
+<text x="415" y="390" text-anchor="start" font-size="15" font-weight="700" fill="#3455a0">CANA_L · J1-11</text>
+<rect x="32" y="432" width="836" height="60" rx="3" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<rect x="32" y="432" width="4" height="60" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="456" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Place one 120 Ω termination across each physical end. At a PM100 endpoint, its configurable CAN A</text>
+<text x="46" y="478" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">terminator can supply that end. Use short stubs. Standard PM traffic defaults to 250 kbit/s.</text>
+<text x="33" y="521" text-anchor="start" font-size="15" font-weight="400" fill="#415965">Supported bit rates: 125, 250, 500 and 1,000 kbit/s. The PM hardware manual reserves CAN B.</text>
+<path d="M32 548 L868 548" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="573" text-anchor="start" font-size="13" font-weight="400" fill="#415965">PM/RM hardware manual p. 47 · Cascadia CAN Protocol rev 6.3, hardware settings and message formats.</text>
+</svg>

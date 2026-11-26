@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="760" viewBox="0 0 900 760" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">J2 Groups</title><desc id="desc">J2 groups the switched 12 V supply, returns, relay drivers, encoder, resolver and three reserved cavities. The numbered locator is a rear wire-entry view.</desc>
+<rect width="900" height="760" fill="white"/>
+<rect x="32" y="25" width="4" height="13" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="37" text-anchor="start" font-size="12" font-weight="700" fill="#415965">BLUEBOY  /  PM100DX</text>
+<text x="868" y="37" text-anchor="end" font-size="12" font-weight="700" fill="#415965">§4.2 · J2 PINOUT</text>
+<text x="32" y="83" text-anchor="start" font-size="34" font-weight="700" fill="#142e3c">J2 by function</text>
+<text x="33" y="114" text-anchor="start" font-size="17" font-weight="400" fill="#415965">23-way AMPSEAL 770680-1. Pin numbers below follow the order of the signal names.</text>
+<path d="M32 133 L868 133" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="116.5" y="162" width="48" height="10" rx="2" fill="#eff4f5" stroke="#a8bac2" stroke-width="1"/>
+<rect x="34" y="169" width="213" height="83" rx="7" fill="#eff4f5" stroke="#a8bac2" stroke-width="1"/>
+<circle cx="53" cy="186" r="10" fill="#146879" stroke="none" stroke-width="1.6"/>
+<text x="53" y="190" text-anchor="middle" font-size="11" font-weight="700" fill="white">1</text>
+<circle cx="78" cy="186" r="10" fill="#146879" stroke="none" stroke-width="1.6"/>
+<text x="78" y="190" text-anchor="middle" font-size="11" font-weight="700" fill="white">2</text>
+<circle cx="103" cy="186" r="10" fill="#3455a0" stroke="none" stroke-width="1.6"/>
+<text x="103" y="190" text-anchor="middle" font-size="11" font-weight="700" fill="white">3</text>
+<circle cx="128" cy="186" r="10" fill="#3455a0" stroke="none" stroke-width="1.6"/>
+<text x="128" y="190" text-anchor="middle" font-size="11" font-weight="700" fill="white">4</text>
+<circle cx="153" cy="186" r="10" fill="#415965" stroke="none" stroke-width="1.6"/>
+<text x="153" y="190" text-anchor="middle" font-size="11" font-weight="700" fill="white">5</text>
+<circle cx="178" cy="186" r="10" fill="#89501b" stroke="none" stroke-width="1.6"/>
+<text x="178" y="190" text-anchor="middle" font-size="11" font-weight="700" fill="white">6</text>
+<circle cx="203" cy="186" r="10" fill="#75476f" stroke="none" stroke-width="1.6"/>
+<text x="203" y="190" text-anchor="middle" font-size="11" font-weight="700" fill="white">7</text>
+<circle cx="228" cy="186" r="10" fill="#89501b" stroke="none" stroke-width="1.6"/>
+<text x="228" y="190" text-anchor="middle" font-size="11" font-weight="700" fill="white">8</text>
+<circle cx="65.5" cy="210" r="10" fill="#146879" stroke="none" stroke-width="1.6"/>
+<text x="65.5" y="214" text-anchor="middle" font-size="11" font-weight="700" fill="white">9</text>
+<circle cx="90.5" cy="210" r="10" fill="#146879" stroke="none" stroke-width="1.6"/>
+<text x="90.5" y="214" text-anchor="middle" font-size="11" font-weight="700" fill="white">10</text>
+<circle cx="115.5" cy="210" r="10" fill="#3455a0" stroke="none" stroke-width="1.6"/>
+<text x="115.5" y="214" text-anchor="middle" font-size="11" font-weight="700" fill="white">11</text>
+<circle cx="140.5" cy="210" r="10" fill="#3455a0" stroke="none" stroke-width="1.6"/>
+<text x="140.5" y="214" text-anchor="middle" font-size="11" font-weight="700" fill="white">12</text>
+<circle cx="165.5" cy="210" r="10" fill="#415965" stroke="none" stroke-width="1.6"/>
+<text x="165.5" y="214" text-anchor="middle" font-size="11" font-weight="700" fill="white">13</text>
+<circle cx="190.5" cy="210" r="10" fill="#89501b" stroke="none" stroke-width="1.6"/>
+<text x="190.5" y="214" text-anchor="middle" font-size="11" font-weight="700" fill="white">14</text>
+<circle cx="215.5" cy="210" r="10" fill="#75476f" stroke="none" stroke-width="1.6"/>
+<text x="215.5" y="214" text-anchor="middle" font-size="11" font-weight="700" fill="white">15</text>
+<circle cx="53" cy="234" r="10" fill="#146879" stroke="none" stroke-width="1.6"/>
+<text x="53" y="238" text-anchor="middle" font-size="11" font-weight="700" fill="white">16</text>
+<circle cx="78" cy="234" r="10" fill="#3455a0" stroke="none" stroke-width="1.6"/>
+<text x="78" y="238" text-anchor="middle" font-size="11" font-weight="700" fill="white">17</text>
+<circle cx="103" cy="234" r="10" fill="#3455a0" stroke="none" stroke-width="1.6"/>
+<text x="103" y="238" text-anchor="middle" font-size="11" font-weight="700" fill="white">18</text>
+<circle cx="128" cy="234" r="10" fill="#3455a0" stroke="none" stroke-width="1.6"/>
+<text x="128" y="238" text-anchor="middle" font-size="11" font-weight="700" fill="white">19</text>
+<circle cx="153" cy="234" r="10" fill="#415965" stroke="none" stroke-width="1.6"/>
+<text x="153" y="238" text-anchor="middle" font-size="11" font-weight="700" fill="white">20</text>
+<circle cx="178" cy="234" r="10" fill="#75476f" stroke="none" stroke-width="1.6"/>
+<text x="178" y="238" text-anchor="middle" font-size="11" font-weight="700" fill="white">21</text>
+<circle cx="203" cy="234" r="10" fill="#75476f" stroke="none" stroke-width="1.6"/>
+<text x="203" y="238" text-anchor="middle" font-size="11" font-weight="700" fill="white">22</text>
+<circle cx="228" cy="234" r="10" fill="#89501b" stroke="none" stroke-width="1.6"/>
+<text x="228" y="238" text-anchor="middle" font-size="11" font-weight="700" fill="white">23</text>
+<text x="416" y="179" text-anchor="start" font-size="13" font-weight="700" fill="#415965">REAR OF HARNESS PLUG · LATCH UP</text>
+<text x="416" y="208" text-anchor="start" font-size="16" font-weight="700" fill="#142e3c">Power and relay circuits share this plug with feedback.</text>
+<text x="416" y="234" text-anchor="start" font-size="15" font-weight="400" fill="#415965">Use the feedback group appropriate to the motor.</text>
+<rect x="32" y="277" width="836" height="31" rx="2" fill="#142e3c" stroke="none" stroke-width="1"/>
+<text x="44" y="298" text-anchor="start" font-size="12" font-weight="700" fill="white">FUNCTION</text>
+<text x="236" y="298" text-anchor="start" font-size="12" font-weight="700" fill="white">J2 CAVITIES</text>
+<text x="414" y="298" text-anchor="start" font-size="12" font-weight="700" fill="white">SIGNAL ASSIGNMENT</text>
+<rect x="32" y="308" width="836" height="34" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="330.0" text-anchor="start" font-size="15" font-weight="700" fill="#146879">Logic supply</text>
+<text x="236" y="330.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">8, 23 / 6, 14</text>
+<text x="414" y="330.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Switched BATT+ / battery negative (main 12 V returns)</text>
+<text x="44" y="364.0" text-anchor="start" font-size="15" font-weight="700" fill="#146879">High-side outputs</text>
+<text x="236" y="364.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">21, 7</text>
+<text x="414" y="364.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">RLY1 pre-charge and RLY2 main contactor coil</text>
+<rect x="32" y="376" width="836" height="34" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="398.0" text-anchor="start" font-size="15" font-weight="700" fill="#146879">Low-side outputs</text>
+<text x="236" y="398.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">15, 22</text>
+<text x="414" y="398.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">RLY3 OK indicator / power hold, RLY4 fault indicator</text>
+<text x="44" y="432.0" text-anchor="start" font-size="15" font-weight="700" fill="#146879">Encoder supply</text>
+<text x="236" y="432.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">1, 10</text>
+<text x="414" y="432.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">+5 V and encoder return</text>
+<rect x="32" y="444" width="836" height="34" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="466.0" text-anchor="start" font-size="15" font-weight="700" fill="#146879">Encoder signals</text>
+<text x="236" y="466.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">9, 16, 2</text>
+<text x="414" y="466.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Channel A, channel B and index Z</text>
+<text x="44" y="500.0" text-anchor="start" font-size="15" font-weight="700" fill="#146879">Resolver excitation</text>
+<text x="236" y="500.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">17, 3</text>
+<text x="414" y="500.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Excitation output EXC and excitation return</text>
+<rect x="32" y="512" width="836" height="34" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="534.0" text-anchor="start" font-size="15" font-weight="700" fill="#146879">Resolver signals</text>
+<text x="236" y="534.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">11, 18 / 4, 12</text>
+<text x="414" y="534.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Sine +/− and cosine +/−</text>
+<text x="44" y="568.0" text-anchor="start" font-size="15" font-weight="700" fill="#146879">Resolver shield</text>
+<text x="236" y="568.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">19</text>
+<text x="414" y="568.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Resolver cable shield termination</text>
+<rect x="32" y="580" width="836" height="34" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="602.0" text-anchor="start" font-size="15" font-weight="700" fill="#146879">Reserved</text>
+<text x="236" y="602.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">5, 13, 20</text>
+<text x="414" y="602.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Leave these cavities unconnected.</text>
+<rect x="32" y="632" width="836" height="60" rx="3" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<rect x="32" y="632" width="4" height="60" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="656" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">J2-1 shares the sensor supply with J1. At 14 V the PM/RM hardware manual lists 1.5 A typical with PWM active,</text>
+<text x="46" y="678" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">and 0.5 A typical with PWM off. Allow separately for the connected loads.</text>
+<path d="M32 715 L868 715" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="740" text-anchor="start" font-size="13" font-weight="400" fill="#415965">PM/RM hardware manual pp. 14–15 (pins), 37 (logic supply), 48–51 (feedback) and 56–57 (drivers).</text>
+</svg>

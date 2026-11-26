@@ -4,6 +4,8 @@
 This guide covers the Cascadia Motion / Rinehart Motion Systems PM100 AC motor inverter: connectors,
 communication interfaces, software tools, and system integration.
 
+Select a redrawn diagram to open its scalable SVG and zoom in on a pin number, circuit or message field.
+
 **Repository:** `https://github.com/deepgrant/ProjectBlueBoy`
 
 > **Contributing edits:** This document is maintained in a GitHub repository. If you are unfamiliar with GitHub and would like to suggest corrections or additions, see [Appendix B](#appendix-b--editing-this-document-on-windows) for a step-by-step guide to editing and submitting changes on Windows — no prior Git experience required.
@@ -20,6 +22,7 @@ communication interfaces, software tools, and system integration.
 6. [RS-232 Serial Interface](#6-rs-232-serial-interface)
 7. [CAN Bus Interface](#7-can-bus-interface)
 8. [RMS GUI Software](#8-rms-gui-software)
+   - [PM100DX troubleshooting checklist](#811-pm100dx-troubleshooting-checklist)
 9. [C2Prog Firmware Flashing](#9-c2prog-firmware-flashing)
 10. [Vehicle State Machine (VSM)](#10-vehicle-state-machine-vsm)
 11. [Regenerative Braking](#11-regenerative-braking)
@@ -35,42 +38,9 @@ The PM100 is a **3-phase AC motor inverter** — it converts DC from a high-volt
 3-phase AC to drive an electric motor. It also manages vehicle-level logic (enable/disable, pre-charge
 sequencing, fault handling) through an internal Vehicle State Machine (VSM).
 
-```
-┌──────────────────────────────────────────────────────────────────────────────┐
-│                        COMPLETE POWERTRAIN OVERVIEW                          │
-│                                                                              │
-│  ┌─────────────┐  HV DC (50–400 V)   ┌────────────────────────────────────┐  │
-│  │  HV BATTERY │ ══════════════════> │           PM100 INVERTER           │  │
-│  │    PACK     │ <══════════════════ │                                    │  │
-│  │             │   regen current     │  ┌──────────┐   ┌───────────────┐  │  │
-│  └─────────────┘  flows back through │  │  DC Link │   │  3-Phase      │  │  │
-│         │         DC bus (not direct)│  │  440 µF  │   │  IGBT Bridge  │  │  │
-│         │                            │  └──────────┘   └───────┬───────┘  │  │
-│         │                            │                         │          │  │
-│  ┌──────┴──────┐                     │  ┌──────────────────┐   │          │  │
-│  │  MAIN HV    │                     │  │    TI DSP        │   │          │  │
-│  │ CONTACTOR   │                     │  │ (TMS320F28234)   │   │          │  │
-│  │  (DC-rated) │                     │  │ Field-Oriented   │   │          │  │
-│  └──────┬──────┘                     │  │ Vector Control   │   │          │  │
-│         │                            │  └──────────────────┘   │          │  │
-│  ┌──────┴──────┐                     └────────────────────────┬┘          │  │
-│  │  PRE-CHARGE │                                     Phase A/B/C          │  │
-│  │  CIRCUIT    │                                              │           │  │
-│  │(R + relay)  │                                      ┌───────┴──────┐    │  │
-│  └─────────────┘                                      │  AC MOTOR    │    │  │
-│                                                       │(induction or │    │  │
-│  ┌─────────────┐  12V logic power                     │ PM sync.)    │    │  │
-│  │  12V BATT   │ ═══════════════════════════════════> │              │    │  │
-│  │  (ignition) │  J2-8/J2-23 BATT+                    │  + feedback  │    │  │
-│  └─────────────┘                                      │  (encoder or │    │  │
-│                                                       │  resolver)   │    │  │
-│  ┌─────────────┐  CAN A or RS-232                     └──────────────┘    │  │
-│  │  VEHICLE    │ <══════════════════════════════════ PM100 J1 connector   │  │
-│  │ CONTROLLER  │ ══════════════════════════════════> (torque commands,    │  │
-│  │  (optional) │                                      analog pedal, etc.) │  │
-│  └─────────────┘                                                          │  │
-└──────────────────────────────────────────────────────────────────────────────┘
-```
+[![Traction power passes through the fused contactors, DC link and bridge to the three-phase motor. J2 receives logic power and feedback. J1 carries CAN, service and pedal signals.](images/schematics/pm100dx-guide/powertrain.png)](images/schematics/pm100dx-guide/powertrain.svg)
+
+[PM100DX datasheet](references/legacy/PM100_Propulsion_Inverter_Datasheet.pdf)
 
 **Why two voltage domains?**
 
@@ -89,11 +59,7 @@ The PM100 has two large DC wire ports at the rear: **DC+** and **DC−**.
 
 The PM100DX has a 440 µF DC link. The factory diagram puts a fused resistor and pre-charge contactor in a branch parallel to the main contactor. Both branches connect the fused pack positive to the inverter's DC+ terminal. The inverter charges through the resistor before closing the main contactor. [PM hardware manual, pp. 33–34 and 43](references/legacy/PM_RM_Hardware_User_Manual_Rev3.8.pdf)
 
-```text
-Pack + ── main fuse ──┬── main contactor ──────────────────────────┬── inverter DC+
-                      └── pre-charge fuse ── resistor ── contactor ┘
-Pack − ─────────────────────────────────────────────────────────────── inverter DC−
-```
+[![Fused pack positive splits into the main contactor and a parallel fused resistor and pre-charge contactor. The DC link capacitance is across DC+ and DC−.](images/schematics/pm100dx-guide/precharge.png)](images/schematics/pm100dx-guide/precharge.svg)
 
 The manufacturer's 320 V sizing example uses 600 Ω and a 50 W wire-wound resistor with a suitable short-term rating. The PM100DX row on p. 34 gives the model's maximum pre-charge resistance. Component selection depends on the installed pack voltage and the resistor's pulse rating. [PM hardware manual, p. 34](references/legacy/PM_RM_Hardware_User_Manual_Rev3.8.pdf)
 
@@ -110,16 +76,9 @@ The contactor coil sits between that pin and GND; it is **not** a ground-switchi
 
 **Coil wiring for each contactor:**
 
-```
-J2-8 / J2-23   BATT+ (12V supply into PM100)
-      |
-  [PM100 internal hi-side switch — RLY1 or RLY2]
-      |
-J2-21 or J2-7  ────────────  Contactor coil (+) terminal
-                             Contactor coil (−) terminal
-                                   |
-J2-6 / J2-14   GND ────────────────┘
-```
+[![Switched BATT+ powers two internal high-side switches. J2-21 drives the pre-charge coil and J2-7 drives the main coil. Both return to battery negative at J2-6 and J2-14.](images/schematics/pm100dx-guide/contactor-coils.png)](images/schematics/pm100dx-guide/contactor-coils.svg)
+
+[PM hardware manual, coil wiring on p. 43](references/legacy/PM_RM_Hardware_User_Manual_Rev3.8.pdf#page=43)
 
 - **To close contactor**: PM100 connects output pin to BATT+ → 12V across coil → contactor closes
 - **To open contactor**: PM100 opens switch → pin floats → no current → contactor opens
@@ -180,71 +139,9 @@ Swindon prints **0.8 A** beside the +5 V supplies. Cascadia specifies **80 mA to
 
 ### 3.2 Pin Assignments by Function Group
 
-```
-┌──────────────────────────────────────────────────────────────────────────────┐
-│                   J1 PINS GROUPED BY FUNCTION                                │
-│                                                                              │
-│  ── POWER SUPPLY (from PM100 to your sensors) ────────────────────────────   │
-│  J1-1   XDCR_PWR  +5V @ 80mA max   Accel pedal power                         │
-│  J1-14  XDCR_PWR  +5V @ 80mA max   Spare transducer power                    │
-│  J1-26  XDCR_PWR  +5V @ 80mA max   Spare transducer power                    │
-│  J1-28  XDCR_PWR  +5V @ 80mA max   Spare transducer power                    │
-│  ⚠ All four J1 XDCR_PWR pins and J2-1 share one 80 mA supply.                │
-│                                                                              │
-│  ── ANALOG GROUND ────────────────────────────────────────────────────────   │
-│  J1-2   AGND      Analog GND for accelerator pedal                           │
-│  J1-15  AGND      Analog GND                                                 │
-│  J1-17  AGND      Analog GND                                                 │
-│  J1-19  AGND      Analog GND                                                 │
-│  (Use AGND for signal returns, not J1-22 GND, to reduce noise)               │
-│                                                                              │
-│  ── SIGNAL GROUND ────────────────────────────────────────────────────────   │
-│  J1-22  GND       RS-232 signal reference                                    │
-│                                                                              │
-│  ── ANALOG INPUTS (0–5V, 12-bit ADC) ────────────────────────────────────    │
-│  J1-13  AIN1      Accelerator pedal wiper (primary throttle input)           │
-│  J1-24  AIN2      Motor thermistor (requires external pull-up to XDCR_PWR)   │
-│  J1-25  AIN3      Brake pedal wiper                                          │
-│  J1-3   AIN4      Unassigned by default                                      │
-│                                                                              │
-│  ── RTD TEMPERATURE INPUTS ───────────────────────────────────────────────   │
-│  J1-4   RTD1      PT1000 (1000 Ω at 0°C)                                     │
-│  J1-16  RTD2      PT1000 (1000 Ω at 0°C)                                     │
-│  J1-27  RTD3      PT1000 (1000 Ω at 0°C)                                     │
-│  J1-5   RTD4      PT100  (100 Ω at 0°C)                                      │
-│  J1-6   RTD5      PT100  (100 Ω at 0°C)                                      │
-│                                                                              │
-│  ── DIGITAL INPUTS — Switch-To-Ground (STG) ──────────────────────────────   │
-│  J1-30  DIN1  /FWD_ENA   Forward enable  (ground = forward drive)            │
-│  J1-8   DIN2  /REV_ENA   Reverse enable  (ground = reverse drive)            │
-│  J1-20  DIN3  /BRAKE_SW  Brake switch    (ground = brake pressed)            │
-│  J1-31  DIN4             Unassigned (spare)                                  │
-│  (/ prefix = active low: ground the pin to activate the function)            │
-│                                                                              │
-│  ── DIGITAL INPUTS — Switch-To-Battery (STB) ─────────────────────────────   │
-│  J1-9   DIN5             Unassigned (spare STB input)                        │
-│  J1-21  DIN6             Unassigned (spare STB input)                        │
-│  (STB = apply 12V to activate; input sees 12V when switch closes to BATT+)   │
-│                                                                              │
-│  ── RS-232 SERIAL COMMUNICATION ──────────────────────────────────────────   │
-│  J1-12  TXD    Transmit data  (FROM the PM100 TO your PC)                    │
-│  J1-35  RXD    Receive data   (FROM your PC TO the PM100)                    │
-│  J1-22  GND    Serial reference to DB9 pin 5                                 │
-│                                                                              │
-│  ── BOOTLOADER ENABLE ────────────────────────────────────────────────────   │
-│  J1-7   /PROG_ENA  Active-low — ground only during firmware flashing         │
-│                    ⚠ NEVER ground this during normal operation               │
-│                                                                              │
-│  ── CAN BUS ───────────────────────────────────────────────────────────────  │
-│  J1-11  CANA_L  CAN Channel A Low  (primary/only active CAN bus)             │
-│  J1-33  CANA_H  CAN Channel A High                                           │
-│  J1-34  CANB_L  CAN Channel B Low  (reserved, not active)                    │
-│  J1-23  CANB_H  CAN Channel B High (reserved, not active)                    │
-│                                                                              │
-│  ── RESERVED (DO NOT CONNECT) ────────────────────────────────────────────   │
-│  J1-10, J1-18, J1-29, J1-32                                                  │
-└──────────────────────────────────────────────────────────────────────────────┘
-```
+[![Gen 2 J1 wire-entry locator and grouped signals. J1-4, 16 and 27 are Pt1000 inputs. Pins 5 and 6 are Pt100. Pins 10, 18, 29 and 32 are reserved.](images/schematics/pm100dx-guide/j1-gen2-groups.png)](images/schematics/pm100dx-guide/j1-gen2-groups.svg)
+
+[PM hardware manual, Gen 2 and Gen 3 assignments on pp. 12–14](references/legacy/PM_RM_Hardware_User_Manual_Rev3.8.pdf#page=12)
 
 ### 3.3 Complete Pin Reference Table
 
@@ -305,44 +202,9 @@ J2 has 8, 7 and 8 cavities in its three rows. In the **rear (wire-entry) view**,
 
 ### 4.2 Pin Assignments by Function Group
 
-```
-┌──────────────────────────────────────────────────────────────────────────────┐
-│                   J2 PINS GROUPED BY FUNCTION                                │
-│                                                                              │
-│  ── 12V LOGIC POWER INPUT (to PM100 from vehicle) ───────────────────────    │
-│  J2-8   BATT+   12V ignition power (primary)                                 │
-│  J2-23  BATT+   12V ignition power (redundant — wire both for high current)  │
-│  J2-6   GND     12V return (primary)                                         │
-│  J2-14  GND     12V return (redundant — wire both for high current)          │
-│  ⚠ At 14V: ~1.6A draw (not counting relay coil currents)                     │
-│                                                                              │
-│  ── RELAY DRIVER OUTPUTS (from PM100) ────────────────────────────────────   │
-│  J2-21  RLY1   Hi-Side Driver  → Pre-Charge Contactor (pulls to BATT+)       │
-│  J2-7   RLY2   Hi-Side Driver  → Main Contactor / Relay (pulls to BATT+)     │
-│  J2-15  RLY3   Lo-Side Driver  → OK / Status Indicator (pulls to GND)        │
-│  J2-22  RLY4   Lo-Side Driver  → Fault Indicator (pulls to GND)              │
-│  Max continuous current: 1.5A for hi-side; refer to datasheet for lo-side    │
-│                                                                              │
-│  ── ENCODER INPUTS (for induction motors) ───────────────────────────────    │
-│  J2-1   XDCR_PWR  +5V encoder power supply                                   │
-│  J2-10  GND       Encoder ground                                             │
-│  J2-9   ENCA      Encoder Channel A (quadrature)                             │
-│  J2-16  ENCB      Encoder Channel B (quadrature)                             │
-│  J2-2   ENCZ      Encoder Channel Z (index / one-per-rev pulse)              │
-│                                                                              │
-│  ── RESOLVER INPUTS (for permanent magnet synchronous motors) ─────────────  │
-│  J2-17  EXC    Resolver excitation output (+) — PM100 drives this            │
-│  J2-3   /EXC   Resolver excitation return (−) — differential excitation      │
-│  J2-11  SIN    Resolver sine winding (+) — position feedback                 │
-│  J2-18  /SIN   Resolver sine winding (−) — differential                      │
-│  J2-4   COS    Resolver cosine winding (+) — position feedback               │
-│  J2-12  /COS   Resolver cosine winding (−) — differential                    │
-│  J2-19  GND    Resolver cable shield ground                                  │
-│                                                                              │
-│  ── RESERVED (DO NOT CONNECT) ────────────────────────────────────────────   │
-│  J2-5, J2-13, J2-20                                                          │
-└──────────────────────────────────────────────────────────────────────────────┘
-```
+[![J2 groups the switched 12 V supply, returns, relay drivers, encoder, resolver and three reserved cavities. The numbered locator is a rear wire-entry view.](images/schematics/pm100dx-guide/j2-groups.png)](images/schematics/pm100dx-guide/j2-groups.svg)
+
+[PM hardware manual, J2 pin assignments on pp. 14–15](references/legacy/PM_RM_Hardware_User_Manual_Rev3.8.pdf#page=15)
 
 ### 4.3 Complete Pin Reference Table
 
@@ -376,33 +238,9 @@ J2 has 8, 7 and 8 cavities in its three rows. In the **rear (wire-entry) view**,
 
 ### 4.4 Relay Driver Wiring
 
-```
-┌──────────────────────────────────────────────────────────────────────────────┐
-│                     RELAY DRIVER CIRCUITS                                    │
-│                                                                              │
-│  HI-SIDE DRIVER (RLY1, RLY2) — PM100 connects load between BATT+ and load    │
-│                                                                              │
-│       J2-8/J2-23                                                             │
-│        BATT+ ──────┬─────────────────────────────────────────────────-─┐     │
-│                    │                                                   │     │
-│                  [Load+]  e.g. contactor coil positive terminal        │     │
-│                  [Load−]                                               │     │
-│                    │                                                   │     │
-│        J2-21/J2-7──┘  ← PM100 switches this line ON/OFF                │     │
-│         RLY1/RLY2        (pulls load+ to BATT+ through switch)         │     │
-│        J2-6/J2-14                                                      │     │
-│          GND ──────────────────── Contactor coil return ───────────────┘     │
-│                                                                              │
-│  LO-SIDE DRIVER (RLY3, RLY4) — PM100 connects load between load and GND      │
-│                                                                              │
-│       J2-8/J2-23                                                             │
-│        BATT+ ──────────────────── LED/Indicator positive terminal            │
-│                                                                              │
-│        J2-15/J2-22                                                           │
-│         RLY3/RLY4 ───── LED/Indicator negative terminal ──── to GND via PM   │
-│                                   (PM100 switches path to GND)               │
-└──────────────────────────────────────────────────────────────────────────────┘
-```
+[![The high-side switch precedes the load and supplies positive voltage. For low-side outputs the load is fed from positive and the internal switch completes its return.](images/schematics/pm100dx-guide/relay-drivers.png)](images/schematics/pm100dx-guide/relay-drivers.svg)
+
+[PM hardware manual, high-side and low-side outputs on pp. 56–57](references/legacy/PM_RM_Hardware_User_Manual_Rev3.8.pdf#page=56)
 
 ---
 
@@ -412,43 +250,11 @@ J2 has 8, 7 and 8 cavities in its three rows. In the **rear (wire-entry) view**,
 
 The inverter measures pedal position and motor temperature through analog inputs referenced to J1 AGND. [PM100 user manual, p. 24](references/Ref2_PM100_User_Manual_2011.pdf#page=24) · [PM hardware manual, pp. 50–51](references/legacy/PM_RM_Hardware_User_Manual_Rev3.8.pdf#page=50)
 
-```
-┌──────────────────────────────────────────────────────────────────────────────┐
-│                  ANALOG INPUT INTERNAL CIRCUIT (AIN1–AIN3)                   │
-│                                                                              │
-│  XDCR_PWR (+5V)                                                              │
-│       │                                                                      │
-│     300 kΩ   ← weak pull-up keeps the line from floating when unconnected    │
-│       │                                                                      │
-│  AINx ●───────────────────── to 12-bit ADC on DSP                            │
-│       │              │                                                       │
-│     1000 pF        4700 pF  ← low-pass RC filter (removes high-freq noise)   │
-│       │              │                                                       │
-│      GND            GND                                                      │
-│                                                                              │
-│  Input range: 0 to 5.00 V    Accuracy: ±5% gain, ±50 mV offset               │
-│                                                                              │
-│  ─────────────────────────────────────────────────────────────────────────   │
-│                  AIN2 — MOTOR THERMISTOR WIRING                              │
-│                                                                              │
-│  XDCR_PWR ───── Rpull ────────── AIN2 ──── J1-24 to inverter ADC             │
-│   (+5V)     (external resistor,   │                                          │
-│              e.g. 2.2 kΩ)         │                                          │
-│                              [Thermistor]  ← NTC type; resistance drops      │
-│                                   │          as temperature rises            │
-│                                  AGND (J1 sensor return)                     │
-│                                                                              │
-│  As temperature rises → thermistor resistance drops → AIN2 voltage drops     │
-└──────────────────────────────────────────────────────────────────────────────┘
-```
+[![The analog input uses a 300 kΩ pull-up, a 41.2 kΩ series resistor and two filter capacitors. An external NTC thermistor connects AIN2 (J1-24) to AGND.](images/schematics/pm100dx-guide/analog-input.png)](images/schematics/pm100dx-guide/analog-input.svg)
 
-**Typical accelerator pedal wiring (potentiometer)**:
+**Accelerator and brake pedal wiring**
 
-```
-  J1-1 (XDCR_PWR +5V) ──── Pedal pot supply end
-  J1-13 (AIN1)         ──── Pedal pot wiper (middle terminal)
-  J1-2 (AGND)          ──── Pedal pot return end
-```
+[![Pedal potentiometer wiring. J1-1 supplies the accelerator, J1-13 reads its wiper and J1-2 is its return. The brake wiper goes to J1-25.](images/schematics/pm100dx-low-voltage/control-inputs.png)](images/schematics/pm100dx-low-voltage/control-inputs.svg)
 
 
 | Parameter      | Value                                     |
@@ -462,82 +268,21 @@ The inverter measures pedal position and motor temperature through analog inputs
 
 ### 5.2 RTD Temperature Inputs
 
-The five-input diagram below applies to Gen 2. On Gen 3 use J1-5 and J1-6 for the two selectable RTDs. [PM100 Gen 3 supplement, p. 4](references/legacy/PM100_Gen3_Features_Rev0.2.pdf)
+Gen 2 uses five fixed-type RTD inputs. Gen 3 uses J1-5 and J1-6 for two selectable RTDs. [PM100 Gen 3 supplement, p. 4](references/legacy/PM100_Gen3_Features_Rev0.2.pdf)
 
 RTDs (Resistance Temperature Detectors) are precision resistors whose resistance changes predictably
 with temperature. The PM100 supports two standard types.
 
-```
-┌──────────────────────────────────────────────────────────────────────────────┐
-│                     RTD INPUT TYPES                                          │
-│                                                                              │
-│  PT100  (100 Ω at 0°C):  100 Ω + (0.385 Ω/°C) × temp                         │
-│    At  25°C ≈ 109.7 Ω    ← J1-5 (RTD4), J1-6 (RTD5)                          │
-│    At 100°C ≈ 138.5 Ω                                                        │
-│                                                                              │
-│  PT1000 (1000 Ω at 0°C): 1000 Ω + (3.85 Ω/°C) × temp                         │
-│    At  25°C ≈ 1097 Ω     ← J1-4 (RTD1), J1-16 (RTD2), J1-27 (RTD3)           │
-│    At 100°C ≈ 1385 Ω                                                         │
-│                                                                              │
-│  Accuracy: ±3°C at 25°C, ±3°C additional over measurement range              │
-│                                                                              │
-│  WIRING: Two-wire connection — one wire to the RTD pin, one to AGND.         │
-│  Use twisted pair or shielded wire for best noise rejection.                 │
-└──────────────────────────────────────────────────────────────────────────────┘
-```
+[![A Pt100 or Pt1000 sensor is connected between its RTD input and J1 AGND. Gen 2 has five fixed-type inputs and Gen 3 has two software-selectable inputs.](images/schematics/pm100dx-guide/rtd-inputs.png)](images/schematics/pm100dx-guide/rtd-inputs.svg)
 
 ### 5.3 Digital Inputs
 
 The PM100 has two families of digital input, depending on whether the switch connects to ground
 or to battery positive.
 
-```
-┌──────────────────────────────────────────────────────────────────────────────┐
-│            DIGITAL INPUT TYPES — SWITCH-TO-GROUND (STG)                      │
-│            DIN1 (J1-30), DIN2 (J1-8), DIN3 (J1-20), DIN4 (J1-31)             │
-│                                                                              │
-│  INTERNAL TO PM100              EXTERNAL WIRING                              │
-│                                                                              │
-│  +5V                                                                         │
-│   │                                                                          │
-│  2.43 kΩ                                                                     │
-│   │                                                                          │
-│  DINx ●──────────────────────── Switch ──── GND                              │
-│   │                               ↑                                          │
-│  41.7 kΩ                   Any switch that                                   │
-│   │                         grounds this pin                                 │
-│  GND                        (relay, pushbutton,                              │
-│                              hall-effect, etc.)                              │
-│                                                                              │
-│  OPEN (switch not closed) → pin pulled HIGH to +5V → input = INACTIVE        │
-│  CLOSED (switch to GND) → pin pulled LOW to 0V → input = ACTIVE              │
-│                                                                              │
-│  Threshold: ON < 0.9V  |  OFF > 4.2V   Max input voltage: 18V                │
-│                                                                              │
-│ ───────────────────────────────────────────────────────────────────────────  │
-│            DIGITAL INPUT TYPES — SWITCH-TO-BATTERY (STB)                     │
-│            DIN5 (J1-9), DIN6 (J1-21)                                         │
-│                                                                              │
-│  INTERNAL TO PM100              EXTERNAL WIRING                              │
-│                                                                              │
-│  +3.3V                                                                       │
-│   │                                                                          │
-│  10 kΩ                                                                       │
-│   │                                                                          │
-│  DINx ●──────────────────────── Switch ──── BATT+ (12V)                      │
-│   │                                                                          │
-│  4.7 kΩ                                                                      │
-│   │                                                                          │
-│  10 kΩ                                                                       │
-│   │                                                                          │
-│  GND                                                                         │
-│                                                                              │
-│  OPEN (no 12V) → pin pulled LOW → input = INACTIVE                           │
-│  CLOSED (12V applied) → pin pulled HIGH → input = ACTIVE                     │
-│                                                                              │
-│  Threshold: ON > 2.5V  |  OFF < 1.3V   Max input voltage: 18V                │
-└──────────────────────────────────────────────────────────────────────────────┘
-```
+[![DIN1–4 activate when grounded and use an internal pull-up. DIN5–6 and Gen 3 DIN7–8 activate when switched to battery positive. The table gives the operating thresholds.](images/schematics/pm100dx-guide/digital-inputs.png)](images/schematics/pm100dx-guide/digital-inputs.svg)
+
+[PM hardware manual, input circuits and thresholds on pp. 53–55](references/legacy/PM_RM_Hardware_User_Manual_Rev3.8.pdf#page=53)
 
 **Default digital input assignments**
 
@@ -561,43 +306,9 @@ prevent the inverter from running.
 
 The PM100 uses different feedback sensors depending on motor type:
 
-```
-┌──────────────────────────────────────────────────────────────────────────────┐
-│                  MOTOR FEEDBACK SENSOR SELECTION                             │
-│                                                                              │
-│  INDUCTION MOTOR → Incremental Quadrature Encoder                            │
-│  ┌─────────────────────────────────────────────────────────────────────┐     │
-│  │   PM100 J2         Cable          Encoder                           │     │
-│  │   J2-1  XDCR_PWR ─────────────── +5V supply                         │     │
-│  │   J2-10 GND      ─────────────── Ground                             │     │
-│  │   J2-9  ENCA     ─────────────── Channel A (quadrature square wave) │     │
-│  │   J2-16 ENCB     ─────────────── Channel B (quadrature, 90° offset) │     │
-│  │   J2-2  ENCZ     ─────────────── Index (1 pulse per revolution)     │     │
-│  │                                                                     │     │
-│  │  A vs B phase relationship tells the DSP which direction motor spins│     │
-│  │  Index Z resets position counter once per revolution                │     │
-│  └─────────────────────────────────────────────────────────────────────┘     │
-│                                                                              │
-│  PM SYNCHRONOUS MOTOR → Resolver (preferred for EVs — robust to vibration)   │
-│  ┌─────────────────────────────────────────────────────────────────────┐     │
-│  │   PM100 J2         Shielded Cable    Resolver (inside motor)        │     │
-│  │   J2-17 EXC   ───────────────────── Reference winding (+)           │     │
-│  │   J2-3  /EXC  ───────────────────── Reference winding (−)           │     │
-│  │   J2-11 SIN   ───────────────────── Sine output winding (+)         │     │
-│  │   J2-18 /SIN  ───────────────────── Sine output winding (−)         │     │
-│  │   J2-4  COS   ───────────────────── Cosine output winding (+)       │     │
-│  │   J2-12 /COS  ───────────────────── Cosine output winding (−)       │     │
-│  │   J2-19 GND   ───────────────────── Cable shield                    │     │
-│  │                                                                     │     │
-│  │  PM100 excites the reference winding at 12 kHz                      │     │
-│  │  SIN and COS outputs vary with rotor angle:                         │     │
-│  │    SIN output ∝ sin(rotor angle) × sin(12 kHz)                      │     │
-│  │    COS output ∝ cos(rotor angle) × sin(12 kHz)                      │     │
-│  │  DSP demodulates these to determine exact rotor position            │     │
-│  │  Use SHIELDED twisted pairs for all 3 wire pairs                    │     │
-│  └─────────────────────────────────────────────────────────────────────┘     │
-└──────────────────────────────────────────────────────────────────────────────┘
-```
+[![Induction motors use quadrature A/B signals with encoder power and return. A resolver uses excitation out, sine and cosine differential inputs, and a cable shield termination.](images/schematics/pm100dx-guide/motor-feedback.png)](images/schematics/pm100dx-guide/motor-feedback.svg)
+
+[PM hardware manual, encoder and resolver interfaces on pp. 48–49](references/legacy/PM_RM_Hardware_User_Manual_Rev3.8.pdf#page=48)
 
 ---
 
@@ -629,58 +340,7 @@ Use a USB-to-RS-232 adapter with RS-232 voltage levels. Run DB9 pin 5 to J1-22. 
 
 The drawing shows the wire-entry side of the J1 plug and the mating face of the adapter’s male DB9. The socket layout below shows the wire side of the mating female connector. [Scalable drawing (SVG)](images/schematics/pm100dx-rs232-wiring.svg)
 
-```
-┌──────────────────────────────────────────────────────────────────────────────┐
-│               RS-232 WIRING: PM100 J1 → PC DB9 FEMALE                        │
-│                                                                              │
-│   PM100 J1                 Cable (3 wires)             PC / USB Adapter      │
-│                                                                              │
-│   J1-12  TXD  ──────────────────────────────────────  DB9 Pin 2  RXD         │
-│               → signal flows FROM the PM100 TO the PC                        │
-│                                                                              │
-│   J1-35  RXD  ──────────────────────────────────────  DB9 Pin 3  TXD         │
-│               ← signal flows FROM the PC TO the PM100                        │
-│                                                                              │
-│   J1-22  GND  ──────────────────────────────────────  DB9 Pin 5  GND         │
-│               ← common reference                                             │
-│                                                                              │
-│   ⚠ TX and RX are ALWAYS crossed — the transmitter of one end                │
-│     connects to the receiver of the other end.                               │
-│     The harness shown already connects TX to RX.                             │
-│                                                                              │
-│   ─── FOR FIRMWARE FLASHING ONLY ──────────────────────────────────────      │
-│   J1-7  /PROG_ENA  ─────────  J1-22 GND  (temporary jumper only)             │
-│               ← ground ONLY while flashing, remove afterward                 │
-└──────────────────────────────────────────────────────────────────────────────┘
-```
-
-```
-┌──────────────────────────────────────────────────────────────────────────────┐
-│              DB9 FEMALE SOCKET — PIN LAYOUT                                  │
-│              (wire side of female socket, wide edge up)                      │
-│                                                                              │
-│         ┌──────────────────────────────────────────────┐                     │
-│        /                                                 \                   │
-│       │    (1)     (2)     (3)     (4)     (5)            │                  │
-│       │         (6)     (7)     (8)     (9)               │                  │
-│        \                                                 /                   │
-│         └──────────────────────────────────────────────┘                     │
-│                                                                              │
-│  Pin  Signal  Function               PM100 Connection                        │
-│  ───  ──────  ─────────────────────  ──────────────────────────────────────  │
-│   1   DCD     Data Carrier Detect    not connected                           │
-│   2   RXD     Receive Data           ← J1-12 TXD  (data from PM100)          │
-│   3   TXD     Transmit Data          → J1-35 RXD  (data to PM100)            │
-│   4   DTR     Data Terminal Ready    not connected                           │
-│   5   GND     Signal Ground          ── J1-22 GND  (common reference)        │
-│   6   DSR     Data Set Ready         not connected                           │
-│   7   RTS     Request To Send        not connected                           │
-│   8   CTS     Clear To Send          not connected                           │
-│   9   RI      Ring Indicator         not connected                           │
-│                                                                              │
-│  Only pins 2, 3, and 5 are wired for PM100 communication.                    │
-└──────────────────────────────────────────────────────────────────────────────┘
-```
+[![Viewed from the wire side of the female DB9 harness socket, the upper row is 1 through 5 from left to right and the lower row is 6 through 9. Connect only pins 2, 3 and 5.](images/schematics/pm100dx-guide/db9-female.png)](images/schematics/pm100dx-guide/db9-female.svg)
 
 ### 6.3 Testing the Serial Connection
 
@@ -717,37 +377,9 @@ The CAN tables in Appendix C were transcribed from protocol 5.9. Protocol 6.3 an
 
 ### 7.1 Physical Layer
 
-```
-┌──────────────────────────────────────────────────────────────────────────────┐
-│                        CAN BUS TOPOLOGY                                      │
-│                                                                              │
-│  The CAN bus is a single terminated cable run (NOT a star topology).         │
-│                                                                              │
-│                         120 Ω                     120 Ω                      │
-│                    ┌─── term ───┐           ┌─── term ───┐                   │
-│                    │            │           │            │                   │
-│  ┌──────────┐    ┌─┴────────┐  twisted    ┌─┴────────┐  twisted  ┌────────┐  │
-│  │   PM100  │    │  Vehicle │  pair       │  BMS     │  pair     │Battery │  │
-│  │          │    │Controller│ ─────────── │          │ ───────── │Monitor │  │
-│  │  J1-33   ├────┤  CANH    ├────────────-┤  CANH    ├───────────┤  etc.  │  │
-│  │  CANA_H  │    │  CANL    │             │  CANL    │           │        │  │
-│  │  J1-11   ├────┤          │             │          │           │        │  │
-│  │  CANA_L  │    └──────────┘             └──────────┘           └────────┘  │
-│  └──────────┘                                                                │
-│                                                                              │
-│  KEY RULES:                                                                  │
-│  • Termination: exactly TWO 120 Ω resistors, one at each physical end        │
-│  • PM100 has a software-configurable internal 120 Ω terminator (CAN A only)  │
-│    — enable it if PM100 is at one end of the bus run                         │
-│  • RM and CM controllers do NOT have a built-in terminator                   │
-│  • No star wiring — short stub connections only                              │
-│  • Twisted pair required — do not use untwisted wire                         │
-│  • Default bus speed: 250 kbps (software selectable: 125/250/500/1000 kbps)  │
-│  • CAN A (J1-11, J1-33) is the active interface; CAN B is reserved           │
-│  • All messages: DLC = 8 bytes, little-endian (least significant byte first) │
-│  • Standard 11-bit IDs (CAN 2.0A); extended 29-bit and J1939 also supported  │
-└──────────────────────────────────────────────────────────────────────────────┘
-```
+[![CAN high and CAN low run continuously along the trunk. Two 120 Ω resistors bridge high to low at opposite ends. Short branches connect the VCU and BMS.](images/schematics/pm100dx-guide/can-bus.png)](images/schematics/pm100dx-guide/can-bus.svg)
+
+[PM hardware manual, CAN A settings on p. 47](references/legacy/PM_RM_Hardware_User_Manual_Rev3.8.pdf#page=47)
 
 > **Detailed CAN specifications** — frame structure, data format conventions, all broadcast
 > message byte definitions, command message 0x0C0, parameter messages 0x0C1/0x0C2, EEPROM
@@ -760,37 +392,7 @@ The CAN tables in Appendix C were transcribed from protocol 5.9. Protocol 6.3 an
 RMS GUI is a Windows application that communicates with the PM100 over RS-232 and configures the port automatically.
 It is the primary service tool for bench testing, configuration, and diagnostics.
 
-```
-┌──────────────────────────────────────────────────────────────────────────────┐
-│                        RMS GUI — WHAT IT DOES                                │
-│                                                                              │
-│  ┌─────────────────┐    RS-232 service link  ┌─────────────────────────┐     │
-│  │   Windows PC    │ ◄═══════════════════►  │      PM100 Inverter     │      │
-│  │                 │                        │                         │      │
-│  │  RMS GUI app    │  ← live parameter data │  broadcasts 20 params   │      │
-│  │  ─────────────  │                        │  at 3 Hz in datalog mode│      │
-│  │  Memory View    │  ← read EEPROM values  │                         │      │
-│  │  Fault Status   │  → write EEPROM values │  reads/writes EEPROM    │      │
-│  │  COM port scan  │  ← firmware version    │  on request             │      │
-│  │  Save/Load cfg  │                        │                         │      │
-│  └─────────────────┘                        └─────────────────────────┘      │
-│                                                                              │
-│  WHAT RMS GUI SHOWS:                                                         │
-│  • DC bus voltage and current                                                │
-│  • Motor RPM and torque                                                      │
-│  • IGBT and motor temperatures                                               │
-│  • IQ / ID current feedback (torque and flux components)                     │
-│  • VSM state (see Section 10)                                                │
-│  • Active fault codes                                                        │
-│  • Firmware version number                                                   │
-│                                                                              │
-│  WHAT RMS GUI CANNOT DO:                                                     │
-│  • Flash firmware (use C2Prog instead)                                       │
-│  • Control the motor (use CAN or VSM mode with real switches)                │
-│                                                                              │
-│  DOWNLOAD: https://www.cascadiamotion.com/documentation                      │
-└──────────────────────────────────────────────────────────────────────────────┘
-```
+[![RMS GUI uses bidirectional RS-232 to monitor the inverter, access memory, save configuration and check faults. C2Prog handles firmware and vehicle inputs or CAN control the drive.](images/schematics/pm100dx-guide/rms-gui.png)](images/schematics/pm100dx-guide/rms-gui.svg)
 
 ### 8.1 Connecting on Windows
 
@@ -798,11 +400,23 @@ It is the primary service tool for bench testing, configuration, and diagnostics
 2. Close C2Prog and any serial terminal. Apply the inverter's normal 12 V logic power, with J1-7 Program Enable open. Traction voltage is unnecessary for this check.
 3. Start RMS GUI. Version 1.4.8 scans available COM ports and sets the baud rate itself. Record the COM number, hardware generation, firmware version and date shown by the GUI, and save the factory EEPROM values before changing settings. [PM software manual, §§1.1 and 5](references/legacy/PM_RM_Software_User_Manual_Rev3.6.pdf) · [PM getting started guide, p. 3](references/legacy/PM_Getting_Started_Rev0.3.pdf)
 
-| Observation | Next check |
+#### 8.1.1 PM100DX troubleshooting checklist
+
+If RMS GUI already shows live data, capture the fault and state **before cycling power or clearing faults**. For serial and bootloader checks, keep traction voltage isolated and use only 12 V logic power. Start with the row that matches what you see.
+
+| What you see | What to check |
 |---|---|
+| **Drive stays disabled or enters a safe state.** RMS GUI still shows live data. | Open **Check Faults**. Record the power-on self-test (POST) and Run fault codes, **VSM State**, and **Inverter Enable Lockout**. Decode any faults and correct the cause. Keep the inverter disabled and the torque command at zero before clearing a fault. If the only indication is CAN enable lockout, check that the vehicle controller has sent a **Disable** command. [Fault codes](#0x0ab--fault-codes--100-hz) · [Internal states](#0x0aa--internal-states--100-hz) · [PM software manual, p. 38](references/legacy/PM_RM_Software_User_Manual_Rev3.6.pdf#page=38) |
+| **EEPROM Update Required** appears after a firmware change. | Review the existing vehicle calibration and any new parameters against the firmware release. Use the documented EEPROM access and programming procedure to accept the verified settings. This fault requires calibration acceptance to clear. [PM software manual, §9.6.2](references/legacy/PM_RM_Software_User_Manual_Rev3.6.pdf#page=38) |
 | No COM entry appears, or Windows shows a device warning | Identify the adapter by its name or **Properties → Details → Hardware Ids**. Check the manufacturer's driver for that model. If the same adapter stopped working after a driver update, Windows provides **Properties → Driver → Roll Back Driver** when a previous driver is available. [Microsoft driver instructions](https://support.microsoft.com/en-us/windows/hardware/drivers/update-drivers-through-device-manager-in-windows) |
-| COM entry appears but RMS GUI cannot find the inverter | Confirm the port is free, the controller has logic power, J1-7 was open at power-up, and the harness matches DB9 pins 2/3/5 in §6.2. The hardware manual lists the FTDI US232R as a known adapter. [PM hardware manual, pp. 47–48](references/legacy/PM_RM_Hardware_User_Manual_Rev3.8.pdf) |
+| **COM port appears, but RMS GUI never shows a firmware version.** | Close C2Prog and any serial terminal. Verify 12 V at the inverter’s J2 supply and return. Boot with **J1-7 open**. Check inverter TX **J1-12 → DB9-2**, inverter RX **J1-35 ← DB9-3**, and signal ground **J1-22 ↔ DB9-5**. RMS GUI 1.4.8 selects its own baud rate. [RS-232 wiring diagram](images/schematics/pm100dx-rs232-wiring.svg) · [J2 pin table](#43-complete-pin-reference-table) |
 | RMS GUI identifies firmware but reports missing or incorrect symbols | The serial link has responded. Obtain the symbols for that firmware date from the PM release package. For **Gen 2**, select `defsyms_YYYYMMDD_G2.txt` in **Memory Window → File**. For Gen 3, the GUI selects the matching symbols when present in its folder. [PM software manual, p. 9](references/legacy/PM_RM_Software_User_Manual_Rev3.6.pdf) · [PM/RM release notes, p. 1](references/legacy/PM_RM_Firmware_2050_Release_Notes.pdf) |
+| **RMS GUI reads live values but rejects a parameter change.** | Record the parameter name and exact error. Check that the parameter is writable for the installed firmware. For an EEPROM change, disable the inverter, save the existing calibration, follow the access and programming procedure, then read the value back. [PM software manual, §§1.1.2.1 and 9.6.2](references/legacy/PM_RM_Software_User_Manual_Rev3.6.pdf) |
+| **C2Prog opens the COM port but stops at autobaud.** | The initial bootloader handshake has failed. Close RMS GUI and any terminal. For an intended flash, fully remove 12 V logic power, connect **J1-7 to J1-22**, then reapply logic power with the jumper fitted. Keep both pins separate from chassis and 12 V negative. Confirm the board’s DSP target and matching firmware image before clicking **Program**, which can start a write. To return to normal boot, remove logic power, open the jumper, then repower. [Target selection](#91-dsp-target-selection) · [Flashing procedure](#93-step-by-step-flashing-procedure) · [PM hardware manual, p. 48](references/legacy/PM_RM_Hardware_User_Manual_Rev3.8.pdf#page=48) |
+
+**If neither tool gets a reply**, disconnect the adapter from the inverter and run the loopback test. A pass verifies the PC and adapter only. Check harness continuity with power off, or try a known-good cable and USB-to-RS-232 adapter such as the FTDI US232R listed by Cascadia. If CAN diagnostics are available, listen during a normal boot for **Internal States** (default ID `0x0AA`) and **Fault Codes** (default ID `0x0AB`), allowing for the configured CAN ID offset. Receiving those frames confirms the application is running and lets you read its state independently of RS-232. [Adapter loopback test](#63-testing-the-serial-connection) · [PM hardware manual, pp. 47–48](references/legacy/PM_RM_Hardware_User_Manual_Rev3.8.pdf#page=47)
+
+If there is still no reply after checking logic power, the harness, a known-good adapter and the boot jumper, send the inverter serial number, hardware revision, any RMS GUI firmware version or fault codes, and the full C2Prog log to [Cascadia Motion support](https://www.cascadiamotion.com/support) for a bench-recovery assessment.
 
 ### 8.2 CM Diagnostic Data Viewer
 
@@ -823,6 +437,8 @@ In RMS GUI, **Download Diag Data** saves the inverter's capture. Open that file 
 C2Prog is a third-party tool (codeskin.com) that writes firmware `.hex` files to the PM100's DSP
 via RS-232. It uses the TI serial bootloader built into the DSP chip.
 
+If C2Prog stops at autobaud, start with the [PM100DX troubleshooting checklist](#811-pm100dx-troubleshooting-checklist).
+
 ### 9.1 DSP Target Selection
 
 
@@ -840,55 +456,9 @@ For PM/RM release **2050**, Group 1 covers motor types 0–59, Group 2 covers mo
 
 ### 9.3 Step-by-Step Flashing Procedure
 
-```
-┌──────────────────────────────────────────────────────────────────────────────┐
-│                    FIRMWARE FLASHING FLOWCHART                               │
-│                                                                              │
-│    START                                                                     │
-│      │                                                                       │
-│      ▼                                                                       │
-│  Connect RS-232 cable (J1-12, J1-35, J1-22 to DB9)                           │
-│      │                                                                       │
-│      ▼                                                                       │
-│  Launch C2Prog → Configure Ports → Scan Ports → select your COM port         │
-│      │                                                                       │
-│      ▼                                                                       │
-│  Select the board target and oscillator for this release                     │
-│      │                                                                       │
-│      ▼                                                                       │
-│  Browse to the firmware .hex file                                            │
-│      │                                                                       │
-│      ▼                                                                       │
-│  ⚠ TURN OFF 12V power to PM100 (remove BATT+ from J2-8/J2-23)                │
-│      │                                                                       │
-│      ▼                                                                       │
-│  ⚠ GROUND /PROG_ENA (connect J1-7 to J1-22 GND with a jumper wire)           │
-│      │                                                                       │
-│      ▼                                                                       │
-│  APPLY 12V power to PM100 → DSP enters bootloader mode                       │
-│      │                                                                       │
-│      ▼                                                                       │
-│  Click Program in C2Prog and monitor status                                  │
-│      │                                                                       │
-│      ▼                                                                       │
-│  Click OK when complete                                                      │
-│      │                                                                       │
-│      ▼                                                                       │
-│  ⚠ TURN OFF 12V power again                                                  │
-│      │                                                                       │
-│      ▼                                                                       │
-│  ⚠ REMOVE the /PROG_ENA jumper (unground J1-7)                               │
-│      │                                                                       │
-│      ▼                                                                       │
-│  Apply 12V power normally → PM100 boots new firmware                         │
-│      │                                                                       │
-│      ▼                                                                       │
-│  Verify with RMS GUI: check firmware version in the interface                │
-│      │                                                                       │
-│      ▼                                                                       │
-│    DONE                                                                      │
-└──────────────────────────────────────────────────────────────────────────────┘
-```
+[![Save the configuration, select the board and HEX image, power down logic, close J1-7 to J1-22 and repower. Program, then power down, open J1-7, reboot and verify firmware.](images/schematics/pm100dx-guide/firmware-programming.png)](images/schematics/pm100dx-guide/firmware-programming.svg)
+
+[PM software manual, C2Prog procedure on pp. 14–16](references/legacy/PM_RM_Software_User_Manual_Rev3.6.pdf#page=14)
 
 ⚠ **Critical warnings**:
 
@@ -904,58 +474,9 @@ The VSM is firmware logic inside the PM100 that manages the drive enable sequenc
 vehicle and inverter from improper state transitions. You can observe the current VSM state in
 RMS GUI or via CAN message 0x0AA.
 
-```
-┌──────────────────────────────────────────────────────────────────────────────┐
-│                      VSM STATE MACHINE DIAGRAM                               │
-│                                                                              │
-│   ┌──────────┐                                                               │
-│   │  POWER   │  12V applied to J2-8/J2-23                                    │
-│   │   ON     │                                                               │
-│   └────┬─────┘                                                               │
-│        │                                                                     │
-│        ▼                                                                     │
-│   ┌──────────┐                                                               │
-│   │  START   │  State 0 — POST (Power-On Self Test)                          │
-│   │  (Init)  │  Tests internal hardware                                      │
-│   └────┬─────┘  POST fault = 2 quick LED blinks                              │
-│        │                                                                     │
-│        ▼                                                                     │
-│   ┌──────────┐                                                               │
-│   │PRE-CHARGE│  States 1–3 — RLY1 closes pre-charge contactor                │
-│   │ 1, 2, 3  │  Monitors DC bus voltage rise                                 │
-│   └────┬─────┘  RLY2 closes main contactor when voltage is sufficient        │
-│        │        RLY1 opens pre-charge contactor                              │
-│        ▼                                                                     │
-│   ┌──────────┐                                                               │
-│   │   WAIT   │  State 4 — Watching for enable signals                        │
-│   │          │  /FWD_ENA or /REV_ENA not yet active                          │
-│   └────┬─────┘                                                               │
-│        │  /FWD_ENA or /REV_ENA asserted (grounded)                           │
-│        ▼                                                                     │
-│   ┌──────────┐                                                               │
-│   │  READY   │  State 5 — Inverter enabled, waiting for torque command       │
-│   │          │  RLY3 (OK indicator) activates                                │
-│   └────┬─────┘                                                               │
-│        │  Torque/speed command received (pedal pressed or CAN command)       │
-│        ▼                                                                     │
-│   ┌──────────┐                                                               │
-│   │  MOTOR   │  State 6 — Normal operation                                   │
-│   │ RUNNING  │  PWM output active, motor being driven                        │
-│   └────┬─────┘                                                               │
-│        │  Fault detected (over-temp, over-current, DC fault, etc.)           │
-│        ▼                                                                     │
-│   ┌──────────┐                                                               │
-│   │  FAULT   │  State 7 — All PWM output disabled                            │
-│   │          │  RLY4 (fault indicator) activates                             │
-│   │          │  Single LED blink pattern                                     │
-│   └────┬─────┘                                                               │
-│        │  Power cycle required to clear most faults                          │
-│        ▼                                                                     │
-│   ┌──────────┐                                                               │
-│   │ SHUTDOWN │  States 14–15 — Controlled shutdown sequence                  │
-│   └──────────┘                                                               │
-└──────────────────────────────────────────────────────────────────────────────┘
-```
+[![States 0–6 form the normal start sequence. A detected fault leads to 7. Key-off shutdown is 14 and EEPROM recycle-power status is 15. These are separate conditions.](images/schematics/pm100dx-guide/vsm-states.png)](images/schematics/pm100dx-guide/vsm-states.svg)
+
+[PM software manual, VSM states on pp. 32–39](references/legacy/PM_RM_Software_User_Manual_Rev3.6.pdf#page=32)
 
 ---
 
@@ -964,33 +485,9 @@ RMS GUI or via CAN message 0x0AA.
 Regenerative braking converts kinetic energy back into electrical energy when decelerating. It is
 a key EV feature but is often misunderstood in terms of the physical current path.
 
-```
-┌──────────────────────────────────────────────────────────────────────────────┐
-│                      REGENERATIVE BRAKING ENERGY FLOW                        │
-│                                                                              │
-│  MOTORING (normal drive):                                                    │
-│                                                                              │
-│   Battery  ═══[DC+]══► DC Bus ══► IGBT Bridge ══► Phase A/B/C ══► Motor      │
-│   (source)             (440µF)    (PWM inverter)  (3-phase AC)   (load)      │
-│                                                                              │
-│  REGENERATING (braking / deceleration):                                      │
-│                                                                              │
-│   Battery  ◄══[DC+]═══ DC Bus ◄══ IGBT Bridge ◄══ Phase A/B/C ◄══ Motor      │
-│   (sink)              (440µF)    (operates as    (3-phase AC)   (now a       │
-│                                   a rectifier)                  generator)   │
-│                                                                              │
-│  KEY POINT: The motor does NOT connect directly to the battery.              │
-│  ALL energy flows through the inverter's DC bus.                             │
-│                                                                              │
-│  REGEN PATH REQUIRES:                                                        │
-│  1. Main HV contactor closed (DC bus connected to battery)                   │
-│  2. Battery BMS accepting charge (not full, temperature OK, etc.)            │
-│  3. PM100 regen torque limit parameter allowing it (EEPROM 0x0111)           │
-│  4. Negative torque command (CAN mode) or /BRAKE_SW active + pedal (VSM)     │
-│                                                                              │
-│  THE INVERTER CONTROLS EVERYTHING — the motor has no direct battery path     │
-└──────────────────────────────────────────────────────────────────────────────┘
-```
+[![Drive transfers energy from the pack through the DC link and bridge to the motor. Regeneration reverses that transfer as the motor generates and the inverter returns energy to the pack.](images/schematics/pm100dx-guide/regen.png)](images/schematics/pm100dx-guide/regen.svg)
+
+[PM software manual, regen torque and braking torque settings](references/legacy/PM_RM_Software_User_Manual_Rev3.6.pdf)
 
 ---
 
@@ -1183,26 +680,9 @@ See [§14 References](#14-references) for firmware version compatibility notes.
 
 A CAN 2.0A (standard frame) message has the following layout. Understanding this helps when using a CAN analyser or writing code to send/receive PM100 messages.
 
-```
-┌──────────────────────────────────────────────────────────────────────────────┐
-│                      CAN 2.0A STANDARD FRAME LAYOUT                          │
-│                                                                              │
-│  ┌─────┬─────────────┬─────┬─────┬─────┬─────────────────────┬──────┬─────┐  │
-│  │ SOF │ Identifier  │ RTR │ IDE │ DLC │     Data Bytes      │ CRC  │ EOF │  │
-│  │ 1b  │   11 bits   │ 1b  │ 1b  │ 4b  │      0–8 bytes      │ 16b  │ 7b  │  │
-│  └─────┴─────────────┴─────┴─────┴─────┴─────────────────────┴──────┴─────┘  │
-│                                                                              │
-│  SOF         Start of Frame — dominant (0) bit marking start of message      │
-│  Identifier  11-bit message ID — defines message type and priority           │
-│              Lower ID = higher priority on the bus                           │
-│  RTR         Remote Transmission Request — 0 for normal data frames          │
-│  IDE         Identifier Extension — 0 for standard (11-bit) CAN 2.0A frames  │
-│  DLC         Data Length Code — number of data bytes (0–8)                   │
-│  Data        Payload — 0 to 8 bytes of application data                      │
-│  CRC         Cyclic Redundancy Check — 15-bit error detection, hardware only │
-│  EOF         End of Frame — 7 recessive bits, handled by hardware            │
-└──────────────────────────────────────────────────────────────────────────────┘
-```
+[![Frame order is SOF, 11-bit identifier, RTR, IDE, reserved r0, DLC, data, CRC with delimiter, ACK with delimiter, then seven EOF bits.](images/schematics/pm100dx-guide/can-frame.png)](images/schematics/pm100dx-guide/can-frame.svg)
+
+[Bosch CAN Specification 2.0, Part B §3.1.1](https://www.canlab.cz/sites/default/files/pages/download/Can2spec.pdf)
 
 > **Dominant / recessive:** CAN uses two bus states rather than high/low logic. See [Appendix A.1](#a1-dominant-and-recessive-bits) for an explanation.
 
@@ -1217,7 +697,7 @@ A CAN 2.0A (standard frame) message has the following layout. Understanding this
 
 The **11-bit identifier** is what you set as a filter in a CAN analyser or subscribe to in code. For example, to read DC bus voltage you listen for ID `0x0A7`. To command the motor you transmit ID `0x0C0`.
 
-The **8 data bytes** are the application payload — the byte-level breakdown of each message ID is in §7.4 and §7.5.
+The **8 data bytes** are the application payload — the byte layouts are in [§C.4](#c4-broadcast-message-byte-definitions) and [§C.5](#c5-command-message--0x0c0-vehicle--pm100).
 
 ### C.2 Data Format Conventions
 
@@ -1247,44 +727,17 @@ treat as unsigned or check sign bit. For a typical positive temperature: raw = `
 
 ### C.3 Broadcast Message Map
 
-The PM100 broadcasts all messages continuously regardless of VSM or CAN mode.
-The base address 0x0A0 is the default (adjustable via EEPROM parameter CAN ID Offset).
-Individual messages can be enabled/disabled using EEPROM parameter address 148
-(CAN Active Messages Lo Word).
+The PM100 can broadcast enabled telemetry in either VSM or CAN mode.
+The default base identifier is 0x0A0. CAN ID Offset changes that base. EEPROM parameter 148 (CAN Active Messages Lo Word) selects broadcasts 0x0A0–0x0AF. The high word governs the additional messages shown below.
 
-```
-┌────────────────────────────────────────────────────────────────────────────────┐
-│              CAN BROADCAST MESSAGES (PM100 → Vehicle Controller)               │
-│  Direction: PM100 transmits; vehicle controller reads (receive only)           │
-│                                                                                │
-│  ID      │ Rate      │ Content                          │ Enable bit (Addr 148)│
-│──────────┼───────────┼──────────────────────────────────┼───────────────────── │
-│  0x0A0   │ 10 Hz     │ Temperatures #1 (IGBT modules)   │ bit 0  (0x0001)      │
-│  0x0A1   │ 10 Hz     │ Temperatures #2 (board + RTDs)   │ bit 1  (0x0002)      │
-│  0x0A2   │ 10 Hz     │ Temperatures #3 (motor + shudder)│ bit 2  (0x0004)      │
-│  0x0A3   │ 100 Hz    │ Analog Input Voltages            │ bit 3  (0x0008)      │
-│  0x0A4   │ 100 Hz    │ Digital Input Status             │ bit 4  (0x0010)      │
-│  0x0A5   │ 100 Hz    │ Motor Position Information       │ bit 5  (0x0020)      │
-│  0x0A6   │ 100 Hz    │ Current Information              │ bit 6  (0x0040)      │
-│  0x0A7   │ 100 Hz    │ Voltage Information              │ bit 7  (0x0080)      │
-│  0x0A8   │ 100 Hz    │ Flux Information                 │ bit 8  (0x0100)      │
-│  0x0A9   │ 10 Hz     │ Internal Voltages (power rails)  │ bit 9  (0x0200)      │
-│  0x0AA   │ 100 Hz    │ Internal States (VSM, faults)    │ bit 10 (0x0400)      │
-│  0x0AB   │ 100 Hz    │ Fault Codes (POST + Run faults)  │ bit 11 (0x0800)      │
-│  0x0AC   │ 100 Hz    │ Torque & Timer Information       │ bit 12 (0x1000)      │
-│  0x0AD   │ 100 Hz    │ Modulation Index & Flux Weak.    │ bit 13 (0x2000)      │
-│  0x0AE   │ 10 Hz     │ Firmware Information             │ bit 14 (0x4000)      │
-│  0x0AF   │ 100 Hz    │ Diagnostic Data (see diag manual)│ bit 15 (0x8000)      │
-│  0x0B0   │ 333 Hz    │ High Speed Message (fw 2042+)    │ Hi Word bit 0=0      │
-│          │ (3 ms)    │ Torque cmd/fdbk, speed, DC bus   │ (set Hi Word 0xFFFE) │
-│  0x0B1   │ 10 ms*    │ Torque capability (PM/RM 2050)   │ *2050 package DBC    │
-└────────────────────────────────────────────────────────────────────────────────┘
-```
+[![Map of broadcasts 0x0A0 through 0x0B1, with nominal rates, contents and the active-message bit and mask. High-speed and torque-capability messages depend on firmware.](images/schematics/pm100dx-guide/can-broadcast.png)](images/schematics/pm100dx-guide/can-broadcast.svg)
+
+[CAN Protocol rev 6.3, broadcast map on pp. 17–18](references/can/Cascadia_Motion_CAN_Protocol_Rev6.3.pdf#page=17)
 
 **Broadcast rate notes:** "Slow" group (10 Hz) = 0x0A0, 0x0A1, 0x0A2, 0x0A9, 0x0AE.
-"Fast" group (100 Hz) = all others. Starting firmware version 2025, rates are configurable
+The fast group normally uses 100 Hz. Diagnostic data (0x0AF) and the high-speed message (0x0B0) have fixed rates. Starting with firmware version 2025, the fast and slow rates are configurable
 via EEPROM parameters CAN Fast Msg Rate (addr 235) and CAN Slow Msg Rate (addr 236).
-Setting either rate to 0 disables the entire group.
+Setting either rate to 0 disables that group.
 
 ### C.4 Broadcast Message Byte Definitions
 
@@ -1608,47 +1061,9 @@ At the default CAN base, bytes 0–1 report available motoring torque and bytes 
 The command message is the only message sent **to** the PM100 to control the motor.
 It must be in **CAN mode** (EEPROM Inverter Command Mode = 0).
 
-```
-┌───────────────────────────────────────────────────────────────────────────────┐
-│            0x0C0 — COMMAND MESSAGE  (Vehicle → PM100)  8 bytes DLC            │
-│                  Send at ≥ 2 Hz; 10–50 ms typical; processed every 3 ms       │
-│                                                                               │
-│  Bytes 0–1  │ Torque Command    │ Signed 16-bit, little-endian                │
-│             │                   │ Units: N·m × 10 (e.g. 30 N·m = 300)         │
-│             │                   │ Positive = motoring, Negative = regen       │
-│             │                   │ In Speed Mode: acts as feedforward torque   │
-│             │                   │ In Torque Mode (fw 2048+): if Speed Command │
-│             │                   │   is non-zero, overrides Max Speed EEPROM   │
-│                                                                               │
-│  Bytes 2–3  │ Speed Command     │ Signed 16-bit, little-endian                │
-│             │                   │ Units: RPM (1:1)                            │
-│             │                   │ Primary setpoint in Speed Mode              │
-│             │                   │ In Torque Mode (fw 2048+): overrides        │
-│             │                   │   Max Speed EEPROM limit when non-zero      │
-│             │                   │ Positive = direction command direction;     │
-│             │                   │   Negative = opposite of direction command  │
-│                                                                               │
-│  Byte 4     │ Direction Command │ 0 = Reverse, 1 = Forward                    │
-│             │                   │ Changing direction while enabled auto-      │
-│             │                   │ disables inverter (safety lockout)          │
-│                                                                               │
-│  Byte 5     │ Control Bits      │ Bit 0: Inverter Enable  (0=Off, 1=On)       │
-│             │                   │ Bit 1: Inverter Discharge (0=Disable,       │
-│             │                   │          1=Enable active discharge)         │
-│             │                   │ Bit 2: Speed Mode Enable (0=no override,    │
-│             │                   │          1=force Torque→Speed mode change)  │
-│             │                   │         (does NOT change Speed→Torque)      │
-│             │                   │ Bits 4–7: Rolling Counter (Gen 5/CM only,   │
-│             │                   │           U4 value 0–15, must increment)    │
-│                                                                               │
-│  Bytes 6–7  │ Torque Limit      │ Signed 16-bit, N·m × 10                     │
-│             │                   │ 0 = use EEPROM motor/regen limits (default) │
-│             │                   │ Positive value = override both Motor and    │
-│             │                   │   Regen Torque limits to this value         │
-│             │                   │ Added in firmware version 1953;             │
-│             │                   │   set to 0x0000 on older firmware           │
-└───────────────────────────────────────────────────────────────────────────────┘
-```
+[![Bytes 0–1 request torque, 2–3 request speed, 4 sets direction, 5 holds control bits, and 6–7 set a torque limit. Send a disable before the first enable.](images/schematics/pm100dx-guide/can-command.png)](images/schematics/pm100dx-guide/can-command.svg)
+
+[CAN Protocol rev 6.3, command fields on pp. 32–33](references/can/Cascadia_Motion_CAN_Protocol_Rev6.3.pdf#page=32)
 
 **Inverter Enable Lockout Safety Feature:**
 Before the inverter will accept an Enable command, it must first see a Disable command.
@@ -1665,18 +1080,11 @@ This prevents accidental motor start-up at power-on. Sequence:
 | Positive       | Negative    | Regen (brake)    |
 | Negative       | Negative    | Do not use       |
 
-**Working example — 30 N·m forward, inverter enabled (from official document):**
+**Worked example — 30 N·m forward with the inverter enabled**
 
-```
-Byte 0 = 0x2C  (44 decimal)  ─┐ Torque = (1×256)+44 = 300 → 30.0 N·m
-Byte 1 = 0x01  (1 decimal)   ─┘
-Byte 2 = 0xF4  (244 decimal) ─┐ Speed = (1×256)+244 = 500 RPM (max speed override)
-Byte 3 = 0x01  (1 decimal)   ─┘
-Byte 4 = 0x01  Direction = Forward (1)
-Byte 5 = 0x01  Inverter Enable = 1
-Byte 6 = 0x00  ─┐ Torque Limit = 0 (use EEPROM defaults)
-Byte 7 = 0x00  ─┘
-```
+[![Hex payload 2C 01 F4 01 01 01 00 00 requests 30 N·m forward, speed field 500 RPM, enable set and default torque limits.](images/schematics/pm100dx-guide/can-command-example.png)](images/schematics/pm100dx-guide/can-command-example.svg)
+
+The eight payload bytes in transmission order are `2C 01 F4 01 01 01 00 00` (hex).
 
 **Startup command sequence in CAN torque mode:**
 
@@ -1699,39 +1107,9 @@ the correct IDs are 0x0C1 for the request and 0x0C2 for the response).
 
 **Parameters can only be written when the motor is not enabled.**
 
-```
-┌──────────────────────────────────────────────────────────────────────────────┐
-│         0x0C1 — READ / WRITE PARAMETER COMMAND  (Vehicle → PM100)            │
-│                                                                              │
-│  Bytes 0–1 │ Parameter Address │ Unsigned 16-bit, little-endian              │
-│            │                   │ 0–99   = General / command parameters       │
-│            │                   │ 100–499 = EEPROM (non-volatile) parameters  │
-│                                                                              │
-│  Byte 2    │ R/W Command       │ 0 = Read, 1 = Write                         │
-│                                                                              │
-│  Byte 3    │ Reserved          │ Send as 0x00                                │
-│                                                                              │
-│  Bytes 4–5 │ Data (Lo)         │ Data value, format per parameter definition │
-│            │                   │ If < 4 bytes: fill from byte 4 upward       │
-│                                                                              │
-│  Bytes 6–7 │ Reserved          │ Send as 0x00 0x00                           │
-└──────────────────────────────────────────────────────────────────────────────┘
+[![A request carries the parameter address, read/write flag and data. The response echoes the address and reports write success. Unrecognized addresses return address zero.](images/schematics/pm100dx-guide/can-parameters.png)](images/schematics/pm100dx-guide/can-parameters.svg)
 
-┌───────────────────────────────────────────────────────────────────────────────┐
-│         0x0C2 — READ / WRITE PARAMETER RESPONSE  (PM100 → Vehicle)            │
-│                                                                               │
-│  Bytes 0–1 │ Parameter Address │ Echoes the address from 0x0C1                │
-│            │                   │ Returns 0x00 0x00 if address not recognized  │
-│                                                                               │
-│  Byte 2    │ Write Success     │ 0 = not written / read response, 1 = success │
-│                                                                               │
-│  Byte 3    │ Reserved          │                                              │
-│                                                                               │
-│  Bytes 4–5 │ Data (Lo)         │ Read data (on read), or echo (on write)      │
-│                                                                               │
-│  Bytes 6–7 │ Reserved          │                                              │
-└───────────────────────────────────────────────────────────────────────────────┘
-```
+[CAN Protocol rev 6.3, parameter formats on pp. 37–38](references/can/Cascadia_Motion_CAN_Protocol_Rev6.3.pdf#page=37)
 
 **Example — read parameter address 148 (CAN Active Messages Lo Word):**
 ```

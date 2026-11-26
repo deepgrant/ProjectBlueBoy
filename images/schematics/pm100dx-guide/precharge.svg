@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="566" viewBox="0 0 900 566" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Precharge</title><desc id="desc">Fused pack positive splits into the main contactor and a parallel fused resistor and pre-charge contactor. The DC link capacitance is across DC+ and DC−.</desc>
+<rect width="900" height="566" fill="white"/>
+<rect x="32" y="25" width="4" height="13" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="37" text-anchor="start" font-size="12" font-weight="700" fill="#415965">BLUEBOY  /  PM100DX</text>
+<text x="868" y="37" text-anchor="end" font-size="12" font-weight="700" fill="#415965">§2.1 · TRACTION POWER</text>
+<text x="32" y="83" text-anchor="start" font-size="34" font-weight="700" fill="#142e3c">Pre-charge and main contactor</text>
+<text x="33" y="114" text-anchor="start" font-size="17" font-weight="400" fill="#415965">High-voltage contacts shown open. The two positive branches meet again at DC+.</text>
+<path d="M32 133 L868 133" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="40" y="171" text-anchor="start" font-size="13" font-weight="700" fill="#415965">TRACTION PACK</text>
+<text x="680" y="171" text-anchor="start" font-size="13" font-weight="700" fill="#415965">PM100DX DC LINK</text>
+<text x="40" y="219" text-anchor="start" font-size="17" font-weight="700" fill="#142e3c">Pack +</text>
+<path d="M110 213 L139 213" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="139" y="207" width="37" height="12" rx="1" fill="white" stroke="#142e3c" stroke-width="1.5"/>
+<path d="M139 213 L176 213" stroke="#142e3c" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M176 213 L384 213" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="158" y="191" text-anchor="middle" font-size="14" font-weight="400" fill="#415965">Main fuse</text>
+<circle cx="388" cy="213" r="4" fill="white" stroke="#142e3c" stroke-width="1.6"/>
+<circle cx="431" cy="213" r="4" fill="white" stroke="#142e3c" stroke-width="1.6"/>
+<path d="M391 211 L425 198" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M435 213 L806 213" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="410" y="187" text-anchor="middle" font-size="16" font-weight="700" fill="#142e3c">Main contactor</text>
+<path d="M235 213 V302 H275" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="275" y="296" width="37" height="12" rx="1" fill="white" stroke="#142e3c" stroke-width="1.5"/>
+<path d="M275 302 L312 302" stroke="#142e3c" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M312 302 L381 302" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M381 302 L387.4 302 L393.8 296 L403.4 308 L413 296 L422.6 308 L432.2 296 L438.6 302 L445 302" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M445 302 L496 302" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="500" cy="302" r="4" fill="white" stroke="#142e3c" stroke-width="1.6"/>
+<circle cx="543" cy="302" r="4" fill="white" stroke="#142e3c" stroke-width="1.6"/>
+<path d="M503 300 L537 287" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M547 302 H628 V213" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="235" cy="213" r="3" fill="#142e3c" stroke="none" stroke-width="1.6"/>
+<circle cx="628" cy="213" r="3" fill="#142e3c" stroke="none" stroke-width="1.6"/>
+<text x="293" y="333" text-anchor="middle" font-size="14" font-weight="400" fill="#415965">Branch fuse</text>
+<text x="413" y="333" text-anchor="middle" font-size="14" font-weight="700" fill="#142e3c">Pre-charge resistor</text>
+<text x="522" y="358" text-anchor="middle" font-size="15" font-weight="400" fill="#415965">Pre-charge contactor</text>
+<text x="41" y="399" text-anchor="start" font-size="17" font-weight="700" fill="#142e3c">Pack −</text>
+<path d="M111 393 L806 393" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="806" cy="213" r="4.2" fill="white" stroke="#142e3c" stroke-width="1.6"/>
+<circle cx="806" cy="393" r="4.2" fill="white" stroke="#142e3c" stroke-width="1.6"/>
+<text x="815" y="219" text-anchor="start" font-size="16" font-weight="700" fill="#142e3c">DC+</text>
+<text x="815" y="399" text-anchor="start" font-size="16" font-weight="700" fill="#142e3c">DC−</text>
+<path d="M711 213 L711 290" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M701 290 L721 290" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M701 296 L721 296" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M711 296 L711 393" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="711" cy="213" r="3" fill="#142e3c" stroke="none" stroke-width="1.6"/>
+<circle cx="711" cy="393" r="3" fill="#142e3c" stroke="none" stroke-width="1.6"/>
+<text x="731" y="300" text-anchor="start" font-size="15" font-weight="700" fill="#142e3c">440 µF</text>
+<rect x="32" y="437" width="836" height="60" rx="3" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<rect x="32" y="437" width="4" height="60" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="461" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">RLY1 closes the resistor branch to charge the DC link. After the bus rises, RLY2 closes the main contactor</text>
+<text x="46" y="483" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">and RLY1 releases. The low-voltage coil connections are shown in §2.1.1.</text>
+<path d="M32 521 L868 521" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="546" text-anchor="start" font-size="13" font-weight="400" fill="#415965">PM/RM hardware manual pp. 33–34 and 43 · PM/RM software manual §9.2.</text>
+</svg>

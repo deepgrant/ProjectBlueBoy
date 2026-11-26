@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="739" viewBox="0 0 900 739" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Rtd Inputs</title><desc id="desc">A Pt100 or Pt1000 sensor is connected between its RTD input and J1 AGND. Gen 2 has five fixed-type inputs and Gen 3 has two software-selectable inputs.</desc>
+<rect width="900" height="739" fill="white"/>
+<rect x="32" y="25" width="4" height="13" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="37" text-anchor="start" font-size="12" font-weight="700" fill="#415965">BLUEBOY  /  PM100DX</text>
+<text x="868" y="37" text-anchor="end" font-size="12" font-weight="700" fill="#415965">§5.2 · TEMPERATURE SENSING</text>
+<text x="32" y="83" text-anchor="start" font-size="34" font-weight="700" fill="#142e3c">Two-wire RTD inputs</text>
+<text x="33" y="114" text-anchor="start" font-size="17" font-weight="400" fill="#415965">The control-board generation determines which cavities and sensor types are available.</text>
+<path d="M32 133 L868 133" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52" y="217" text-anchor="start" font-size="18" font-weight="700" fill="#146879">J1 RTD input</text>
+<path d="M181 212 L370 212" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M370 212 L378.8 212 L387.6 206 L400.8 218 L414 206 L427.2 218 L440.4 206 L449.2 212 L458 212" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M458 212 L644 212" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="658" y="217" text-anchor="start" font-size="18" font-weight="700" fill="#146879">J1 AGND</text>
+<text x="413" y="187" text-anchor="middle" font-size="16" font-weight="700" fill="#142e3c">Platinum RTD</text>
+<text x="413" y="253" text-anchor="middle" font-size="15" font-weight="400" fill="#415965">Use both sensor leads. Route the pair together.</text>
+<rect x="32" y="281" width="836" height="31" rx="2" fill="#142e3c" stroke="none" stroke-width="1"/>
+<text x="44" y="302" text-anchor="start" font-size="12" font-weight="700" fill="white">HARDWARE</text>
+<text x="306" y="302" text-anchor="start" font-size="12" font-weight="700" fill="white">J1 CAVITIES</text>
+<text x="522" y="302" text-anchor="start" font-size="12" font-weight="700" fill="white">ELEMENT AT 0 °C</text>
+<rect x="32" y="312" width="836" height="40" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="337.0" text-anchor="start" font-size="15" font-weight="700" fill="#146879">Gen 2 · RTD1 / 2 / 3</text>
+<text x="306" y="337.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">4 / 16 / 27</text>
+<text x="522" y="337.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Pt1000 · 1,000 Ω</text>
+<text x="44" y="377.0" text-anchor="start" font-size="15" font-weight="700" fill="#146879">Gen 2 · RTD4 / 5</text>
+<text x="306" y="377.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">5 / 6</text>
+<text x="522" y="377.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Pt100 · 100 Ω</text>
+<rect x="32" y="392" width="836" height="40" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="417.0" text-anchor="start" font-size="15" font-weight="700" fill="#146879">Gen 3 · RTD1 / 2</text>
+<text x="306" y="417.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">5 / 6</text>
+<text x="522" y="417.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Pt100 or Pt1000, selected in software</text>
+<text x="33" y="474" text-anchor="start" font-size="20" font-weight="700" fill="#142e3c">Resistance at typical temperatures</text>
+<rect x="32" y="493" width="836" height="31" rx="2" fill="#142e3c" stroke="none" stroke-width="1"/>
+<text x="44" y="514" text-anchor="start" font-size="12" font-weight="700" fill="white">ELEMENT</text>
+<text x="276" y="514" text-anchor="start" font-size="12" font-weight="700" fill="white">0 °C</text>
+<text x="470" y="514" text-anchor="start" font-size="12" font-weight="700" fill="white">25 °C</text>
+<text x="675" y="514" text-anchor="start" font-size="12" font-weight="700" fill="white">100 °C</text>
+<rect x="32" y="524" width="836" height="34" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="546.0" text-anchor="start" font-size="15" font-weight="700" fill="#146879">Pt100</text>
+<text x="276" y="546.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">100 Ω</text>
+<text x="470" y="546.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">≈109.7 Ω</text>
+<text x="675" y="546.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">≈138.5 Ω</text>
+<text x="44" y="580.0" text-anchor="start" font-size="15" font-weight="700" fill="#146879">Pt1000</text>
+<text x="276" y="580.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">1,000 Ω</text>
+<text x="470" y="580.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">≈1,097 Ω</text>
+<text x="675" y="580.0" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">≈1,385 Ω</text>
+<rect x="32" y="610" width="836" height="60" rx="3" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<rect x="32" y="610" width="4" height="60" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="634" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Nominal slope near this range is 0.385 Ω/°C for Pt100 and 3.85 Ω/°C for Pt1000.</text>
+<text x="46" y="656" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">PM input accuracy is ±3 °C at 25 °C ambient, with up to ±3 °C additional error over temperature.</text>
+<path d="M32 694 L868 694" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="719" text-anchor="start" font-size="13" font-weight="400" fill="#415965">PM/RM hardware manual pp. 12–14 and 50–52 · PM100 Gen 3 features supplement p. 4.</text>
+</svg>

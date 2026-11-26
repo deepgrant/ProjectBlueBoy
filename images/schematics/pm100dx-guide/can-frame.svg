@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="638" viewBox="0 0 900 638" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Can Frame</title><desc id="desc">Frame order is SOF, 11-bit identifier, RTR, IDE, reserved r0, DLC, data, CRC with delimiter, ACK with delimiter, then seven EOF bits.</desc>
+<rect width="900" height="638" fill="white"/>
+<rect x="32" y="25" width="4" height="13" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="37" text-anchor="start" font-size="12" font-weight="700" fill="#415965">BLUEBOY  /  PM100DX</text>
+<text x="868" y="37" text-anchor="end" font-size="12" font-weight="700" fill="#415965">APPENDIX C.1 · CLASSIC CAN</text>
+<text x="32" y="83" text-anchor="start" font-size="34" font-weight="700" fill="#142e3c">Standard CAN data frame</text>
+<text x="33" y="114" text-anchor="start" font-size="17" font-weight="400" fill="#415965">Field order on the wire • 11-bit identifier • bit counts appear below each field.</text>
+<path d="M32 133 L868 133" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="32" y="182" width="57" height="67" rx="2" fill="#415965" stroke="none" stroke-width="1"/>
+<text x="60.5" y="209" text-anchor="middle" font-size="15" font-weight="700" fill="white">SOF</text>
+<text x="60.5" y="232" text-anchor="middle" font-size="13" font-weight="400" fill="white">1 bit</text>
+<rect x="91" y="182" width="128" height="67" rx="2" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="155.0" y="209" text-anchor="middle" font-size="15" font-weight="700" fill="white">Identifier</text>
+<text x="155.0" y="232" text-anchor="middle" font-size="13" font-weight="400" fill="white">11 bits</text>
+<rect x="221" y="182" width="56" height="67" rx="2" fill="#3455a0" stroke="none" stroke-width="1"/>
+<text x="249.0" y="209" text-anchor="middle" font-size="15" font-weight="700" fill="white">RTR</text>
+<text x="249.0" y="232" text-anchor="middle" font-size="13" font-weight="400" fill="white">1 bit</text>
+<rect x="279" y="182" width="55" height="67" rx="2" fill="#3455a0" stroke="none" stroke-width="1"/>
+<text x="306.5" y="209" text-anchor="middle" font-size="15" font-weight="700" fill="white">IDE</text>
+<text x="306.5" y="232" text-anchor="middle" font-size="13" font-weight="400" fill="white">1 bit</text>
+<rect x="336" y="182" width="46" height="67" rx="2" fill="#3455a0" stroke="none" stroke-width="1"/>
+<text x="359.0" y="209" text-anchor="middle" font-size="15" font-weight="700" fill="white">r0</text>
+<text x="359.0" y="232" text-anchor="middle" font-size="13" font-weight="400" fill="white">1 bit</text>
+<rect x="384" y="182" width="58" height="67" rx="2" fill="#3455a0" stroke="none" stroke-width="1"/>
+<text x="413.0" y="209" text-anchor="middle" font-size="15" font-weight="700" fill="white">DLC</text>
+<text x="413.0" y="232" text-anchor="middle" font-size="13" font-weight="400" fill="white">4 bits</text>
+<rect x="444" y="182" width="144" height="67" rx="2" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="516.0" y="209" text-anchor="middle" font-size="15" font-weight="700" fill="white">Data</text>
+<text x="516.0" y="232" text-anchor="middle" font-size="13" font-weight="400" fill="white">0–8 bytes</text>
+<rect x="590" y="182" width="107" height="67" rx="2" fill="#415965" stroke="none" stroke-width="1"/>
+<text x="643.5" y="209" text-anchor="middle" font-size="15" font-weight="700" fill="white">CRC</text>
+<text x="643.5" y="232" text-anchor="middle" font-size="13" font-weight="400" fill="white">15 + 1 bits</text>
+<rect x="699" y="182" width="91" height="67" rx="2" fill="#415965" stroke="none" stroke-width="1"/>
+<text x="744.5" y="209" text-anchor="middle" font-size="15" font-weight="700" fill="white">ACK</text>
+<text x="744.5" y="232" text-anchor="middle" font-size="13" font-weight="400" fill="white">1 + 1 bits</text>
+<rect x="792" y="182" width="74" height="67" rx="2" fill="#415965" stroke="none" stroke-width="1"/>
+<text x="829.0" y="209" text-anchor="middle" font-size="15" font-weight="700" fill="white">EOF</text>
+<text x="829.0" y="232" text-anchor="middle" font-size="13" font-weight="400" fill="white">7 bits</text>
+<rect x="32" y="281" width="836" height="31" rx="2" fill="#142e3c" stroke="none" stroke-width="1"/>
+<text x="44" y="302" text-anchor="start" font-size="12" font-weight="700" fill="white">FIELD</text>
+<text x="209" y="302" text-anchor="start" font-size="12" font-weight="700" fill="white">HOW TO READ IT</text>
+<rect x="32" y="312" width="836" height="41" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="337.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">SOF / identifier</text>
+<text x="209" y="337.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">A dominant bit starts the frame. A lower identifier wins arbitration between standard data frames.</text>
+<text x="44" y="378.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">RTR / IDE / r0</text>
+<text x="209" y="378.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">RTR is dominant for data. IDE selects the standard format. The reserved r0 is sent dominant.</text>
+<rect x="32" y="394" width="836" height="41" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="419.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">DLC / data</text>
+<text x="209" y="419.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">DLC gives the payload length. Standard PM command and broadcast examples use eight bytes.</text>
+<text x="44" y="460.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">CRC / ACK</text>
+<text x="209" y="460.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">The CRC sequence has 15 bits plus a delimiter. ACK has a receiver slot and its own delimiter.</text>
+<rect x="32" y="476" width="836" height="41" rx="0" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<text x="44" y="501.5" text-anchor="start" font-size="15" font-weight="700" fill="#146879">EOF</text>
+<text x="209" y="501.5" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Seven recessive bits end the frame. Intermission follows outside the frame.</text>
+<rect x="32" y="533" width="836" height="38" rx="3" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<rect x="32" y="533" width="4" height="38" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="557" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Field lengths exclude inserted stuff bits. The CAN identifier is transmitted before the application payload.</text>
+<path d="M32 593 L868 593" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="618" text-anchor="start" font-size="13" font-weight="400" fill="#415965">Bosch CAN Specification 2.0, Part B §3.1.1 · Cascadia CAN Protocol rev 6.3, message formats.</text>
+</svg>

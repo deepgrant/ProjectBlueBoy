@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="656" viewBox="0 0 900 656" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Analog Input</title><desc id="desc">The analog input uses a 300 kΩ pull-up, a 41.2 kΩ series resistor and two filter capacitors. An external NTC thermistor connects AIN2 (J1-24) to AGND.</desc>
+<rect width="900" height="656" fill="white"/>
+<rect x="32" y="25" width="4" height="13" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="37" text-anchor="start" font-size="12" font-weight="700" fill="#415965">BLUEBOY  /  PM100DX</text>
+<text x="868" y="37" text-anchor="end" font-size="12" font-weight="700" fill="#415965">§5.1 · ANALOG INPUTS</text>
+<text x="32" y="83" text-anchor="start" font-size="34" font-weight="700" fill="#142e3c">Analog input and motor thermistor</text>
+<text x="33" y="114" text-anchor="start" font-size="17" font-weight="400" fill="#415965">The input filter is inside the inverter. The thermistor and its pull-up are in the harness.</text>
+<path d="M32 133 L868 133" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="165" text-anchor="start" font-size="13" font-weight="700" fill="#415965">INSIDE THE INVERTER</text>
+<text x="49" y="258" text-anchor="start" font-size="18" font-weight="700" fill="#146879">AINx</text>
+<path d="M101 251 L397 251" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="254" y="168" text-anchor="middle" font-size="15" font-weight="700" fill="#89501b">+5 V</text>
+<path d="M254 174 L254 184" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M254 184 L254 188.2 L248 192.4 L260 198.7 L248 205 L260 211.3 L248 217.6 L254 221.8 L254 226" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M254 226 L254 251" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="254" cy="251" r="3" fill="#142e3c" stroke="none" stroke-width="1.6"/>
+<text x="273" y="209" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">300 kΩ</text>
+<path d="M397 251 L403.5 251 L410 245 L419.75 257 L429.5 245 L439.25 257 L449 245 L455.5 251 L462 251" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M462 251 L620 251" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M620 233 L649 251 L620 269 Z" stroke="#142e3c" stroke-width="2" fill="white" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M649 251 L713 251" stroke="#146879" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M713 251 l-8.0 4.2 l0.0 -8.4 Z" stroke="#146879" stroke-width="1" fill="#146879" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="430" y="232" text-anchor="middle" font-size="15" font-weight="400" fill="#415965">41.2 kΩ</text>
+<text x="729" y="257" text-anchor="start" font-size="17" font-weight="700" fill="#142e3c">DSP / ADC</text>
+<circle cx="166" cy="251" r="3" fill="#142e3c" stroke="none" stroke-width="1.6"/>
+<path d="M166 251 L166 277" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M156 277 L176 277" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M156 283 L176 283" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M166 283 L166 307" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M155.0 307 L177.0 307" stroke="#142e3c" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M159.0 312 L173.0 312" stroke="#142e3c" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M163.0 317 L169.0 317" stroke="#142e3c" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="187" y="290" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">1,000 pF</text>
+<circle cx="540" cy="251" r="3" fill="#142e3c" stroke="none" stroke-width="1.6"/>
+<path d="M540 251 L540 277" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M530 277 L550 277" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M530 283 L550 283" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M540 283 L540 307" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M529.0 307 L551.0 307" stroke="#142e3c" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M533.0 312 L547.0 312" stroke="#142e3c" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M537.0 317 L543.0 317" stroke="#142e3c" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="561" y="290" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">4,700 pF</text>
+<path d="M32 345 L868 345" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="373" text-anchor="start" font-size="13" font-weight="700" fill="#415965">EXTERNAL NTC CIRCUIT</text>
+<text x="37" y="428" text-anchor="start" font-size="16" font-weight="700" fill="#89501b">J1 XDCR_PWR</text>
+<text x="38" y="451" text-anchor="start" font-size="14" font-weight="400" fill="#415965">+5 V sensor supply</text>
+<path d="M177 424 L269 424" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M269 424 L275.1 424 L281.2 418 L290.35 430 L299.5 418 L308.65 430 L317.8 418 L323.9 424 L330 424" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330 424 L504 424" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="504" cy="424" r="3" fill="#142e3c" stroke="none" stroke-width="1.6"/>
+<path d="M504 424 L636 424" stroke="#146879" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M636 424 l-8.0 4.2 l0.0 -8.4 Z" stroke="#146879" stroke-width="1" fill="#146879" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="299" y="404" text-anchor="middle" font-size="15" font-weight="700" fill="#142e3c">External pull-up</text>
+<text x="653" y="430" text-anchor="start" font-size="18" font-weight="700" fill="#146879">J1-24  AIN2</text>
+<path d="M504 424 L504 448" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M504 448 L504 452.6 L498 457.2 L510 464.1 L498 471 L510 477.9 L498 484.8 L504 489.4 L504 494" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M504 494 L504 506" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="504" cy="510" r="4.2" fill="white" stroke="#142e3c" stroke-width="1.6"/>
+<text x="527" y="478" text-anchor="start" font-size="16" font-weight="700" fill="#142e3c">Motor thermistor (NTC)</text>
+<text x="526" y="518" text-anchor="start" font-size="15" font-weight="400" fill="#415965">J1 AGND · sensor return</text>
+<rect x="32" y="550" width="836" height="38" rx="3" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<rect x="32" y="550" width="4" height="38" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="574" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Higher motor temperature lowers NTC resistance and AIN2 voltage. Select the pull-up for the sensor curve.</text>
+<path d="M32 611 L868 611" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="636" text-anchor="start" font-size="13" font-weight="400" fill="#415965">PM/RM hardware manual pp. 50–51 · PM100 user manual p. 24.</text>
+</svg>

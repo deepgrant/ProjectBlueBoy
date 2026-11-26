@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="901" viewBox="0 0 900 901" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Motor Feedback</title><desc id="desc">Induction motors use quadrature A/B signals with encoder power and return. A resolver uses excitation out, sine and cosine differential inputs, and a cable shield termination.</desc>
+<rect width="900" height="901" fill="white"/>
+<rect x="32" y="25" width="4" height="13" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="37" text-anchor="start" font-size="12" font-weight="700" fill="#415965">BLUEBOY  /  PM100DX</text>
+<text x="868" y="37" text-anchor="end" font-size="12" font-weight="700" fill="#415965">§5.4 · POSITION FEEDBACK</text>
+<text x="32" y="83" text-anchor="start" font-size="34" font-weight="700" fill="#142e3c">Encoder and resolver connections</text>
+<text x="33" y="114" text-anchor="start" font-size="17" font-weight="400" fill="#415965">Harness signals are named from the inverter. Pin numbers refer to J2.</text>
+<path d="M32 133 L868 133" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="163" text-anchor="start" font-size="13" font-weight="700" fill="#415965">INDUCTION MOTOR · INCREMENTAL ENCODER</text>
+<rect x="32" y="180" width="283" height="213" rx="4" fill="#eff4f5" stroke="#a8bac2" stroke-width="1"/>
+<rect x="587" y="180" width="281" height="213" rx="4" fill="#eff4f5" stroke="#a8bac2" stroke-width="1"/>
+<text x="47" y="205" text-anchor="start" font-size="13" font-weight="700" fill="#415965">PM100DX · J2</text>
+<text x="603" y="205" text-anchor="start" font-size="13" font-weight="700" fill="#415965">MOTOR CABLE</text>
+<text x="48" y="240" text-anchor="start" font-size="15" font-weight="700" fill="#146879">J2-1</text>
+<text x="134" y="240" text-anchor="start" font-size="16" font-weight="700" fill="#142e3c">XDCR_PWR</text>
+<path d="M315 235 L587 235" stroke="#146879" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M587 235 l-8.0 4.2 l0.0 -8.4 Z" stroke="#146879" stroke-width="1" fill="#146879" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="605" y="240" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Encoder supply (+5 V)</text>
+<text x="48" y="272" text-anchor="start" font-size="15" font-weight="700" fill="#415965">J2-10</text>
+<text x="134" y="272" text-anchor="start" font-size="16" font-weight="700" fill="#142e3c">GND</text>
+<path d="M315 267 L587 267" stroke="#415965" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="605" y="272" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Encoder supply return</text>
+<text x="48" y="304" text-anchor="start" font-size="15" font-weight="700" fill="#3455a0">J2-9</text>
+<text x="134" y="304" text-anchor="start" font-size="16" font-weight="700" fill="#142e3c">ENCA</text>
+<path d="M587 299 L315 299" stroke="#3455a0" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M315 299 l8.0 -4.2 l0.0 8.4 Z" stroke="#3455a0" stroke-width="1" fill="#3455a0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="605" y="304" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Quadrature channel A</text>
+<text x="48" y="336" text-anchor="start" font-size="15" font-weight="700" fill="#3455a0">J2-16</text>
+<text x="134" y="336" text-anchor="start" font-size="16" font-weight="700" fill="#142e3c">ENCB</text>
+<path d="M587 331 L315 331" stroke="#3455a0" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M315 331 l8.0 -4.2 l0.0 8.4 Z" stroke="#3455a0" stroke-width="1" fill="#3455a0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="605" y="336" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Quadrature channel B</text>
+<text x="48" y="368" text-anchor="start" font-size="15" font-weight="700" fill="#3455a0">J2-2</text>
+<text x="134" y="368" text-anchor="start" font-size="16" font-weight="700" fill="#142e3c">ENCZ</text>
+<path d="M587 363 L315 363" stroke="#3455a0" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M315 363 l8.0 -4.2 l0.0 8.4 Z" stroke="#3455a0" stroke-width="1" fill="#3455a0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="605" y="368" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Index Z (optional)</text>
+<text x="32" y="433" text-anchor="start" font-size="13" font-weight="700" fill="#415965">PERMANENT-MAGNET MOTOR · RESOLVER</text>
+<rect x="32" y="450" width="283" height="277" rx="4" fill="#eff4f5" stroke="#a8bac2" stroke-width="1"/>
+<rect x="587" y="450" width="281" height="277" rx="4" fill="#eff4f5" stroke="#a8bac2" stroke-width="1"/>
+<text x="47" y="475" text-anchor="start" font-size="13" font-weight="700" fill="#415965">PM100DX · J2</text>
+<text x="603" y="475" text-anchor="start" font-size="13" font-weight="700" fill="#415965">MOTOR CABLE</text>
+<text x="48" y="510" text-anchor="start" font-size="15" font-weight="700" fill="#146879">J2-17</text>
+<text x="134" y="510" text-anchor="start" font-size="16" font-weight="700" fill="#142e3c">EXC</text>
+<path d="M315 505 L587 505" stroke="#146879" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M587 505 l-8.0 4.2 l0.0 -8.4 Z" stroke="#146879" stroke-width="1" fill="#146879" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="605" y="510" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Reference winding (+)</text>
+<text x="48" y="542" text-anchor="start" font-size="15" font-weight="700" fill="#146879">J2-3</text>
+<text x="134" y="542" text-anchor="start" font-size="16" font-weight="700" fill="#142e3c">GND</text>
+<path d="M315 537 L587 537" stroke="#146879" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="605" y="542" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Excitation return</text>
+<text x="48" y="574" text-anchor="start" font-size="15" font-weight="700" fill="#3455a0">J2-11</text>
+<text x="134" y="574" text-anchor="start" font-size="16" font-weight="700" fill="#142e3c">SIN</text>
+<path d="M587 569 L315 569" stroke="#3455a0" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M315 569 l8.0 -4.2 l0.0 8.4 Z" stroke="#3455a0" stroke-width="1" fill="#3455a0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="605" y="574" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Sine winding (+)</text>
+<text x="48" y="606" text-anchor="start" font-size="15" font-weight="700" fill="#3455a0">J2-18</text>
+<text x="134" y="606" text-anchor="start" font-size="16" font-weight="700" fill="#142e3c">/SIN</text>
+<path d="M587 601 L315 601" stroke="#3455a0" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M315 601 l8.0 -4.2 l0.0 8.4 Z" stroke="#3455a0" stroke-width="1" fill="#3455a0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="605" y="606" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Sine winding (−)</text>
+<text x="48" y="638" text-anchor="start" font-size="15" font-weight="700" fill="#75476f">J2-4</text>
+<text x="134" y="638" text-anchor="start" font-size="16" font-weight="700" fill="#142e3c">COS</text>
+<path d="M587 633 L315 633" stroke="#75476f" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M315 633 l8.0 -4.2 l0.0 8.4 Z" stroke="#75476f" stroke-width="1" fill="#75476f" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="605" y="638" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Cosine winding (+)</text>
+<text x="48" y="670" text-anchor="start" font-size="15" font-weight="700" fill="#75476f">J2-12</text>
+<text x="134" y="670" text-anchor="start" font-size="16" font-weight="700" fill="#142e3c">/COS</text>
+<path d="M587 665 L315 665" stroke="#75476f" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M315 665 l8.0 -4.2 l0.0 8.4 Z" stroke="#75476f" stroke-width="1" fill="#75476f" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="605" y="670" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Cosine winding (−)</text>
+<text x="48" y="702" text-anchor="start" font-size="15" font-weight="700" fill="#415965">J2-19</text>
+<text x="134" y="702" text-anchor="start" font-size="16" font-weight="700" fill="#142e3c">Shield GND</text>
+<path d="M315 697 L587 697" stroke="#415965" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="605" y="702" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Resolver cable shield</text>
+<rect x="32" y="755" width="836" height="82" rx="3" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<rect x="32" y="755" width="4" height="82" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="779" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Encoder A and B are 90° apart. Their phase order gives direction. PM induction software does not require Z.</text>
+<text x="46" y="801" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">Use shielded twisted pairs for resolver excitation, sine and cosine. Gen 3 excitation follows the 12 kHz PWM.</text>
+<text x="46" y="823" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">The DSP demodulates the sine and cosine winding signals to calculate rotor angle.</text>
+<path d="M32 856 L868 856" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="881" text-anchor="start" font-size="13" font-weight="400" fill="#415965">PM/RM hardware manual pp. 14–15 and 48–49 · PM100 Gen 3 features supplement.</text>
+</svg>

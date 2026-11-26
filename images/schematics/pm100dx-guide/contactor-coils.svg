@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="530" viewBox="0 0 900 530" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Contactor Coils</title><desc id="desc">Switched BATT+ powers two internal high-side switches. J2-21 drives the pre-charge coil and J2-7 drives the main coil. Both return to battery negative at J2-6 and J2-14.</desc>
+<rect width="900" height="530" fill="white"/>
+<rect x="32" y="25" width="4" height="13" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="37" text-anchor="start" font-size="12" font-weight="700" fill="#415965">BLUEBOY  /  PM100DX</text>
+<text x="868" y="37" text-anchor="end" font-size="12" font-weight="700" fill="#415965">§2.1.1 · LOW-VOLTAGE OUTPUTS</text>
+<text x="32" y="83" text-anchor="start" font-size="34" font-weight="700" fill="#142e3c">Contactor coil wiring</text>
+<text x="33" y="114" text-anchor="start" font-size="17" font-weight="400" fill="#415965">Both high-side outputs source 12 V. Each coil returns to the vehicle’s 12 V negative.</text>
+<path d="M32 133 L868 133" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="34" y="179" width="391" height="190" rx="4" fill="#eff4f5" stroke="#a8bac2" stroke-width="1"/>
+<text x="49" y="201" text-anchor="start" font-size="13" font-weight="700" fill="#415965">INSIDE INVERTER</text>
+<text x="501" y="201" text-anchor="start" font-size="13" font-weight="700" fill="#415965">EXTERNAL COILS</text>
+<text x="52" y="250" text-anchor="start" font-size="17" font-weight="700" fill="#142e3c">BATT+</text>
+<text x="52" y="277" text-anchor="start" font-size="15" font-weight="400" fill="#415965">J2-8 / 23</text>
+<path d="M125 245 H175 V327 H234" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M175 245 L234 245" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="175" cy="245" r="3" fill="#142e3c" stroke="none" stroke-width="1.6"/>
+<circle cx="238" cy="245" r="4" fill="white" stroke="#142e3c" stroke-width="1.6"/>
+<circle cx="281" cy="245" r="4" fill="white" stroke="#142e3c" stroke-width="1.6"/>
+<path d="M241 243 L275 230" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M285 245 L535 245" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="425" cy="245" r="4.2" fill="white" stroke="#142e3c" stroke-width="1.6"/>
+<text x="320" y="235" text-anchor="start" font-size="15" font-weight="700" fill="#75476f">RLY1 · J2-21</text>
+<path d="M535 245 L540 245" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M540 245 a 9.125 10 0 0 1 18.25 0 a 9.125 10 0 0 1 18.25 0 a 9.125 10 0 0 1 18.25 0 a 9.125 10 0 0 1 18.25 0" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M613 245 L618 245" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M618 245 L735 245" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="579" y="271" text-anchor="middle" font-size="15" font-weight="700" fill="#142e3c">Pre-charge contactor</text>
+<circle cx="238" cy="327" r="4" fill="white" stroke="#142e3c" stroke-width="1.6"/>
+<circle cx="281" cy="327" r="4" fill="white" stroke="#142e3c" stroke-width="1.6"/>
+<path d="M241 325 L275 312" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M285 327 L535 327" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="425" cy="327" r="4.2" fill="white" stroke="#142e3c" stroke-width="1.6"/>
+<text x="320" y="317" text-anchor="start" font-size="15" font-weight="700" fill="#75476f">RLY2 · J2-7</text>
+<path d="M535 327 L540 327" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M540 327 a 9.125 10 0 0 1 18.25 0 a 9.125 10 0 0 1 18.25 0 a 9.125 10 0 0 1 18.25 0 a 9.125 10 0 0 1 18.25 0" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M613 327 L618 327" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M618 327 L735 327" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="579" y="353" text-anchor="middle" font-size="15" font-weight="700" fill="#142e3c">Main contactor</text>
+<path d="M735 245 L735 327" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M735 287 H773" stroke="#142e3c" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="735" cy="287" r="3" fill="#142e3c" stroke="none" stroke-width="1.6"/>
+<text x="780" y="282" text-anchor="start" font-size="14" font-weight="700" fill="#142e3c">12 V return</text>
+<text x="780" y="304" text-anchor="start" font-size="14" font-weight="400" fill="#415965">J2-6 / 14</text>
+<rect x="32" y="401" width="836" height="60" rx="3" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<rect x="32" y="401" width="4" height="60" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="46" y="425" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">A closed driver applies BATT+ to its coil. Releasing the driver lets the contactor open.</text>
+<text x="46" y="447" text-anchor="start" font-size="15" font-weight="400" fill="#142e3c">RLY1 and RLY2 are rated 1.5 A continuous per output. Match the coil current to the driver rating.</text>
+<path d="M32 485 L868 485" stroke="#a8bac2" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="510" text-anchor="start" font-size="13" font-weight="400" fill="#415965">PM/RM hardware manual pp. 15, 43 and 56–57. The traction contacts are shown separately in §2.1.</text>
+</svg>
