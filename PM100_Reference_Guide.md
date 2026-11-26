@@ -163,7 +163,11 @@ The RS-232 assignments (12, 35, 22) and Program Enable (7) are common to both. [
 
 **Gen 3 J1 pin map.** Read the plug from the wire-entry side with the latch up. The numbered circles match the pin table. The printable set also covers J2 and the two circuits on Swindon sheet 2. [Five-page wiring reference (PDF)](images/schematics/pm100dx-low-voltage/pm100dx-low-voltage.pdf) · [Ignition and start](images/schematics/pm100dx-low-voltage/ignition-start.png) · [Pedals and switches](images/schematics/pm100dx-low-voltage/control-inputs.png) · [Source documents by page](images/schematics/pm100dx-low-voltage/references.png)
 
-[![Gen 3 J1 wire-entry view with each of the 35 numbered cavities keyed to its signal and application](images/schematics/pm100dx-low-voltage/junction-1.png)](images/schematics/pm100dx-low-voltage/junction-1.svg)
+[![Gen 3 J1 wire-entry view and 35-pin table. Outlined cavities 2, 15, 17 and 19 are analog sensor returns.](images/schematics/pm100dx-low-voltage/junction-1.png)](images/schematics/pm100dx-low-voltage/junction-1.svg)
+
+**Sensor returns (AGND).** J1-2, J1-15, J1-17 and J1-19 provide the inverter’s analog 0 V reference. The sensor’s return wire completes its circuit at J1. Its signal wire goes to an analog input, where the inverter measures the voltage relative to AGND. J1-2 is the designated accelerator return. J1-15, J1-17 and J1-19 are available for other analog sensors, with no fixed pairing to adjacent inputs. Keep AGND separate in the harness from chassis, 12 V battery negative (J2-6 and J2-14), and RS-232 ground (J1-22). [PM hardware manual, pp. 12–15](references/legacy/PM_RM_Hardware_User_Manual_Rev3.8.pdf#page=12) · [Analog ground wiring, p. 51](references/legacy/PM_RM_Hardware_User_Manual_Rev3.8.pdf#page=51)
+
+For the accelerator potentiometer, J1-1 supplies +5 V to one end, J1-2 connects to the return end, and J1-13 (AIN1) reads the moving contact. The brake pedal wiper goes to J1-25 (AIN3). Swindon labels its return AGND and leaves the cavity unspecified. [Swindon sheet 2](references/Ref3_PM100DX_Inverter_Drawing_180-100-002.00.png) · [Pedal wiring diagram](images/schematics/pm100dx-low-voltage/control-inputs.png)
 
 <details>
 <summary>View the original Swindon low-voltage drawing (issue 00, sheet 2 of 3)</summary>
@@ -199,9 +203,9 @@ Swindon prints **0.8 A** beside the +5 V supplies. Cascadia specifies **80 mA to
 │                                                                              │
 │  ── ANALOG INPUTS (0–5V, 12-bit ADC) ────────────────────────────────────    │
 │  J1-13  AIN1      Accelerator pedal wiper (primary throttle input)           │
-│  J1-24  AIN2      Spare                                                      │
-│  J1-25  AIN3      Spare                                                      │
-│  J1-3   AIN4      Motor thermistor (requires external pull-up to XDCR_PWR)   │
+│  J1-24  AIN2      Motor thermistor (requires external pull-up to XDCR_PWR)   │
+│  J1-25  AIN3      Brake pedal wiper                                          │
+│  J1-3   AIN4      Unassigned by default                                      │
 │                                                                              │
 │  ── RTD TEMPERATURE INPUTS ───────────────────────────────────────────────   │
 │  J1-4   RTD1      PT1000 (1000 Ω at 0°C)                                     │
@@ -248,8 +252,8 @@ Swindon prints **0.8 A** beside the +5 V supplies. Cascadia specifies **80 mA to
 | Pin | Signal    | Dir | Function                  | Notes                                  |
 | --- | --------- | --- | ------------------------- | -------------------------------------- |
 | 1   | XDCR_PWR  | Out | +5V transducer power      | Accel pedal supply; 80 mA total        |
-| 2   | AGND      | —   | Analog ground             | Use for sensor signal returns          |
-| 3   | AIN4      | In  | Analog input 4 (0–5V)     | Motor thermistor; needs pull-up        |
+| 2   | AGND      | —   | Analog ground             | Accelerator pedal return               |
+| 3   | AIN4      | In  | Analog input 4 (0–5V)     | Unassigned by default                  |
 | 4   | RTD1      | In  | PT1000 RTD input          | 1000 Ω at 0°C                          |
 | 5   | RTD4      | In  | PT100 RTD input           | 100 Ω at 0°C                           |
 | 6   | RTD5      | In  | PT100 RTD input           | 100 Ω at 0°C                           |
@@ -261,17 +265,17 @@ Swindon prints **0.8 A** beside the +5 V supplies. Cascadia specifies **80 mA to
 | 12  | TXD       | Out | RS-232 transmit           | Signal out FROM PM100                  |
 | 13  | AIN1      | In  | Analog input 1 (0–5V)     | Throttle/accelerator pedal wiper       |
 | 14  | XDCR_PWR  | Out | +5V transducer power      | Spare; shares 80 mA budget             |
-| 15  | AGND      | —   | Analog ground             |                                        |
+| 15  | AGND      | —   | Analog ground             | General analog sensor return           |
 | 16  | RTD2      | In  | PT1000 RTD input          |                                        |
-| 17  | AGND      | —   | Analog ground             |                                        |
+| 17  | AGND      | —   | Analog ground             | General analog sensor return           |
 | 18  | —         | —   | RESERVED                  | Do NOT connect                         |
-| 19  | AGND      | —   | Analog ground             |                                        |
+| 19  | AGND      | —   | Analog ground             | General analog sensor return           |
 | 20  | DIN3      | In  | /BRAKE_SW — Brake switch  | STG; ground when brake applied         |
 | 21  | DIN6      | In  | Spare digital input       | STB; apply 12V to activate             |
 | 22  | GND       | —   | RS-232 signal reference   | DB9 pin 5 (see §6.2)                   |
 | 23  | CANB_H    | —   | CAN B High                | Reserved — do not connect              |
-| 24  | AIN2      | In  | Analog input 2 (0–5V)     | Spare                                  |
-| 25  | AIN3      | In  | Analog input 3 (0–5V)     | Spare                                  |
+| 24  | AIN2      | In  | Analog input 2 (0–5V)     | Motor thermistor with external pull-up |
+| 25  | AIN3      | In  | Analog input 3 (0–5V)     | Brake pedal wiper                      |
 | 26  | XDCR_PWR  | Out | +5V transducer power      | Spare; shares 80 mA budget             |
 | 27  | RTD3      | In  | PT1000 RTD input          |                                        |
 | 28  | XDCR_PWR  | Out | +5V transducer power      | Spare; shares 80 mA budget             |
@@ -406,7 +410,7 @@ J2 has 8, 7 and 8 cavities in its three rows. In the **rear (wire-entry) view**,
 
 ### 5.1 Analog Inputs (AIN1–AIN4)
 
-Used for continuous voltage signals from sensors (pedal position, temperature, etc.)
+The inverter measures pedal position and motor temperature through analog inputs referenced to J1 AGND. [PM100 user manual, p. 24](references/Ref2_PM100_User_Manual_2011.pdf#page=24) · [PM hardware manual, pp. 50–51](references/legacy/PM_RM_Hardware_User_Manual_Rev3.8.pdf#page=50)
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────────┐
@@ -425,23 +429,23 @@ Used for continuous voltage signals from sensors (pedal position, temperature, e
 │  Input range: 0 to 5.00 V    Accuracy: ±5% gain, ±50 mV offset               │
 │                                                                              │
 │  ─────────────────────────────────────────────────────────────────────────   │
-│                  AIN4 — MOTOR THERMISTOR WIRING                              │
+│                  AIN2 — MOTOR THERMISTOR WIRING                              │
 │                                                                              │
-│  XDCR_PWR ───── Rpull ────────── AIN4 ──── to DSP ADC                        │
+│  XDCR_PWR ───── Rpull ────────── AIN2 ──── J1-24 to inverter ADC             │
 │   (+5V)     (external resistor,   │                                          │
 │              e.g. 2.2 kΩ)         │                                          │
 │                              [Thermistor]  ← NTC type; resistance drops      │
 │                                   │          as temperature rises            │
-│                                  GND                                         │
+│                                  AGND (J1 sensor return)                     │
 │                                                                              │
-│  As temperature rises → thermistor resistance drops → AIN4 voltage drops     │
+│  As temperature rises → thermistor resistance drops → AIN2 voltage drops     │
 └──────────────────────────────────────────────────────────────────────────────┘
 ```
 
 **Typical accelerator pedal wiring (potentiometer)**:
 
 ```
-  J1-1 (XDCR_PWR +5V) ──── Pedal pot wiper supply end
+  J1-1 (XDCR_PWR +5V) ──── Pedal pot supply end
   J1-13 (AIN1)         ──── Pedal pot wiper (middle terminal)
   J1-2 (AGND)          ──── Pedal pot return end
 ```

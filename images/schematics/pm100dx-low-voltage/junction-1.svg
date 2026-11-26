@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="816" height="1056" viewBox="0 0 816 1056" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
-<title id="title">Junction 1 · 35-way AMPSEAL</title><desc id="desc">Rear of J1 harness plug, latch up and cavity 1 at the upper left. The table lists all 35 cavities.</desc>
+<title id="title">Junction 1 · 35-way AMPSEAL</title><desc id="desc">Rear of J1 harness plug, latch up and cavity 1 at the upper left. The table lists all 35 cavities. Outlined pins 2, 15, 17 and 19 provide the analog 0 V reference. Keep sensor returns separate from chassis and 12 V battery negative.</desc>
 <rect x="0" y="0" width="816" height="1056" rx="0" fill="#ffffff" stroke="none" stroke-width="1"/>
 <rect x="36" y="28" width="5" height="14" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
 <text x="52" y="39" fill="#415965" font-size="12" font-weight="700" text-anchor="start">BLUEBOY   /   PM100DX LOW-VOLTAGE WIRING</text>
@@ -12,8 +12,8 @@
 <rect x="39" y="171" width="300" height="76.16" rx="8" fill="#f2f5f6" stroke="#6d838e" stroke-width="1.5"/>
 <circle cx="57" cy="187.0" r="10.032" fill="#146879" stroke="#146879" stroke-width="1"/>
 <text x="57" y="190.6" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">1</text>
-<circle cx="81" cy="187.0" r="10.032" fill="#146879" stroke="#146879" stroke-width="1"/>
-<text x="81" y="190.6" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">2</text>
+<circle cx="81" cy="187.0" r="10.032" fill="#ffffff" stroke="#146879" stroke-width="2"/>
+<text x="81" y="190.6" fill="#105660" font-size="10.44" font-weight="700" text-anchor="middle">2</text>
 <circle cx="105" cy="187.0" r="10.032" fill="#146879" stroke="#146879" stroke-width="1"/>
 <text x="105" y="190.6" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">3</text>
 <circle cx="129" cy="187.0" r="10.032" fill="#146879" stroke="#146879" stroke-width="1"/>
@@ -38,16 +38,16 @@
 <text x="69.0" y="212.68" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">13</text>
 <circle cx="93.0" cy="209.08" r="10.032" fill="#146879" stroke="#146879" stroke-width="1"/>
 <text x="93.0" y="212.68" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">14</text>
-<circle cx="117.0" cy="209.08" r="10.032" fill="#146879" stroke="#146879" stroke-width="1"/>
-<text x="117.0" y="212.68" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">15</text>
+<circle cx="117.0" cy="209.08" r="10.032" fill="#ffffff" stroke="#146879" stroke-width="2"/>
+<text x="117.0" y="212.68" fill="#105660" font-size="10.44" font-weight="700" text-anchor="middle">15</text>
 <circle cx="141.0" cy="209.08" r="10.032" fill="#146879" stroke="#146879" stroke-width="1"/>
 <text x="141.0" y="212.68" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">16</text>
-<circle cx="165.0" cy="209.08" r="10.032" fill="#146879" stroke="#146879" stroke-width="1"/>
-<text x="165.0" y="212.68" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">17</text>
+<circle cx="165.0" cy="209.08" r="10.032" fill="#ffffff" stroke="#146879" stroke-width="2"/>
+<text x="165.0" y="212.68" fill="#105660" font-size="10.44" font-weight="700" text-anchor="middle">17</text>
 <circle cx="189.0" cy="209.08" r="10.032" fill="#146879" stroke="#146879" stroke-width="1"/>
 <text x="189.0" y="212.68" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">18</text>
-<circle cx="213.0" cy="209.08" r="10.032" fill="#146879" stroke="#146879" stroke-width="1"/>
-<text x="213.0" y="212.68" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">19</text>
+<circle cx="213.0" cy="209.08" r="10.032" fill="#ffffff" stroke="#146879" stroke-width="2"/>
+<text x="213.0" y="212.68" fill="#105660" font-size="10.44" font-weight="700" text-anchor="middle">19</text>
 <circle cx="237.0" cy="209.08" r="10.032" fill="#3455a0" stroke="#3455a0" stroke-width="1"/>
 <text x="237.0" y="212.68" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">20</text>
 <circle cx="261.0" cy="209.08" r="10.032" fill="#3455a0" stroke="#3455a0" stroke-width="1"/>
@@ -92,6 +92,8 @@
 <text x="565" y="223" fill="#142e3c" font-size="13" font-weight="400" text-anchor="start">CAN bus</text>
 <circle cx="399" cy="241" r="5" fill="#75476f" stroke="none" stroke-width="1"/>
 <text x="411" y="245" fill="#142e3c" font-size="13" font-weight="400" text-anchor="start">Relay output</text>
+<circle cx="553" cy="241" r="5" fill="#ffffff" stroke="#146879" stroke-width="2"/>
+<text x="565" y="245" fill="#142e3c" font-size="13" font-weight="400" text-anchor="start">AGND · sensor return</text>
 <rect x="36" y="263" width="744" height="26" rx="2" fill="#142e3c" stroke="none" stroke-width="1"/>
 <text x="49" y="281" fill="#ffffff" font-size="12" font-weight="700" text-anchor="start">PIN</text>
 <text x="102" y="281" fill="#ffffff" font-size="12" font-weight="700" text-anchor="start">SIGNAL</text>
@@ -103,11 +105,11 @@
 <text x="102" y="302.925" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">XDCR_PWR</text>
 <text x="236" y="302.925" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">+5 V sensor supply</text>
 <text x="508" y="302.925" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Accelerator pedal supply</text>
-<rect x="47" y="310.175" width="30" height="15.4" rx="7" fill="#146879" stroke="none" stroke-width="1"/>
-<text x="62" y="321.975" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">2</text>
+<rect x="47" y="310.175" width="30" height="15.4" rx="7" fill="#ffffff" stroke="#146879" stroke-width="2"/>
+<text x="62" y="321.975" fill="#105660" font-size="12" font-weight="700" text-anchor="middle">2</text>
 <text x="102" y="322.175" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">AGND</text>
-<text x="236" y="322.175" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Analog ground</text>
-<text x="508" y="322.175" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Accelerator pedal return</text>
+<text x="236" y="322.175" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">0 V reference for analog inputs</text>
+<text x="508" y="322.175" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Accelerator return for AIN1 (J1-13)</text>
 <rect x="36" y="327.5" width="744" height="19.25" rx="0" fill="#f1f5f6" stroke="none" stroke-width="1"/>
 <rect x="47" y="329.425" width="30" height="15.4" rx="7" fill="#146879" stroke="none" stroke-width="1"/>
 <text x="62" y="341.225" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">3</text>
@@ -176,33 +178,33 @@
 <text x="236" y="553.175" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">+5 V sensor supply</text>
 <text x="508" y="553.175" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">User-defined sensor feed</text>
 <rect x="36" y="558.5" width="744" height="19.25" rx="0" fill="#f1f5f6" stroke="none" stroke-width="1"/>
-<rect x="47" y="560.425" width="30" height="15.4" rx="7" fill="#146879" stroke="none" stroke-width="1"/>
-<text x="62" y="572.2249999999999" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">15</text>
+<rect x="47" y="560.425" width="30" height="15.4" rx="7" fill="#ffffff" stroke="#146879" stroke-width="2"/>
+<text x="62" y="572.2249999999999" fill="#105660" font-size="12" font-weight="700" text-anchor="middle">15</text>
 <text x="102" y="572.425" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">AGND</text>
-<text x="236" y="572.425" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Analog ground</text>
-<text x="508" y="572.425" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Sensor return</text>
+<text x="236" y="572.425" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">0 V reference for analog inputs</text>
+<text x="508" y="572.425" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Sensor return for any analog input</text>
 <rect x="47" y="579.675" width="30" height="15.4" rx="7" fill="#146879" stroke="none" stroke-width="1"/>
 <text x="62" y="591.4749999999999" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">16</text>
 <text x="102" y="591.675" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">AIN6</text>
 <text x="236" y="591.675" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Analog input 6, 0–5 V</text>
 <text x="508" y="591.675" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">User-defined</text>
 <rect x="36" y="597.0" width="744" height="19.25" rx="0" fill="#f1f5f6" stroke="none" stroke-width="1"/>
-<rect x="47" y="598.925" width="30" height="15.4" rx="7" fill="#146879" stroke="none" stroke-width="1"/>
-<text x="62" y="610.7249999999999" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">17</text>
+<rect x="47" y="598.925" width="30" height="15.4" rx="7" fill="#ffffff" stroke="#146879" stroke-width="2"/>
+<text x="62" y="610.7249999999999" fill="#105660" font-size="12" font-weight="700" text-anchor="middle">17</text>
 <text x="102" y="610.925" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">AGND</text>
-<text x="236" y="610.925" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Analog ground</text>
-<text x="508" y="610.925" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Sensor return</text>
+<text x="236" y="610.925" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">0 V reference for analog inputs</text>
+<text x="508" y="610.925" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Sensor return for any analog input</text>
 <rect x="47" y="618.175" width="30" height="15.4" rx="7" fill="#146879" stroke="none" stroke-width="1"/>
 <text x="62" y="629.9749999999999" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">18</text>
 <text x="102" y="630.175" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">AIN5</text>
 <text x="236" y="630.175" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Analog input 5, 0–5 V</text>
 <text x="508" y="630.175" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">User-defined</text>
 <rect x="36" y="635.5" width="744" height="19.25" rx="0" fill="#f1f5f6" stroke="none" stroke-width="1"/>
-<rect x="47" y="637.425" width="30" height="15.4" rx="7" fill="#146879" stroke="none" stroke-width="1"/>
-<text x="62" y="649.2249999999999" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">19</text>
+<rect x="47" y="637.425" width="30" height="15.4" rx="7" fill="#ffffff" stroke="#146879" stroke-width="2"/>
+<text x="62" y="649.2249999999999" fill="#105660" font-size="12" font-weight="700" text-anchor="middle">19</text>
 <text x="102" y="649.425" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">AGND</text>
-<text x="236" y="649.425" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Analog ground</text>
-<text x="508" y="649.425" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Sensor return</text>
+<text x="236" y="649.425" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">0 V reference for analog inputs</text>
+<text x="508" y="649.425" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Sensor return for any analog input</text>
 <rect x="47" y="656.675" width="30" height="15.4" rx="7" fill="#3455a0" stroke="none" stroke-width="1"/>
 <text x="62" y="668.4749999999999" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">20</text>
 <text x="102" y="668.675" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">DIN3</text>
@@ -292,7 +294,8 @@
 <text x="102" y="957.425" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">RXD</text>
 <text x="236" y="957.425" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">RS-232 receive at inverter</text>
 <text x="508" y="957.425" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">PC DB9 pin 3 (TX)</text>
-<text x="36" y="983" fill="#142e3c" font-size="13" font-weight="700" text-anchor="start">+5 V supply limit is 80 mA total across all XDCR_PWR pins on J1 and J2. See the source comparison on p. 5.</text>
+<text x="36" y="981" fill="#105660" font-size="13" font-weight="700" text-anchor="start">Keep J1 AGND (2, 15, 17, 19) separate from chassis, 12 V battery negative and J1-22 (RS-232).</text>
+<text x="36" y="999" fill="#142e3c" font-size="13" font-weight="700" text-anchor="start">+5 V supply limit is 80 mA total across all XDCR_PWR pins on J1 and J2. See the source comparison on p. 5.</text>
 <polyline points="36,1009 780,1009" fill="none" stroke="#acbec4" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="36" y="1030" fill="#415965" font-size="11" font-weight="400" text-anchor="start">Pin assignments: Swindon 180-100-002.00, sheet 2, and PM hardware manual pp. 12–15. Plug orientation: Swindon sheet 1.</text>
+<text x="36" y="1030" fill="#415965" font-size="11" font-weight="400" text-anchor="start">Swindon sheets 1–2 (plug and pin assignments). PM hardware manual pp. 12–15 (pins), 48 (RS-232) and 51 (AGND).</text>
 </svg>
