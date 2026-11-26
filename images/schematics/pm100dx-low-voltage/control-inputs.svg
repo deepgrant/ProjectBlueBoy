@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="816" height="1056" viewBox="0 0 816 1056" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Pedals and control switches</title><desc id="desc">Two pedal potentiometers feed AIN1 and AIN3. Brake, forward, reverse and optional regen-disable each have their own switch to the common GND return.</desc>
+<rect x="0" y="0" width="816" height="1056" rx="0" fill="#ffffff" stroke="none" stroke-width="1"/>
+<rect x="36" y="28" width="5" height="14" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="52" y="39" fill="#415965" font-size="12" font-weight="700" text-anchor="start">BLUEBOY   /   PM100DX LOW-VOLTAGE WIRING</text>
+<text x="780" y="39" fill="#415965" font-size="13" font-weight="700" text-anchor="end">4 / 5</text>
+<text x="36" y="86" fill="#142e3c" font-size="35" font-weight="700" text-anchor="start">Pedals and control switches</text>
+<text x="37" y="112" fill="#415965" font-size="15" font-weight="400" text-anchor="start">Analog pedal signals and active-low digital inputs  /  PM100DX vehicle control</text>
+<polyline points="36,127 780,127" fill="none" stroke="#acbec4" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="36" y="166" fill="#142e3c" font-size="22" font-weight="700" text-anchor="start">Pedal potentiometers</text>
+<rect x="36" y="184" width="744" height="124" rx="4" fill="#f4f7f8" stroke="none" stroke-width="1"/>
+<text x="52" y="221" fill="#142e3c" font-size="18" font-weight="700" text-anchor="start">Accelerator</text>
+<polyline points="457,207 258,207 258,222" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="254" y="222" width="8" height="48" rx="1.7" fill="#ffffff" stroke="#142e3c" stroke-width="1"/>
+<polyline points="258,270 258,285 457,285" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="457,246 278,246" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="262,246 278,241 278,251" fill="#142e3c"/>
+<circle cx="457" cy="207" r="3" fill="#ffffff" stroke="#142e3c" stroke-width="1.7"/>
+<text x="473" y="212" fill="#146879" font-size="15" font-weight="700" text-anchor="start">J1-1   XDCR_PWR</text>
+<text x="641" y="212" fill="#415965" font-size="13" font-weight="400" text-anchor="start">+5 V supply</text>
+<circle cx="457" cy="246" r="3" fill="#ffffff" stroke="#142e3c" stroke-width="1.7"/>
+<text x="473" y="251" fill="#146879" font-size="15" font-weight="700" text-anchor="start">J1-13   AIN1</text>
+<text x="641" y="251" fill="#415965" font-size="13" font-weight="400" text-anchor="start">Pedal wiper</text>
+<circle cx="457" cy="285" r="3" fill="#ffffff" stroke="#142e3c" stroke-width="1.7"/>
+<text x="473" y="290" fill="#146879" font-size="15" font-weight="700" text-anchor="start">J1-2   AGND</text>
+<text x="641" y="290" fill="#415965" font-size="13" font-weight="400" text-anchor="start">Analog return</text>
+<rect x="36" y="316" width="744" height="124" rx="4" fill="#f4f7f8" stroke="none" stroke-width="1"/>
+<text x="52" y="353" fill="#142e3c" font-size="18" font-weight="700" text-anchor="start">Brake</text>
+<polyline points="457,339 258,339 258,354" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="254" y="354" width="8" height="48" rx="1.7" fill="#ffffff" stroke="#142e3c" stroke-width="1"/>
+<polyline points="258,402 258,417 457,417" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="457,378 278,378" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="262,378 278,373 278,383" fill="#142e3c"/>
+<circle cx="457" cy="339" r="3" fill="#ffffff" stroke="#142e3c" stroke-width="1.7"/>
+<text x="473" y="344" fill="#146879" font-size="15" font-weight="700" text-anchor="start">XDCR_PWR</text>
+<text x="641" y="344" fill="#415965" font-size="13" font-weight="400" text-anchor="start">+5 V supply*</text>
+<circle cx="457" cy="378" r="3" fill="#ffffff" stroke="#142e3c" stroke-width="1.7"/>
+<text x="473" y="383" fill="#146879" font-size="15" font-weight="700" text-anchor="start">J1-25   AIN3</text>
+<text x="641" y="383" fill="#415965" font-size="13" font-weight="400" text-anchor="start">Pedal wiper</text>
+<circle cx="457" cy="417" r="3" fill="#ffffff" stroke="#142e3c" stroke-width="1.7"/>
+<text x="473" y="422" fill="#146879" font-size="15" font-weight="700" text-anchor="start">AGND</text>
+<text x="641" y="422" fill="#415965" font-size="13" font-weight="400" text-anchor="start">Analog return*</text>
+<text x="36" y="463" fill="#415965" font-size="13" font-weight="400" text-anchor="start">* Swindon names the brake supply and return nets. Their individual cavity numbers are unspecified.</text>
+<text x="36" y="506" fill="#142e3c" font-size="22" font-weight="700" text-anchor="start">Switch inputs</text>
+<rect x="36" y="523" width="744" height="232" rx="4" fill="#f4f7f8" stroke="none" stroke-width="1"/>
+<polyline points="141,553 141,728" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="141,553 291,553" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="294" cy="553" r="3" fill="#ffffff" stroke="#142e3c" stroke-width="1.7"/>
+<circle cx="334" cy="553" r="3" fill="#ffffff" stroke="#142e3c" stroke-width="1.7"/>
+<polyline points="296,551 330,536" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="337,553 552,553" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="346" y="545" fill="#142e3c" font-size="14" font-weight="700" text-anchor="start">Brake</text>
+<rect x="552" y="541" width="158" height="25" rx="3" fill="#eef3f5" stroke="none" stroke-width="1"/>
+<text x="561" y="558" fill="#3455a0" font-size="14" font-weight="700" text-anchor="start">J1-20   DIN3</text>
+<polyline points="141,598 291,598" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="294" cy="598" r="3" fill="#ffffff" stroke="#142e3c" stroke-width="1.7"/>
+<circle cx="334" cy="598" r="3" fill="#ffffff" stroke="#142e3c" stroke-width="1.7"/>
+<polyline points="296,596 330,581" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="337,598 552,598" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="346" y="590" fill="#142e3c" font-size="14" font-weight="700" text-anchor="start">Forward</text>
+<rect x="552" y="586" width="158" height="25" rx="3" fill="#eef3f5" stroke="none" stroke-width="1"/>
+<text x="561" y="603" fill="#3455a0" font-size="14" font-weight="700" text-anchor="start">J1-30   DIN1</text>
+<circle cx="141" cy="598" r="3" fill="#142e3c" stroke="none" stroke-width="1"/>
+<polyline points="141,643 291,643" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="294" cy="643" r="3" fill="#ffffff" stroke="#142e3c" stroke-width="1.7"/>
+<circle cx="334" cy="643" r="3" fill="#ffffff" stroke="#142e3c" stroke-width="1.7"/>
+<polyline points="296,641 330,626" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="337,643 552,643" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="346" y="635" fill="#142e3c" font-size="14" font-weight="700" text-anchor="start">Reverse</text>
+<rect x="552" y="631" width="158" height="25" rx="3" fill="#eef3f5" stroke="none" stroke-width="1"/>
+<text x="561" y="648" fill="#3455a0" font-size="14" font-weight="700" text-anchor="start">J1-8   DIN2</text>
+<circle cx="141" cy="643" r="3" fill="#142e3c" stroke="none" stroke-width="1"/>
+<polyline points="141,688 291,688" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="294" cy="688" r="3" fill="#ffffff" stroke="#142e3c" stroke-width="1.7"/>
+<circle cx="334" cy="688" r="3" fill="#ffffff" stroke="#142e3c" stroke-width="1.7"/>
+<polyline points="296,686 330,671" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="337,688 552,688" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="346" y="680" fill="#142e3c" font-size="14" font-weight="700" text-anchor="start">Regen disable (optional)</text>
+<rect x="552" y="676" width="158" height="25" rx="3" fill="#eef3f5" stroke="none" stroke-width="1"/>
+<text x="561" y="693" fill="#3455a0" font-size="14" font-weight="700" text-anchor="start">J1-31   DIN4</text>
+<circle cx="141" cy="688" r="3" fill="#142e3c" stroke="none" stroke-width="1"/>
+<polyline points="130,728 152,728 141,739 130,728" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="169" y="735" fill="#415965" font-size="13" font-weight="700" text-anchor="start">GND · switch common</text>
+<text x="36" y="780" fill="#415965" font-size="13" font-weight="400" text-anchor="start">Closing a switch pulls its input low. Swindon labels the common GND without giving a cavity number.</text>
+<polyline points="36,802 780,802" fill="none" stroke="#acbec4" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="43" y="833" fill="#415965" font-size="12" font-weight="700" text-anchor="start">J1  /  WIRE-ENTRY SIDE</text>
+<rect x="157.0" y="849" width="50" height="12" rx="2" fill="#e1e8eb" stroke="#6d838e" stroke-width="1.5"/>
+<rect x="43" y="856" width="278" height="72.48" rx="8" fill="#f2f5f6" stroke="#6d838e" stroke-width="1.5"/>
+<circle cx="61" cy="872.0" r="9.196" fill="#146879" stroke="#146879" stroke-width="1"/>
+<text x="61" y="875.3" fill="#ffffff" font-size="9.57" font-weight="700" text-anchor="middle">1</text>
+<circle cx="83" cy="872.0" r="9.196" fill="#146879" stroke="#146879" stroke-width="1"/>
+<text x="83" y="875.3" fill="#ffffff" font-size="9.57" font-weight="700" text-anchor="middle">2</text>
+<circle cx="105" cy="872.0" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="105" y="875.3" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">3</text>
+<circle cx="127" cy="872.0" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="127" y="875.3" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">4</text>
+<circle cx="149" cy="872.0" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="149" y="875.3" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">5</text>
+<circle cx="171" cy="872.0" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="171" y="875.3" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">6</text>
+<circle cx="193" cy="872.0" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="193" y="875.3" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">7</text>
+<circle cx="215" cy="872.0" r="9.196" fill="#3455a0" stroke="#3455a0" stroke-width="1"/>
+<text x="215" y="875.3" fill="#ffffff" font-size="9.57" font-weight="700" text-anchor="middle">8</text>
+<circle cx="237" cy="872.0" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="237" y="875.3" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">9</text>
+<circle cx="259" cy="872.0" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="259" y="875.3" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">10</text>
+<circle cx="281" cy="872.0" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="281" y="875.3" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">11</text>
+<circle cx="303" cy="872.0" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="303" y="875.3" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">12</text>
+<circle cx="72.0" cy="892.24" r="9.196" fill="#146879" stroke="#146879" stroke-width="1"/>
+<text x="72.0" y="895.54" fill="#ffffff" font-size="9.57" font-weight="700" text-anchor="middle">13</text>
+<circle cx="94.0" cy="892.24" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="94.0" y="895.54" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">14</text>
+<circle cx="116.0" cy="892.24" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="116.0" y="895.54" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">15</text>
+<circle cx="138.0" cy="892.24" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="138.0" y="895.54" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">16</text>
+<circle cx="160.0" cy="892.24" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="160.0" y="895.54" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">17</text>
+<circle cx="182.0" cy="892.24" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="182.0" y="895.54" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">18</text>
+<circle cx="204.0" cy="892.24" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="204.0" y="895.54" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">19</text>
+<circle cx="226.0" cy="892.24" r="9.196" fill="#3455a0" stroke="#3455a0" stroke-width="1"/>
+<text x="226.0" y="895.54" fill="#ffffff" font-size="9.57" font-weight="700" text-anchor="middle">20</text>
+<circle cx="248.0" cy="892.24" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="248.0" y="895.54" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">21</text>
+<circle cx="270.0" cy="892.24" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="270.0" y="895.54" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">22</text>
+<circle cx="292.0" cy="892.24" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="292.0" y="895.54" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">23</text>
+<circle cx="61" cy="912.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="61" y="915.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">24</text>
+<circle cx="83" cy="912.48" r="9.196" fill="#146879" stroke="#146879" stroke-width="1"/>
+<text x="83" y="915.78" fill="#ffffff" font-size="9.57" font-weight="700" text-anchor="middle">25</text>
+<circle cx="105" cy="912.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="105" y="915.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">26</text>
+<circle cx="127" cy="912.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="127" y="915.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">27</text>
+<circle cx="149" cy="912.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="149" y="915.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">28</text>
+<circle cx="171" cy="912.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="171" y="915.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">29</text>
+<circle cx="193" cy="912.48" r="9.196" fill="#3455a0" stroke="#3455a0" stroke-width="1"/>
+<text x="193" y="915.78" fill="#ffffff" font-size="9.57" font-weight="700" text-anchor="middle">30</text>
+<circle cx="215" cy="912.48" r="9.196" fill="#3455a0" stroke="#3455a0" stroke-width="1"/>
+<text x="215" y="915.78" fill="#ffffff" font-size="9.57" font-weight="700" text-anchor="middle">31</text>
+<circle cx="237" cy="912.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="237" y="915.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">32</text>
+<circle cx="259" cy="912.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="259" y="915.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">33</text>
+<circle cx="281" cy="912.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="281" y="915.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">34</text>
+<circle cx="303" cy="912.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="303" y="915.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">35</text>
+<text x="388" y="860" fill="#142e3c" font-size="16" font-weight="700" text-anchor="start">Highlighted J1 cavities</text>
+<text x="388" y="890" fill="#142e3c" font-size="13" font-weight="700" text-anchor="start">1, 2, 13  Accelerator   ·   25  Brake wiper</text>
+<text x="388" y="916" fill="#142e3c" font-size="13" font-weight="700" text-anchor="start">8  Reverse   ·   20  Brake switch</text>
+<text x="388" y="942" fill="#142e3c" font-size="13" font-weight="700" text-anchor="start">30  Forward   ·   31  Regen disable</text>
+<polyline points="36,1009 780,1009" fill="none" stroke="#acbec4" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="36" y="1030" fill="#415965" font-size="11" font-weight="400" text-anchor="start">Swindon issue 00, sheet 2. Cascadia PM hardware manual p. 44 (controls) and pp. 50–51 (pedals and AGND).</text>
+</svg>

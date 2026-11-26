@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="816" height="1056" viewBox="0 0 816 1056" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Junction 2 · 23-way AMPSEAL</title><desc id="desc">Rear of J2 harness plug, latch up and cavity 1 at the upper left. The table lists all 23 cavities.</desc>
+<rect x="0" y="0" width="816" height="1056" rx="0" fill="#ffffff" stroke="none" stroke-width="1"/>
+<rect x="36" y="28" width="5" height="14" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="52" y="39" fill="#415965" font-size="12" font-weight="700" text-anchor="start">BLUEBOY   /   PM100DX LOW-VOLTAGE WIRING</text>
+<text x="780" y="39" fill="#415965" font-size="13" font-weight="700" text-anchor="end">2 / 5</text>
+<text x="36" y="86" fill="#142e3c" font-size="35" font-weight="700" text-anchor="start">Junction 2 · 23-way AMPSEAL</text>
+<text x="37" y="112" fill="#415965" font-size="15" font-weight="400" text-anchor="start">Motor feedback, 12 V power and relay outputs</text>
+<polyline points="36,127 780,127" fill="none" stroke="#acbec4" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="36" y="151" fill="#415965" font-size="12" font-weight="700" text-anchor="start">REAR OF HARNESS PLUG</text>
+<rect x="116.0" y="164" width="50" height="12" rx="2" fill="#e1e8eb" stroke="#6d838e" stroke-width="1.5"/>
+<rect x="39" y="171" width="204" height="76.16" rx="8" fill="#f2f5f6" stroke="#6d838e" stroke-width="1.5"/>
+<circle cx="57" cy="187.0" r="10.032" fill="#146879" stroke="#146879" stroke-width="1"/>
+<text x="57" y="190.6" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">1</text>
+<circle cx="81" cy="187.0" r="10.032" fill="#146879" stroke="#146879" stroke-width="1"/>
+<text x="81" y="190.6" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">2</text>
+<circle cx="105" cy="187.0" r="10.032" fill="#3455a0" stroke="#3455a0" stroke-width="1"/>
+<text x="105" y="190.6" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">3</text>
+<circle cx="129" cy="187.0" r="10.032" fill="#3455a0" stroke="#3455a0" stroke-width="1"/>
+<text x="129" y="190.6" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">4</text>
+<circle cx="153" cy="187.0" r="10.032" fill="#5d6970" stroke="#5d6970" stroke-width="1"/>
+<text x="153" y="190.6" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">5</text>
+<circle cx="177" cy="187.0" r="10.032" fill="#925118" stroke="#925118" stroke-width="1"/>
+<text x="177" y="190.6" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">6</text>
+<circle cx="201" cy="187.0" r="10.032" fill="#75476f" stroke="#75476f" stroke-width="1"/>
+<text x="201" y="190.6" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">7</text>
+<circle cx="225" cy="187.0" r="10.032" fill="#925118" stroke="#925118" stroke-width="1"/>
+<text x="225" y="190.6" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">8</text>
+<circle cx="69.0" cy="209.08" r="10.032" fill="#146879" stroke="#146879" stroke-width="1"/>
+<text x="69.0" y="212.68" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">9</text>
+<circle cx="93.0" cy="209.08" r="10.032" fill="#146879" stroke="#146879" stroke-width="1"/>
+<text x="93.0" y="212.68" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">10</text>
+<circle cx="117.0" cy="209.08" r="10.032" fill="#3455a0" stroke="#3455a0" stroke-width="1"/>
+<text x="117.0" y="212.68" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">11</text>
+<circle cx="141.0" cy="209.08" r="10.032" fill="#3455a0" stroke="#3455a0" stroke-width="1"/>
+<text x="141.0" y="212.68" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">12</text>
+<circle cx="165.0" cy="209.08" r="10.032" fill="#5d6970" stroke="#5d6970" stroke-width="1"/>
+<text x="165.0" y="212.68" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">13</text>
+<circle cx="189.0" cy="209.08" r="10.032" fill="#925118" stroke="#925118" stroke-width="1"/>
+<text x="189.0" y="212.68" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">14</text>
+<circle cx="213.0" cy="209.08" r="10.032" fill="#75476f" stroke="#75476f" stroke-width="1"/>
+<text x="213.0" y="212.68" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">15</text>
+<circle cx="57" cy="231.16" r="10.032" fill="#146879" stroke="#146879" stroke-width="1"/>
+<text x="57" y="234.76" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">16</text>
+<circle cx="81" cy="231.16" r="10.032" fill="#3455a0" stroke="#3455a0" stroke-width="1"/>
+<text x="81" y="234.76" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">17</text>
+<circle cx="105" cy="231.16" r="10.032" fill="#3455a0" stroke="#3455a0" stroke-width="1"/>
+<text x="105" y="234.76" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">18</text>
+<circle cx="129" cy="231.16" r="10.032" fill="#3455a0" stroke="#3455a0" stroke-width="1"/>
+<text x="129" y="234.76" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">19</text>
+<circle cx="153" cy="231.16" r="10.032" fill="#5d6970" stroke="#5d6970" stroke-width="1"/>
+<text x="153" y="234.76" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">20</text>
+<circle cx="177" cy="231.16" r="10.032" fill="#75476f" stroke="#75476f" stroke-width="1"/>
+<text x="177" y="234.76" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">21</text>
+<circle cx="201" cy="231.16" r="10.032" fill="#75476f" stroke="#75476f" stroke-width="1"/>
+<text x="201" y="234.76" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">22</text>
+<circle cx="225" cy="231.16" r="10.032" fill="#925118" stroke="#925118" stroke-width="1"/>
+<text x="225" y="234.76" fill="#ffffff" font-size="10.44" font-weight="700" text-anchor="middle">23</text>
+<text x="393" y="151" fill="#415965" font-size="12" font-weight="700" text-anchor="start">LATCH UP  ·  WIRE-ENTRY SIDE</text>
+<text x="393" y="173" fill="#142e3c" font-size="15" font-weight="700" text-anchor="start">TE plug 770680-1   /   Contact 770854-1</text>
+<circle cx="399" cy="197" r="5" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="411" y="201" fill="#142e3c" font-size="13" font-weight="400" text-anchor="start">Encoder</text>
+<circle cx="553" cy="197" r="5" fill="#3455a0" stroke="none" stroke-width="1"/>
+<text x="565" y="201" fill="#142e3c" font-size="13" font-weight="400" text-anchor="start">Resolver</text>
+<circle cx="399" cy="219" r="5" fill="#925118" stroke="none" stroke-width="1"/>
+<text x="411" y="223" fill="#142e3c" font-size="13" font-weight="400" text-anchor="start">12 V power</text>
+<circle cx="553" cy="219" r="5" fill="#75476f" stroke="none" stroke-width="1"/>
+<text x="565" y="223" fill="#142e3c" font-size="13" font-weight="400" text-anchor="start">Relay output</text>
+<circle cx="399" cy="241" r="5" fill="#5d6970" stroke="none" stroke-width="1"/>
+<text x="411" y="245" fill="#142e3c" font-size="13" font-weight="400" text-anchor="start">Reserved</text>
+<rect x="36" y="263" width="744" height="26" rx="2" fill="#142e3c" stroke="none" stroke-width="1"/>
+<text x="49" y="281" fill="#ffffff" font-size="12" font-weight="700" text-anchor="start">PIN</text>
+<text x="102" y="281" fill="#ffffff" font-size="12" font-weight="700" text-anchor="start">SIGNAL</text>
+<text x="236" y="281" fill="#ffffff" font-size="12" font-weight="700" text-anchor="start">ELECTRICAL FUNCTION</text>
+<text x="508" y="281" fill="#ffffff" font-size="12" font-weight="700" text-anchor="start">APPLICATION / CONNECTION</text>
+<rect x="36" y="289.0" width="744" height="26.5" rx="0" fill="#f1f5f6" stroke="none" stroke-width="1"/>
+<rect x="47" y="294.55" width="30" height="15.4" rx="7" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="62" y="306.35" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">1</text>
+<text x="102" y="306.55" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">XDCR_PWR</text>
+<text x="236" y="306.55" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">+5 V encoder supply</text>
+<text x="508" y="306.55" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Induction motor encoder</text>
+<rect x="47" y="321.05" width="30" height="15.4" rx="7" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="62" y="332.85" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">2</text>
+<text x="102" y="333.05" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">ENCZ</text>
+<text x="236" y="333.05" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Encoder channel Z, index pulse</text>
+<text x="508" y="333.05" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Induction motor encoder</text>
+<rect x="36" y="342.0" width="744" height="26.5" rx="0" fill="#f1f5f6" stroke="none" stroke-width="1"/>
+<rect x="47" y="347.55" width="30" height="15.4" rx="7" fill="#3455a0" stroke="none" stroke-width="1"/>
+<text x="62" y="359.35" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">3</text>
+<text x="102" y="359.55" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">GND</text>
+<text x="236" y="359.55" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Resolver excitation return</text>
+<text x="508" y="359.55" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Permanent-magnet motor resolver</text>
+<rect x="47" y="374.05" width="30" height="15.4" rx="7" fill="#3455a0" stroke="none" stroke-width="1"/>
+<text x="62" y="385.85" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">4</text>
+<text x="102" y="386.05" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">COS</text>
+<text x="236" y="386.05" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Resolver cosine input, positive</text>
+<text x="508" y="386.05" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Permanent-magnet motor resolver</text>
+<rect x="36" y="395.0" width="744" height="26.5" rx="0" fill="#f1f5f6" stroke="none" stroke-width="1"/>
+<rect x="47" y="400.55" width="30" height="15.4" rx="7" fill="#5d6970" stroke="none" stroke-width="1"/>
+<text x="62" y="412.35" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">5</text>
+<text x="102" y="412.55" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">RESERVED</text>
+<text x="236" y="412.55" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Reserved cavity</text>
+<text x="508" y="412.55" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Do not connect</text>
+<rect x="47" y="427.05" width="30" height="15.4" rx="7" fill="#925118" stroke="none" stroke-width="1"/>
+<text x="62" y="438.85" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">6</text>
+<text x="102" y="439.05" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">12V−</text>
+<text x="236" y="439.05" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Main supply return</text>
+<text x="508" y="439.05" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">12 V battery negative / chassis</text>
+<rect x="36" y="448.0" width="744" height="26.5" rx="0" fill="#f1f5f6" stroke="none" stroke-width="1"/>
+<rect x="47" y="453.55" width="30" height="15.4" rx="7" fill="#75476f" stroke="none" stroke-width="1"/>
+<text x="62" y="465.35" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">7</text>
+<text x="102" y="465.55" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">RLY2</text>
+<text x="236" y="465.55" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Relay driver 2, high side</text>
+<text x="508" y="465.55" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Main contactor drive</text>
+<rect x="47" y="480.05" width="30" height="15.4" rx="7" fill="#925118" stroke="none" stroke-width="1"/>
+<text x="62" y="491.85" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">8</text>
+<text x="102" y="492.05" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">12V+</text>
+<text x="236" y="492.05" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Switched 12 V supply (BATT+)</text>
+<text x="508" y="492.05" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Ignition-sourced supply</text>
+<rect x="36" y="501.0" width="744" height="26.5" rx="0" fill="#f1f5f6" stroke="none" stroke-width="1"/>
+<polyline points="36,501.0 780,501.0" fill="none" stroke="#91a6af" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="47" y="506.55" width="30" height="15.4" rx="7" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="62" y="518.3499999999999" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">9</text>
+<text x="102" y="518.55" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">ENCA</text>
+<text x="236" y="518.55" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Encoder channel A input</text>
+<text x="508" y="518.55" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Induction motor encoder</text>
+<rect x="47" y="533.05" width="30" height="15.4" rx="7" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="62" y="544.8499999999999" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">10</text>
+<text x="102" y="545.05" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">GND</text>
+<text x="236" y="545.05" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Encoder supply return</text>
+<text x="508" y="545.05" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Induction motor encoder</text>
+<rect x="36" y="554.0" width="744" height="26.5" rx="0" fill="#f1f5f6" stroke="none" stroke-width="1"/>
+<rect x="47" y="559.55" width="30" height="15.4" rx="7" fill="#3455a0" stroke="none" stroke-width="1"/>
+<text x="62" y="571.3499999999999" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">11</text>
+<text x="102" y="571.55" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">SIN</text>
+<text x="236" y="571.55" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Resolver sine input, positive</text>
+<text x="508" y="571.55" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Permanent-magnet motor resolver</text>
+<rect x="47" y="586.05" width="30" height="15.4" rx="7" fill="#3455a0" stroke="none" stroke-width="1"/>
+<text x="62" y="597.8499999999999" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">12</text>
+<text x="102" y="598.05" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">/COS</text>
+<text x="236" y="598.05" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Resolver cosine input, negative</text>
+<text x="508" y="598.05" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Permanent-magnet motor resolver</text>
+<rect x="36" y="607.0" width="744" height="26.5" rx="0" fill="#f1f5f6" stroke="none" stroke-width="1"/>
+<rect x="47" y="612.55" width="30" height="15.4" rx="7" fill="#5d6970" stroke="none" stroke-width="1"/>
+<text x="62" y="624.3499999999999" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">13</text>
+<text x="102" y="624.55" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">RESERVED</text>
+<text x="236" y="624.55" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Reserved cavity</text>
+<text x="508" y="624.55" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Do not connect</text>
+<rect x="47" y="639.05" width="30" height="15.4" rx="7" fill="#925118" stroke="none" stroke-width="1"/>
+<text x="62" y="650.8499999999999" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">14</text>
+<text x="102" y="651.05" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">12V−</text>
+<text x="236" y="651.05" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Main supply return</text>
+<text x="508" y="651.05" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">12 V battery negative / chassis</text>
+<rect x="36" y="660.0" width="744" height="26.5" rx="0" fill="#f1f5f6" stroke="none" stroke-width="1"/>
+<rect x="47" y="665.55" width="30" height="15.4" rx="7" fill="#75476f" stroke="none" stroke-width="1"/>
+<text x="62" y="677.3499999999999" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">15</text>
+<text x="102" y="677.55" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">RLY3</text>
+<text x="236" y="677.55" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Relay driver 3, low side</text>
+<text x="508" y="677.55" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">OK indicator / 12 V power-hold relay</text>
+<polyline points="36,686.5 780,686.5" fill="none" stroke="#91a6af" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="47" y="692.05" width="30" height="15.4" rx="7" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="62" y="703.8499999999999" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">16</text>
+<text x="102" y="704.05" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">ENCB</text>
+<text x="236" y="704.05" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Encoder channel B input</text>
+<text x="508" y="704.05" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Induction motor encoder</text>
+<rect x="36" y="713.0" width="744" height="26.5" rx="0" fill="#f1f5f6" stroke="none" stroke-width="1"/>
+<rect x="47" y="718.55" width="30" height="15.4" rx="7" fill="#3455a0" stroke="none" stroke-width="1"/>
+<text x="62" y="730.3499999999999" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">17</text>
+<text x="102" y="730.55" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">EXC</text>
+<text x="236" y="730.55" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Resolver excitation output</text>
+<text x="508" y="730.55" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Permanent-magnet motor resolver</text>
+<rect x="47" y="745.05" width="30" height="15.4" rx="7" fill="#3455a0" stroke="none" stroke-width="1"/>
+<text x="62" y="756.8499999999999" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">18</text>
+<text x="102" y="757.05" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">/SIN</text>
+<text x="236" y="757.05" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Resolver sine input, negative</text>
+<text x="508" y="757.05" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Permanent-magnet motor resolver</text>
+<rect x="36" y="766.0" width="744" height="26.5" rx="0" fill="#f1f5f6" stroke="none" stroke-width="1"/>
+<rect x="47" y="771.55" width="30" height="15.4" rx="7" fill="#3455a0" stroke="none" stroke-width="1"/>
+<text x="62" y="783.3499999999999" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">19</text>
+<text x="102" y="783.55" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">GND</text>
+<text x="236" y="783.55" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Resolver cable shield termination</text>
+<text x="508" y="783.55" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Permanent-magnet motor resolver</text>
+<rect x="47" y="798.05" width="30" height="15.4" rx="7" fill="#5d6970" stroke="none" stroke-width="1"/>
+<text x="62" y="809.8499999999999" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">20</text>
+<text x="102" y="810.05" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">RESERVED</text>
+<text x="236" y="810.05" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Reserved cavity</text>
+<text x="508" y="810.05" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Do not connect</text>
+<rect x="36" y="819.0" width="744" height="26.5" rx="0" fill="#f1f5f6" stroke="none" stroke-width="1"/>
+<rect x="47" y="824.55" width="30" height="15.4" rx="7" fill="#75476f" stroke="none" stroke-width="1"/>
+<text x="62" y="836.3499999999999" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">21</text>
+<text x="102" y="836.55" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">RLY1</text>
+<text x="236" y="836.55" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Relay driver 1, high side</text>
+<text x="508" y="836.55" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Precharge contactor drive</text>
+<rect x="47" y="851.05" width="30" height="15.4" rx="7" fill="#75476f" stroke="none" stroke-width="1"/>
+<text x="62" y="862.8499999999999" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">22</text>
+<text x="102" y="863.05" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">RLY4</text>
+<text x="236" y="863.05" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Relay driver 4, low side</text>
+<text x="508" y="863.05" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Fault indicator drive</text>
+<rect x="36" y="872.0" width="744" height="26.5" rx="0" fill="#f1f5f6" stroke="none" stroke-width="1"/>
+<rect x="47" y="877.55" width="30" height="15.4" rx="7" fill="#925118" stroke="none" stroke-width="1"/>
+<text x="62" y="889.3499999999999" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">23</text>
+<text x="102" y="889.55" fill="#142e3c" font-size="13.1" font-weight="700" text-anchor="start">12V+</text>
+<text x="236" y="889.55" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Switched 12 V supply (BATT+)</text>
+<text x="508" y="889.55" fill="#142e3c" font-size="13.1" font-weight="400" text-anchor="start">Ignition-sourced supply</text>
+<rect x="36" y="927" width="744" height="65" rx="4" fill="#eff4f5" stroke="none" stroke-width="1"/>
+<rect x="36" y="927" width="3" height="65" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="50" y="946" fill="#142e3c" font-size="13" font-weight="700" text-anchor="start">Sensor power and returns</text>
+<text x="50" y="965" fill="#415965" font-size="13" font-weight="400" text-anchor="start">J2-1 shares the 80 mA budget with the J1 sensor supplies. Use the return specified for each sensor.</text>
+<text x="50" y="983" fill="#415965" font-size="13" font-weight="400" text-anchor="start">J2-6 and J2-14 are the 12 V power returns. J2-19 terminates the resolver cable shield.</text>
+<polyline points="36,1009 780,1009" fill="none" stroke="#acbec4" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="36" y="1030" fill="#415965" font-size="11" font-weight="400" text-anchor="start">Pin assignments: Swindon 180-100-002.00, sheet 2, and PM hardware manual pp. 12–15. Plug orientation: Swindon sheet 1.</text>
+</svg>

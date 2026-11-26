@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="816" height="1056" viewBox="0 0 816 1056" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Ignition and start</title><desc id="desc">The ignition sense input is upstream of the diode. The hold contact feeds both BATT+ pins downstream; the coil and the OK indicator share RLY3.</desc>
+<rect x="0" y="0" width="816" height="1056" rx="0" fill="#ffffff" stroke="none" stroke-width="1"/>
+<rect x="36" y="28" width="5" height="14" rx="0" fill="#146879" stroke="none" stroke-width="1"/>
+<text x="52" y="39" fill="#415965" font-size="12" font-weight="700" text-anchor="start">BLUEBOY   /   PM100DX LOW-VOLTAGE WIRING</text>
+<text x="780" y="39" fill="#415965" font-size="13" font-weight="700" text-anchor="end">3 / 5</text>
+<text x="36" y="86" fill="#142e3c" font-size="35" font-weight="700" text-anchor="start">Ignition and start</text>
+<text x="37" y="112" fill="#415965" font-size="15" font-weight="400" text-anchor="start">Optional key-switch circuit  /  PM100DX vehicle state machine (VSM)</text>
+<polyline points="36,127 780,127" fill="none" stroke="#acbec4" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="36" y="164" fill="#142e3c" font-size="22" font-weight="700" text-anchor="start">Ignition switch</text>
+<rect x="36" y="180" width="744" height="218" rx="5" fill="#f7f9fa" stroke="none" stroke-width="1"/>
+<rect x="192" y="195" width="139" height="178" rx="4" fill="#ffffff" stroke="#a3b3bb" stroke-width="1.2"/>
+<text x="203" y="215" fill="#415965" font-size="11" font-weight="700" text-anchor="start">KEY SWITCH</text>
+<text x="57" y="254" fill="#142e3c" font-size="14" font-weight="700" text-anchor="start">Battery +12 V</text>
+<polyline points="57,269 89,269" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="89" y="264" width="30" height="10" rx="1.6" fill="#ffffff" stroke="#142e3c" stroke-width="1"/>
+<polyline points="85,269 124,269" fill="none" stroke="#142e3c" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="119,269 151,269" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="89" y="293" fill="#415965" font-size="12" font-weight="400" text-anchor="start">Fuse</text>
+<polyline points="151,269 211,269" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="213" cy="269" r="3" fill="#ffffff" stroke="#142e3c" stroke-width="1.7"/>
+<circle cx="293" cy="236" r="3" fill="#ffffff" stroke="#142e3c" stroke-width="1.7"/>
+<text x="301" y="240" fill="#415965" font-size="10" font-weight="700" text-anchor="start">OFF</text>
+<circle cx="293" cy="255" r="3" fill="#ffffff" stroke="#142e3c" stroke-width="1.7"/>
+<text x="301" y="259" fill="#415965" font-size="10" font-weight="700" text-anchor="start">ACC</text>
+<circle cx="293" cy="286" r="3" fill="#ffffff" stroke="#142e3c" stroke-width="1.7"/>
+<text x="282" y="282" fill="#415965" font-size="11" font-weight="700" text-anchor="end">IGN</text>
+<circle cx="293" cy="336" r="3" fill="#ffffff" stroke="#142e3c" stroke-width="1.7"/>
+<text x="282" y="332" fill="#415965" font-size="11" font-weight="700" text-anchor="end">START</text>
+<polyline points="215,268 288,238" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="296,286 445,286" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="374,286 374,237 594,237" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="374" cy="286" r="3" fill="#142e3c" stroke="none" stroke-width="1"/>
+<rect x="594" y="225" width="158" height="25" rx="3" fill="#eef3f5" stroke="none" stroke-width="1"/>
+<text x="603" y="242" fill="#3455a0" font-size="14" font-weight="700" text-anchor="start">J1-9   DIN5</text>
+<polygon points="447,278 447,294 462,286" fill="#142e3c"/>
+<polyline points="463,277 463,295" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="464,286 594,286" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="557,286 557,317 594,317" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="557" cy="286" r="3" fill="#142e3c" stroke="none" stroke-width="1"/>
+<text x="455" y="266" fill="#415965" font-size="12" font-weight="700" text-anchor="middle">Diode ≥ 3 A</text>
+<rect x="594" y="274" width="158" height="25" rx="3" fill="#eef3f5" stroke="none" stroke-width="1"/>
+<text x="603" y="291" fill="#925118" font-size="14" font-weight="700" text-anchor="start">J2-8   BATT+</text>
+<rect x="594" y="305" width="158" height="25" rx="3" fill="#eef3f5" stroke="none" stroke-width="1"/>
+<text x="603" y="322" fill="#925118" font-size="14" font-weight="700" text-anchor="start">J2-23   BATT+</text>
+<polyline points="296,336 360,336 360,359 594,359" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="594" y="347" width="158" height="25" rx="3" fill="#eef3f5" stroke="none" stroke-width="1"/>
+<text x="603" y="364" fill="#3455a0" font-size="14" font-weight="700" text-anchor="start">J1-21   DIN6</text>
+<text x="36" y="434" fill="#142e3c" font-size="22" font-weight="700" text-anchor="start">Power-hold relay and OK indicator</text>
+<rect x="36" y="451" width="744" height="225" rx="5" fill="#f7f9fa" stroke="none" stroke-width="1"/>
+<text x="57" y="479" fill="#142e3c" font-size="14" font-weight="700" text-anchor="start">From the same fuse</text>
+<polyline points="58,501 205,501 205,628" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="205" cy="501" r="3" fill="#142e3c" stroke="none" stroke-width="1"/>
+<circle cx="205" cy="563" r="3" fill="#142e3c" stroke="none" stroke-width="1"/>
+<polyline points="205,501 356,501" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="359" cy="501" r="3" fill="#ffffff" stroke="#142e3c" stroke-width="1.7"/>
+<circle cx="399" cy="501" r="3" fill="#ffffff" stroke="#142e3c" stroke-width="1.7"/>
+<polyline points="361,499 395,484" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="402,501 594,501" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="377" y="477" fill="#415965" font-size="13" font-weight="700" text-anchor="middle">K1 · normally open</text>
+<rect x="594" y="489" width="158" height="25" rx="3" fill="#eef3f5" stroke="none" stroke-width="1"/>
+<text x="603" y="506" fill="#925118" font-size="14" font-weight="700" text-anchor="start">J2-8 + J2-23</text>
+<text x="603" y="532" fill="#415965" font-size="12" font-weight="400" text-anchor="start">BATT+ after diode</text>
+<polyline points="205,563 337,563" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="337" y="551" width="86" height="24" rx="1.8" fill="#ffffff" stroke="#142e3c" stroke-width="1"/>
+<text x="380" y="568" fill="#142e3c" font-size="13" font-weight="700" text-anchor="middle">K1 coil</text>
+<polyline points="423,563 516,563 516,628" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="516,584 594,584" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="516" cy="584" r="3" fill="#142e3c" stroke="none" stroke-width="1"/>
+<rect x="594" y="572" width="158" height="25" rx="3" fill="#eef3f5" stroke="none" stroke-width="1"/>
+<text x="603" y="589" fill="#75476f" font-size="14" font-weight="700" text-anchor="start">J2-15   RLY3</text>
+<polyline points="205,628 326,628" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="326,628 329,628 333,622 339,634 345,622 351,634 357,622 361,628 364,628" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="364,628 405,628" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="407,620 407,636 422,628" fill="#142e3c"/>
+<polyline points="423,619 423,637" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="408,617 414,608" fill="none" stroke="#142e3c" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="414,608 410,610 414,613" fill="#142e3c"/>
+<polyline points="415,617 421,608" fill="none" stroke="#142e3c" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="421,608 417,610 421,613" fill="#142e3c"/>
+<polyline points="424,628 516,628" fill="none" stroke="#142e3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="380" y="656" fill="#415965" font-size="13" font-weight="400" text-anchor="middle">OK LED with series resistor</text>
+<text x="57" y="703" fill="#142e3c" font-size="15" font-weight="700" text-anchor="start">Battery negative returns through J2-6 and J2-14.</text>
+<text x="57" y="727" fill="#415965" font-size="14" font-weight="400" text-anchor="start">IGN initially powers both BATT+ pins through the diode. RLY3 then energizes K1.</text>
+<text x="57" y="749" fill="#415965" font-size="14" font-weight="400" text-anchor="start">When DIN5 drops, the inverter completes shutdown before it releases K1.</text>
+<polyline points="36,772 780,772" fill="none" stroke="#acbec4" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="45" y="800" fill="#415965" font-size="12" font-weight="700" text-anchor="start">J1  /  WIRE-ENTRY SIDE</text>
+<rect x="159.0" y="816" width="50" height="12" rx="2" fill="#e1e8eb" stroke="#6d838e" stroke-width="1.5"/>
+<rect x="45" y="823" width="278" height="72.48" rx="8" fill="#f2f5f6" stroke="#6d838e" stroke-width="1.5"/>
+<circle cx="63" cy="839.0" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="63" y="842.3" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">1</text>
+<circle cx="85" cy="839.0" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="85" y="842.3" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">2</text>
+<circle cx="107" cy="839.0" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="107" y="842.3" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">3</text>
+<circle cx="129" cy="839.0" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="129" y="842.3" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">4</text>
+<circle cx="151" cy="839.0" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="151" y="842.3" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">5</text>
+<circle cx="173" cy="839.0" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="173" y="842.3" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">6</text>
+<circle cx="195" cy="839.0" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="195" y="842.3" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">7</text>
+<circle cx="217" cy="839.0" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="217" y="842.3" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">8</text>
+<circle cx="239" cy="839.0" r="9.196" fill="#3455a0" stroke="#3455a0" stroke-width="1"/>
+<text x="239" y="842.3" fill="#ffffff" font-size="9.57" font-weight="700" text-anchor="middle">9</text>
+<circle cx="261" cy="839.0" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="261" y="842.3" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">10</text>
+<circle cx="283" cy="839.0" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="283" y="842.3" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">11</text>
+<circle cx="305" cy="839.0" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="305" y="842.3" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">12</text>
+<circle cx="74.0" cy="859.24" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="74.0" y="862.54" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">13</text>
+<circle cx="96.0" cy="859.24" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="96.0" y="862.54" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">14</text>
+<circle cx="118.0" cy="859.24" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="118.0" y="862.54" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">15</text>
+<circle cx="140.0" cy="859.24" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="140.0" y="862.54" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">16</text>
+<circle cx="162.0" cy="859.24" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="162.0" y="862.54" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">17</text>
+<circle cx="184.0" cy="859.24" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="184.0" y="862.54" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">18</text>
+<circle cx="206.0" cy="859.24" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="206.0" y="862.54" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">19</text>
+<circle cx="228.0" cy="859.24" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="228.0" y="862.54" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">20</text>
+<circle cx="250.0" cy="859.24" r="9.196" fill="#3455a0" stroke="#3455a0" stroke-width="1"/>
+<text x="250.0" y="862.54" fill="#ffffff" font-size="9.57" font-weight="700" text-anchor="middle">21</text>
+<circle cx="272.0" cy="859.24" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="272.0" y="862.54" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">22</text>
+<circle cx="294.0" cy="859.24" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="294.0" y="862.54" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">23</text>
+<circle cx="63" cy="879.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="63" y="882.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">24</text>
+<circle cx="85" cy="879.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="85" y="882.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">25</text>
+<circle cx="107" cy="879.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="107" y="882.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">26</text>
+<circle cx="129" cy="879.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="129" y="882.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">27</text>
+<circle cx="151" cy="879.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="151" y="882.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">28</text>
+<circle cx="173" cy="879.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="173" y="882.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">29</text>
+<circle cx="195" cy="879.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="195" y="882.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">30</text>
+<circle cx="217" cy="879.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="217" y="882.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">31</text>
+<circle cx="239" cy="879.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="239" y="882.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">32</text>
+<circle cx="261" cy="879.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="261" y="882.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">33</text>
+<circle cx="283" cy="879.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="283" y="882.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">34</text>
+<circle cx="305" cy="879.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="305" y="882.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">35</text>
+<text x="416" y="800" fill="#415965" font-size="12" font-weight="700" text-anchor="start">J2  /  WIRE-ENTRY SIDE</text>
+<rect x="486.0" y="816" width="50" height="12" rx="2" fill="#e1e8eb" stroke="#6d838e" stroke-width="1.5"/>
+<rect x="416" y="823" width="190" height="72.48" rx="8" fill="#f2f5f6" stroke="#6d838e" stroke-width="1.5"/>
+<circle cx="434" cy="839.0" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="434" y="842.3" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">1</text>
+<circle cx="456" cy="839.0" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="456" y="842.3" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">2</text>
+<circle cx="478" cy="839.0" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="478" y="842.3" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">3</text>
+<circle cx="500" cy="839.0" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="500" y="842.3" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">4</text>
+<circle cx="522" cy="839.0" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="522" y="842.3" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">5</text>
+<circle cx="544" cy="839.0" r="9.196" fill="#925118" stroke="#925118" stroke-width="1"/>
+<text x="544" y="842.3" fill="#ffffff" font-size="9.57" font-weight="700" text-anchor="middle">6</text>
+<circle cx="566" cy="839.0" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="566" y="842.3" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">7</text>
+<circle cx="588" cy="839.0" r="9.196" fill="#925118" stroke="#925118" stroke-width="1"/>
+<text x="588" y="842.3" fill="#ffffff" font-size="9.57" font-weight="700" text-anchor="middle">8</text>
+<circle cx="445.0" cy="859.24" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="445.0" y="862.54" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">9</text>
+<circle cx="467.0" cy="859.24" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="467.0" y="862.54" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">10</text>
+<circle cx="489.0" cy="859.24" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="489.0" y="862.54" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">11</text>
+<circle cx="511.0" cy="859.24" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="511.0" y="862.54" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">12</text>
+<circle cx="533.0" cy="859.24" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="533.0" y="862.54" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">13</text>
+<circle cx="555.0" cy="859.24" r="9.196" fill="#925118" stroke="#925118" stroke-width="1"/>
+<text x="555.0" y="862.54" fill="#ffffff" font-size="9.57" font-weight="700" text-anchor="middle">14</text>
+<circle cx="577.0" cy="859.24" r="9.196" fill="#75476f" stroke="#75476f" stroke-width="1"/>
+<text x="577.0" y="862.54" fill="#ffffff" font-size="9.57" font-weight="700" text-anchor="middle">15</text>
+<circle cx="434" cy="879.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="434" y="882.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">16</text>
+<circle cx="456" cy="879.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="456" y="882.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">17</text>
+<circle cx="478" cy="879.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="478" y="882.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">18</text>
+<circle cx="500" cy="879.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="500" y="882.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">19</text>
+<circle cx="522" cy="879.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="522" y="882.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">20</text>
+<circle cx="544" cy="879.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="544" y="882.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">21</text>
+<circle cx="566" cy="879.48" r="9.196" fill="#ffffff" stroke="#a5b4bb" stroke-width="1"/>
+<text x="566" y="882.78" fill="#627680" font-size="9.57" font-weight="700" text-anchor="middle">22</text>
+<circle cx="588" cy="879.48" r="9.196" fill="#925118" stroke="#925118" stroke-width="1"/>
+<text x="588" y="882.78" fill="#ffffff" font-size="9.57" font-weight="700" text-anchor="middle">23</text>
+<text x="45" y="932" fill="#142e3c" font-size="13" font-weight="700" text-anchor="start">9  Ignition sense   ·   21  Start request</text>
+<text x="416" y="932" fill="#142e3c" font-size="13" font-weight="700" text-anchor="start">8, 23  BATT+   ·   15  Relay drive</text>
+<text x="416" y="954" fill="#142e3c" font-size="13" font-weight="700" text-anchor="start">6, 14  Battery return</text>
+<polyline points="36,1009 780,1009" fill="none" stroke="#acbec4" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="36" y="1030" fill="#415965" font-size="11" font-weight="400" text-anchor="start">Swindon issue 00, sheet 2. Cascadia PM hardware manual pp. 41–42 and software manual §9.3.2 (key-switch mode 1).</text>
+</svg>

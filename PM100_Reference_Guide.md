@@ -161,6 +161,19 @@ On Swindon sheet 1, the **rear (wire-entry) view** has the latch at the top and 
 
 The RS-232 assignments (12, 35, 22) and Program Enable (7) are common to both. [Swindon sheet 2](references/Ref3_PM100DX_Inverter_Drawing_180-100-002.00.png) · [PM hardware manual, pp. 12–14 and 48](references/legacy/PM_RM_Hardware_User_Manual_Rev3.8.pdf)
 
+**Gen 3 J1 pin map.** Read the plug from the wire-entry side with the latch up. The numbered circles match the pin table. The printable set also covers J2 and the two circuits on Swindon sheet 2. [Five-page wiring reference (PDF)](images/schematics/pm100dx-low-voltage/pm100dx-low-voltage.pdf) · [Ignition and start](images/schematics/pm100dx-low-voltage/ignition-start.png) · [Pedals and switches](images/schematics/pm100dx-low-voltage/control-inputs.png) · [Source documents by page](images/schematics/pm100dx-low-voltage/references.png)
+
+[![Gen 3 J1 wire-entry view with each of the 35 numbered cavities keyed to its signal and application](images/schematics/pm100dx-low-voltage/junction-1.png)](images/schematics/pm100dx-low-voltage/junction-1.svg)
+
+<details>
+<summary>View the original Swindon low-voltage drawing (issue 00, sheet 2 of 3)</summary>
+
+[![Project photograph of Swindon drawing 180-100-002.00 showing the two pin tables, ignition circuit and control inputs](references/Ref3_PM100DX_Inverter_Drawing_180-100-002.00.png)](references/Ref3_PM100DX_Inverter_Drawing_180-100-002.00.png)
+
+Swindon prints **0.8 A** beside the +5 V supplies. Cascadia specifies **80 mA total** shared by J1-1, J1-14, J1-26, J1-28 and J2-1. The redraw uses Cascadia’s limit. [PM hardware manual, p. 51](references/legacy/PM_RM_Hardware_User_Manual_Rev3.8.pdf#page=51)
+
+</details>
+
 ### 3.2 Pin Assignments by Function Group
 
 ```
@@ -172,7 +185,7 @@ The RS-232 assignments (12, 35, 22) and Program Enable (7) are common to both. [
 │  J1-14  XDCR_PWR  +5V @ 80mA max   Spare transducer power                    │
 │  J1-26  XDCR_PWR  +5V @ 80mA max   Spare transducer power                    │
 │  J1-28  XDCR_PWR  +5V @ 80mA max   Spare transducer power                    │
-│  ⚠ Total XDCR_PWR current across ALL four pins combined: 80 mA max           │
+│  ⚠ All four J1 XDCR_PWR pins and J2-1 share one 80 mA supply.                │
 │                                                                              │
 │  ── ANALOG GROUND ────────────────────────────────────────────────────────   │
 │  J1-2   AGND      Analog GND for accelerator pedal                           │
@@ -283,6 +296,8 @@ J2 carries: 12V logic power, motor position feedback (resolver or encoder), and 
 ### 4.1 Physical Layout
 
 J2 has 8, 7 and 8 cavities in its three rows. In the **rear (wire-entry) view**, with the latch at the top, cavity 1 is at upper left and cavity 23 at lower right. Match the molded numbers to the face you are viewing. [Swindon sheet 1, J2 front and rear views](references/Ref3_PM100DX_Inverter_Drawing_180-100-002.01.pdf)
+
+[![J2 wire-entry view and 23-pin table showing encoder, resolver, relay, 12 V and reserved cavities](images/schematics/pm100dx-low-voltage/junction-2.png)](images/schematics/pm100dx-low-voltage/junction-2.svg)
 
 ### 4.2 Pin Assignments by Function Group
 
@@ -605,6 +620,10 @@ Use these settings for passive serial data capture in a terminal. RMS GUI 1.4.8 
 ### 6.2 Wiring: J1 to PC DB9 (or USB-to-Serial Adapter)
 
 Use a USB-to-RS-232 adapter with RS-232 voltage levels. Run DB9 pin 5 to J1-22. **Keep J1-22 and J1-7 separate from the vehicle’s 12 V system ground.** The PM100/150 wiring diagram shows the programming switch between J1-7 and J1-22. Leave it open at normal power-up. [PM hardware manual, pp. 47–48](references/legacy/PM_RM_Hardware_User_Manual_Rev3.8.pdf)
+
+![PM100DX RS-232 service wiring. J1-12 transmits to DB9 pin 2, J1-35 receives from DB9 pin 3, and J1-22 connects to DB9 pin 5. The switch between J1-7 and J1-22 is open for RMS GUI.](images/schematics/pm100dx-rs232-wiring.png)
+
+The drawing shows the wire-entry side of the J1 plug and the mating face of the adapter’s male DB9. The socket layout below shows the wire side of the mating female connector. [Scalable drawing (SVG)](images/schematics/pm100dx-rs232-wiring.svg)
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────────┐
@@ -1040,7 +1059,7 @@ through power cycles.
 | **STB**                          | Switch-To-Battery — a digital input type where the switch connects to battery positive (12V). Input is active when 12V is applied. See DIN5, DIN6.                                  |
 | **STG**                          | Switch-To-Ground — a digital input type where the switch connects to ground (0V). Input is active when grounded. Most common type for EV control inputs.                            |
 | **Torque**                       | Rotational force, measured in Newton-meters (Nm). In the PM100 CAN protocol, torque values are scaled as Nm × 10 (integer).                                                         |
-| **XDCR_PWR**                     | Transducer Power — the PM100's regulated +5V output for powering external sensors. Maximum 80 mA total across all four XDCR_PWR pins on J1.                                         |
+| **XDCR_PWR**                     | Transducer Power — the PM100's regulated +5 V output for external sensors. J1-1, J1-14, J1-26, J1-28 and J2-1 share an 80 mA total limit. |
 | **VSM**                          | Vehicle State Machine — firmware logic in the PM100 that manages power-on sequencing, pre-charge, enable logic, and fault handling.                                                 |
 
 

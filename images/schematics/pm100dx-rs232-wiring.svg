@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="638" viewBox="0 0 1000 638" role="img" aria-labelledby="title desc">
+  <title id="title">PM100DX RS-232 service wiring</title>
+  <desc id="desc">J1 pin 12 transmits to PC DB9 pin 2. PC DB9 pin 3 transmits to J1 pin 35. J1 pin 22 connects to DB9 pin 5, the RS-232 signal reference. The optional program switch between J1 pins 7 and 22 is drawn open. Keep both pins separate from 12 volt system ground. Locator views show the rear of the J1 harness plug and the mating face of a standard male PC adapter.</desc>
+  <style>
+    text { font-family: Helvetica, Arial, sans-serif; fill: #142e3c; }
+    .heading { font-size: 36px; font-weight: 700; }
+    .unit { font-size: 22px; font-weight: 700; }
+    .label { font-size: 19px; }
+    .sm { font-size: 16px; fill: #3e5260; }
+    .source { font-size: 14px; fill: #4c5e69; }
+    .pin { font-size: 19px; font-weight: 700; font-family: Menlo, Consolas, monospace; }
+    .number { font: bold 12px Menlo, Consolas, monospace; text-anchor: middle; }
+    .wire { fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .outline { fill: #f5f8f9; stroke: #647984; stroke-width: 1.6; }
+    .contact { fill: #fff; stroke: #96a6ad; stroke-width: 1.25; }
+  </style>
+  <rect width="1000" height="638" fill="#fff"/>
+  <text class="heading" x="38" y="51">PM100DX RS-232 service wiring</text>
+  <text class="sm" x="39" y="82">BlueBoy  /  RMS GUI connection  /  Normal operating mode</text>
+  <path d="M38 101H962" stroke="#a8b7bf"/>
+  <text class="unit" x="39" y="138">Inverter · J1</text>
+  <text class="sm" x="39" y="161">AMPSEAL plug · wire-entry side, latch up</text>
+  <text class="unit" x="651" y="138">PC · USB-to-RS-232 adapter</text>
+  <text class="sm" x="651" y="161">DB9 male · mating face, wide row up</text>
+  <!-- Pin locators are separate from the electrical schematic below. -->
+  <g aria-label="J1 rear view">
+    <rect class="outline" x="39" y="184" width="304" height="94" rx="15"/>
+    <path d="M167 183v-5q0-3 3-3h43q3 0 3 3v5" fill="none" stroke="#647984" stroke-width="2"/>
+    <g><circle cx="59" cy="207" r="8.6" class="contact"/><text class="number" style="fill:#4c5e69" x="59" y="211">1</text></g>
+    <g><circle cx="83" cy="207" r="8.6" class="contact"/></g>
+    <g><circle cx="107" cy="207" r="8.6" class="contact"/></g>
+    <g><circle cx="131" cy="207" r="8.6" class="contact"/></g>
+    <g><circle cx="155" cy="207" r="8.6" class="contact"/></g>
+    <g><circle cx="179" cy="207" r="8.6" class="contact"/></g>
+    <g><circle cx="203" cy="207" r="10" fill="#9d4c16"/><text class="number" style="fill:#fff" x="203" y="211">7</text></g>
+    <g><circle cx="227" cy="207" r="8.6" class="contact"/></g>
+    <g><circle cx="251" cy="207" r="8.6" class="contact"/></g>
+    <g><circle cx="275" cy="207" r="8.6" class="contact"/></g>
+    <g><circle cx="299" cy="207" r="8.6" class="contact"/></g>
+    <g><circle cx="323" cy="207" r="10" fill="#176574"/><text class="number" style="fill:#fff" x="323" y="211">12</text></g>
+    <g><circle cx="71" cy="231" r="8.6" class="contact"/></g>
+    <g><circle cx="95" cy="231" r="8.6" class="contact"/></g>
+    <g><circle cx="119" cy="231" r="8.6" class="contact"/></g>
+    <g><circle cx="143" cy="231" r="8.6" class="contact"/></g>
+    <g><circle cx="167" cy="231" r="8.6" class="contact"/></g>
+    <g><circle cx="191" cy="231" r="8.6" class="contact"/></g>
+    <g><circle cx="215" cy="231" r="8.6" class="contact"/></g>
+    <g><circle cx="239" cy="231" r="8.6" class="contact"/></g>
+    <g><circle cx="263" cy="231" r="8.6" class="contact"/></g>
+    <g><circle cx="287" cy="231" r="10" fill="#3e4850"/><text class="number" style="fill:#fff" x="287" y="235">22</text></g>
+    <g><circle cx="311" cy="231" r="8.6" class="contact"/></g>
+    <g><circle cx="59" cy="255" r="8.6" class="contact"/></g>
+    <g><circle cx="83" cy="255" r="8.6" class="contact"/></g>
+    <g><circle cx="107" cy="255" r="8.6" class="contact"/></g>
+    <g><circle cx="131" cy="255" r="8.6" class="contact"/></g>
+    <g><circle cx="155" cy="255" r="8.6" class="contact"/></g>
+    <g><circle cx="179" cy="255" r="8.6" class="contact"/></g>
+    <g><circle cx="203" cy="255" r="8.6" class="contact"/></g>
+    <g><circle cx="227" cy="255" r="8.6" class="contact"/></g>
+    <g><circle cx="251" cy="255" r="8.6" class="contact"/></g>
+    <g><circle cx="275" cy="255" r="8.6" class="contact"/></g>
+    <g><circle cx="299" cy="255" r="8.6" class="contact"/></g>
+    <g><circle cx="323" cy="255" r="10" fill="#27559a"/><text class="number" style="fill:#fff" x="323" y="259">35</text></g>
+  </g>
+  <g aria-label="Standard PC adapter DB9 male front view">
+    <path class="outline" d="M680 195H866Q878 195 875 206L865 251Q864 258 854 258H692Q685 258 683 250L672 207Q669 195 680 195Z"/>
+    <g><circle cx="707" cy="214" r="9.7" class="contact"/><text class="number" style="fill:#435761" x="707" y="218">1</text></g>
+    <g><circle cx="740" cy="214" r="9.7" fill="#176574"/><text class="number" style="fill:#fff" x="740" y="218">2</text></g>
+    <g><circle cx="773" cy="214" r="9.7" fill="#27559a"/><text class="number" style="fill:#fff" x="773" y="218">3</text></g>
+    <g><circle cx="806" cy="214" r="9.7" class="contact"/><text class="number" style="fill:#435761" x="806" y="218">4</text></g>
+    <g><circle cx="839" cy="214" r="9.7" fill="#3e4850"/><text class="number" style="fill:#fff" x="839" y="218">5</text></g>
+    <g><circle cx="723.5" cy="239" r="9.7" class="contact"/><text class="number" style="fill:#435761" x="723.5" y="243">6</text></g>
+    <g><circle cx="756.5" cy="239" r="9.7" class="contact"/><text class="number" style="fill:#435761" x="756.5" y="243">7</text></g>
+    <g><circle cx="789.5" cy="239" r="9.7" class="contact"/><text class="number" style="fill:#435761" x="789.5" y="243">8</text></g>
+    <g><circle cx="822.5" cy="239" r="9.7" class="contact"/><text class="number" style="fill:#435761" x="822.5" y="243">9</text></g>
+  </g>
+  <path d="M38 295H962" stroke="#d6dee2"/>
+  <g id="inverter-transmit">
+    <text class="label" x="39" y="334">TXD · transmit</text><text class="pin" x="273" y="335" text-anchor="end">J1-12</text>
+    <path class="wire" stroke="#176574" d="M292 328H656m-184 -7 12 7-12 7"/>
+    <g fill="#176574"><circle cx="292" cy="328" r="4.5"/><circle cx="656" cy="328" r="4.5"/></g>
+    <text class="pin" x="676" y="335">DB9-2</text><text class="label" x="791" y="334">RXD · receive</text>
+  </g>
+  <g id="pc-transmit">
+    <text class="label" x="39" y="388">RXD · receive</text><text class="pin" x="273" y="389" text-anchor="end">J1-35</text>
+    <path class="wire" stroke="#27559a" d="M292 382H656m-174 -7-12 7 12 7"/>
+    <g fill="#27559a"><circle cx="292" cy="382" r="4.5"/><circle cx="656" cy="382" r="4.5"/></g>
+    <text class="pin" x="676" y="389">DB9-3</text><text class="label" x="791" y="388">TXD · transmit</text>
+  </g>
+  <g id="reference">
+    <text class="label" x="39" y="442">Serial ground</text><text class="pin" x="273" y="443" text-anchor="end">J1-22</text>
+    <path class="wire" stroke="#3e4850" d="M292 436H656M560 436V500H509"/>
+    <g fill="#3e4850"><circle cx="292" cy="436" r="4.5"/><circle cx="560" cy="436" r="5.5"/><circle cx="656" cy="436" r="4.5"/></g>
+    <text class="pin" x="676" y="443">DB9-5</text><text class="label" x="791" y="442">Signal ground</text>
+  </g>
+  <g id="open-program-switch">
+    <text class="label" x="39" y="506">Program Enable</text><text class="pin" x="273" y="507" text-anchor="end">J1-7</text>
+    <path class="wire" stroke="#9d4c16" d="M292 500H458L501 478"/>
+    <circle cx="292" cy="500" r="4.5" fill="#9d4c16"/>
+    <circle cx="458" cy="500" r="4.5" fill="#fff" stroke="#9d4c16" stroke-width="2.5"/>
+    <circle cx="509" cy="500" r="4.5" fill="#fff" stroke="#3e4850" stroke-width="2.5"/>
+    <text class="sm" x="582" y="500">Optional programming switch</text>
+    <text class="sm" x="582" y="523" style="font-weight:bold;fill:#88420f">Open at power-up for RMS GUI</text>
+  </g>
+  <path d="M38 548H962" stroke="#a8b7bf"/>
+  <text class="label" x="39" y="581" style="font-weight:bold">Keep J1-22 and J1-7 separate from vehicle 12 V system ground.</text>
+  <text class="source" x="39" y="613">Cascadia Motion PM/RM Hardware User Manual, rev. 3.8, p. 48   ·   Swindon drawing 180-100-002.01, sheet 1</text>
+</svg>
