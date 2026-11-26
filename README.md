@@ -51,11 +51,11 @@ git push origin refs/tags/rel-1.1
 
 Pushing a numeric `rel-MAJOR.MINOR` or `rel-MAJOR.MINOR.PATCH` tag such as `rel-1.1` or `rel-1.2.3` builds the guide from that revision and attaches `PM100_Reference_Guide.pdf` to its GitHub Release. The workflow first rebuilds the original v1.0 source and checks every rendered page against the published edition. It then builds the tagged revision twice and requires identical files. Updated content can change pagination.
 
-To build locally on macOS with the system Arial and Courier New fonts, use Python 3.12, Node 24, and Homebrew.
+To reproduce the release build locally on macOS, use Python 3.14.10, Node 24.22.3, Homebrew, and the system Arial and Courier New fonts.
 
 ~~~bash
 brew install librsvg
-python3.12 -m venv tools/guide-pdf/.venv
+python3.14 -m venv tools/guide-pdf/.venv
 tools/guide-pdf/.venv/bin/python -m pip install -r tools/guide-pdf/requirements.txt
 npm ci --prefix tools/guide-pdf --ignore-scripts
 tools/guide-pdf/.venv/bin/python tools/guide-pdf/render.py
