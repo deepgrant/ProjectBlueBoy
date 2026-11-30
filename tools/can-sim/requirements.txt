@@ -1,0 +1,2 @@
+cantools>=41,<42
+python-can>=4.4,<5

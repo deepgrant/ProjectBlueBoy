@@ -387,6 +387,52 @@ The CAN tables in Appendix C were transcribed from protocol 5.9. Protocol 6.3 an
 > [Appendix C — CAN Protocol Detail](#appendix-c--can-protocol-detail).
 
 
+### 7.2 Build a PCAN-USB service cable
+
+Use a **female 9-pin D-sub (DE-9F)** to mate with the PCAN-USB. Use a solder-cup connector and backshell with a cable clamp, or a female D-sub breakout with labeled terminals for bench work. The laptop powers the adapter over USB. Label the cable **BlueBoy CAN A** and keep the RS-232 lead for RMS GUI. The two connectors carry different electrical signals on the same pins. [PEAK connector pinout](https://www.peak-system.com/products/hardware/external-pc-interfaces/pcan-usb/) · [BlueBoy serial lead](images/schematics/pm100dx-rs232-wiring.png)
+
+| DE-9F pin | Conductor | Vehicle end |
+|---|---|---|
+| 7 | CAN High | CAN A High branch, continuous to PM100DX J1-33 |
+| 2 | CAN Low | CAN A Low branch, continuous to PM100DX J1-11 |
+| 3 | CAN reference, where provided | Use the harness's documented CAN reference. J1-22 is the RS-232 reference. |
+
+PEAK also assigns pin 6 to CAN ground. One reference conductor on pin 3 suffices for the two-adapter bench below. Leave the other positions empty, including optional supply pins 1 and 9. Use 120 Ω characteristic-impedance CAN twisted pair for High and Low. Keep the twist close to the terminals, insulate the joints, and clamp the jacket in the backshell. Use the molded pin numbers. The solder side mirrors the mating face. [PCAN-USB manual, §4](https://www.peak-system.com/produktcd/Pdf/English/PCAN-USB_UserMan_eng.pdf)
+
+For a removable lead, fit a keyed three-position connector at the far end and mark its cavities H, L and REF. Make a matching short branch at the vehicle CAN A trunk. The project drawings identify H and L at J1 but do not establish a third CAN reference wire on the installed harness. If adding contacts to empty J1 cavities, use the existing 35-position AMPSEAL plug, contacts matched to the wire, and the specified crimp tool. Verify the cavities from the wire-entry view before closing the wedge lock. [J1 pin map](images/schematics/pm100dx-low-voltage/junction-1.png) · [TE assembly instructions](references/connectors/TE_AMPSEAL_408-3229_RevF.pdf)
+
+**Check the cable before connecting either device.** With the loose, unterminated cable disconnected at both ends, check near-zero resistance from pin 7 to H, pin 2 to L, and pin 3 to REF if fitted. Each conductor should be open to the others. On an unpowered bench harness with two fixed 120 Ω resistors installed, one across H and L at each end, expect about 60 Ω across H and L. Keep termination at the two physical ends when adding a short service branch to an existing bus. [CAN topology](images/schematics/pm100dx-guide/can-bus.png)
+
+### 7.3 Test the cable with the BlueBoy CAN simulator
+
+The [simulator](tools/can-sim/simulate.py) encodes 15 seconds of synthetic telemetry using the [Cascadia PM/RM DBC](references/can/20250110_PM_and_RM_CAN_DB.dbc). Motor RPM, DC voltage and current, state, faults and torque use a nominal 100 Hz cadence. Module and motor temperatures use 10 Hz. Each of the eight identifiers uses its standard 11-bit default ID and eight-byte payload. Unmodeled fields contain zero. The simulator needs no inverter, traction battery or vehicle power.
+
+From the project root, use a Python 3.10+ virtual environment. On Windows, the following commands set it up and create an offline candump trace with timestamps in seconds from simulated key-on. On macOS or Linux, use `python3 -m venv .venv` and substitute `.venv/bin/python` for the Windows interpreter path.
+
+~~~powershell
+py -3 -m venv .venv
+.\.venv\Scripts\python -m pip install -r tools/can-sim/requirements.txt
+.\.venv\Scripts\python tools/can-sim/simulate.py --scenario drive --log drive.log
+~~~
+
+| Scenario | Expected result at the receiver |
+|---|---|
+| `drive` | Precharge rises to 320 V, VSM reaches Ready (5) and Running (6), RPM rises to 2,400, and current changes sign during regen. The drive ends at zero RPM in Ready. |
+| `precharge-timeout` | DC voltage stalls at 60 V. At 3 s the VSM enters Fault (7). Frame `0x0AB` changes to `00 00 40 00 00 00 00 00` (POST bit 22). |
+| `dropout` | All frames stop from 6.00 s until 8.00 s and then resume. Use this to verify the display's stale-data indication and recovery. |
+
+**Physical cable test.** Use an isolated two-node bench. Plug the cable under test into the receiving PEAK adapter. Connect its keyed end to a mating bench pigtail wired to H, L and CAN ground on a second CAN channel. With two PCAN-USBs, both D-subs use pins 7, 2 and 3 respectively. Terminate each end once, accounting for any fitted adapter termination. Keep the bench disconnected from the vehicle. One computer can host both adapters. [PEAK wiring and termination](https://www.peak-system.com/produktcd/Pdf/English/PCAN-USB_UserMan_eng.pdf)
+
+1. Install PEAK's driver, PCAN-Basic and PCAN-View. Identify the two channels. This example assigns `PCAN_USBBUS1` to the sender.
+2. Open PCAN-View on the **other physical channel** in classic CAN mode at **250 kbit/s**. Leave listen-only unchecked so the receiver acknowledges frames. An empty transmit list is sufficient.
+3. Start the sender with the command below. Capture on the receiving channel and compare the fault bytes and timing with the table. A trace received on that second channel exercises the cable and both transceivers. The offline `--log` option exercises the decoder in software.
+
+~~~powershell
+.\.venv\Scripts\python tools/can-sim/simulate.py --pcan PCAN_USBBUS1 --scenario precharge-timeout
+~~~
+
+A Linux SocketCAN interface can serve as the second channel. Configure its bench interface for classic CAN at 250 kbit/s, bring it up, and use `--socketcan can0` in place of `--pcan PCAN_USBBUS1`, substituting the actual bench interface name. [PEAK drivers](https://www.peak-system.com/products/hardware/external-pc-interfaces/pcan-usb/) · [SocketCAN](https://docs.kernel.org/networking/can.html)
+
 ## 8. RMS GUI Software
 
 RMS GUI is a Windows application that communicates with the PM100 over RS-232 and configures the port automatically.
