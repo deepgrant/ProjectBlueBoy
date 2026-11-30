@@ -478,6 +478,8 @@ RMS GUI or via CAN message 0x0AA.
 
 [PM software manual, VSM states on pp. 32–39](references/legacy/PM_RM_Software_User_Manual_Rev3.6.pdf#page=32)
 
+The [firmware reconstruction tool](tools/firmware-reconstruction/README.md) replays precharge from the vendor’s 2050 Gen 3 Group 1 image and compares its states, relay commands, and voltage fault bits with a readable Python model. The replay uses virtual ticks and scenario calibration values.
+
 ---
 
 ## 11. Regenerative Braking

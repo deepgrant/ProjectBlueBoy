@@ -1,0 +1,15 @@
+{
+  "calibration": {
+    "undervoltage": 500,
+    "overvoltage": 4200,
+    "minimum_rise": 27
+  },
+  "end_tick": 380,
+  "voltage": [
+    [0, 0],
+    [151, 900],
+    [201, 1500],
+    [251, 1600],
+    [301, 1610]
+  ]
+}

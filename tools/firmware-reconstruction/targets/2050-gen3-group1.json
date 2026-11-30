@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "id": "2050-gen3-group1",
+  "release": "2050",
+  "build": "20240510",
+  "hardware": "PM100DX Gen 3 TMS320F28234",
+  "motor_group": 1,
+  "source": "https://app.box.com/s/etrmedrchl7ltjwrap4o/file/1790392166053",
+  "translator_sha256": "bd637d4e2c2c1ec178ce0d6b9c6c698690b260022dfb5c2bbbc6b3a16c4fe8b1",
+  "firmware": {
+    "file": "CM_20240510_2050_Group_1.hex",
+    "sha256": "ecdba07895d94ca10e89e56e3dce15fd4b059870e5dda49d0344cb175af32654"
+  },
+  "symbols": {
+    "file": "defsyms_20240510_G3.txt",
+    "sha256": "49386e2ca3569fcfee3eb84c52f77a7c834b70e483df5c565ab561610e3e10a7"
+  },
+  "dbc": {
+    "file": "../../../references/can/20250110_PM_and_RM_CAN_DB.dbc",
+    "sha256": "5cfb2453790377cd9dc8b0db683274ef453ea0d8a558459a70599733a394730d"
+  },
+  "word_byte_order": "big",
+  "image_words": 123384,
+  "viewer": {
+    "hardware_id": "G3",
+    "hardware_version": "23450"
+  },
+  "analysis": {
+    "model": "pm100dx-2050-precharge",
+    "entries": [
+      3286171,
+      3292536,
+      3407862
+    ],
+    "code_ranges": [
+      [
+        3286171,
+        3286195
+      ],
+      [
+        3286472,
+        3286719
+      ],
+      [
+        3292525,
+        3292633
+      ],
+      [
+        3294474,
+        3294513
+      ],
+      [
+        3404082,
+        3404090
+      ],
+      [
+        3407862,
+        3407864
+      ]
+    ],
+    "ram_code_copy": [
+      32768,
+      52172,
+      3276800
+    ],
+    "data_ranges": [
+      [
+        3373000,
+        3373004
+      ]
+    ],
+    "indirect_branches": [
+      {
+        "address": 3276842,
+        "instruction": "LCR *XAR7",
+        "status": "unresolved outside precharge"
+      }
+    ],
+    "hardware_dependencies": [
+      "ADC filtering and voltage conversion before the VSM reads the DC bus value",
+      "Timer and task scheduling, including the interval from fault detection to the fault task",
+      "EEPROM initialization, board-specific voltage calibration and relay polarity",
+      "Relay output drivers and physical contactor state"
+    ]
+  }
+}
